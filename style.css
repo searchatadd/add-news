@@ -290,6 +290,9 @@ html[data-theme="light"] .theme-toggle .icon-moon { display: block; }
 }
 .search-clear:hover { background: var(--line); color: var(--text); }
 
+/* hidden 속성이 display 규칙보다 우선하도록 */
+.search-clear[hidden] { display: none; }
+
 .search-status {
   margin: 8px 2px 0;
   min-height: 1.1em;
