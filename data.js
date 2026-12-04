@@ -1,5 +1,5 @@
-/* ADD 기사 모니터링 데이터 — news.json 과 같은 내용입니다. */
-/* 갱신: scheduled-actions/📰-국방과학연구소-기사-모니터링/notes.md 기준 */
+/* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
+/* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
   "last_checked": "2026-12-04T09:02:00+09:00",
   "articles": [

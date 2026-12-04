@@ -14,10 +14,20 @@
 | `app.js` | 날짜별 그룹·검색·테마 전환 |
 | `data.js` | 기사 데이터 (`window.ADD_NEWS`) |
 | `manifest.json`, `icon.svg` | 홈 화면 추가용 앱 정보·아이콘 |
+| `sync.py` | 모니터링 기록(`notes.md`) → `data.js` 동기화 도구 |
 
 ## 기사 갱신 방법
 
-`data.js`의 `last_checked`와 `articles` 배열을 고치면 됩니다. `index.html`에서 `data.js?v=1`의 숫자를 함께 올리면 브라우저 캐시(약 10분) 없이 바로 새 내용이 보입니다.
+모니터링 기록(`notes.md`)이 있으면 한 줄로 끝납니다.
+
+```bash
+python3 sync.py "/path/to/notes.md"   # data.js 다시 쓰기 + data.js?v 숫자 올리기
+git add -A && git commit -m "기사 갱신" && git push origin main
+```
+
+`notes.md`는 `last_checked: 2026-12-04T09:02:00+09:00` 헤더와 `- 날짜 | 언론사 | 제목 | URL` 줄 형식입니다.
+
+손으로 고칠 때는 `data.js`의 `last_checked`와 `articles` 배열을 바꾸면 됩니다. `index.html`에서 `data.js?v=1` / `style.css?v=1` / `app.js?v=1`의 숫자를 함께 올리면 브라우저 캐시(약 10분) 없이 바로 새 내용이 보입니다.
 
 ```js
 window.ADD_NEWS = {
