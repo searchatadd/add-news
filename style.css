@@ -548,3 +548,11 @@ html[data-theme="dark"] .badge {
   * { transition: none !important; animation: none !important; }
   .card-link:hover { transform: none; }
 }
+
+/* 아주 좁은 휴대폰(320~380px) */
+@media (max-width: 380px) {
+  .brand { gap: 10px; }
+  .brand-text h1 { font-size: 1.16rem; }
+  .brand-text p { font-size: 0.78rem; }
+  .theme-toggle { width: 38px; height: 38px; font-size: 15px; }
+}
