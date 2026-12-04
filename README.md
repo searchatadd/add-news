@@ -17,7 +17,7 @@
 
 ## 기사 갱신 방법
 
-`data.js`의 `last_checked`와 `articles` 배열을 고치면 됩니다.
+`data.js`의 `last_checked`와 `articles` 배열을 고치면 됩니다. `index.html`에서 `data.js?v=1`의 숫자를 함께 올리면 브라우저 캐시(약 10분) 없이 바로 새 내용이 보입니다.
 
 ```js
 window.ADD_NEWS = {
