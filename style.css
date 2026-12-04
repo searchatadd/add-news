@@ -11,6 +11,10 @@
   --text-3: #7b8496;
   --accent: #2554d7;
   --accent-soft: #eaf0ff;
+  --imp: #d92d20;
+  --imp-2: #ff5a4d;
+  --imp-soft: #fff5f3;
+  --imp-line: #f4c6bf;
   --shadow: 0 1px 2px rgba(16, 24, 40, .04), 0 8px 24px -12px rgba(16, 24, 40, .14);
   --shadow-hover: 0 2px 4px rgba(16, 24, 40, .06), 0 16px 32px -14px rgba(16, 24, 40, .22);
   --radius: 16px;
@@ -29,6 +33,10 @@ html[data-theme="dark"] {
   --text-3: #79839a;
   --accent: #7ea1ff;
   --accent-soft: #1b2438;
+  --imp: #ff8b7d;
+  --imp-2: #ff6a5c;
+  --imp-soft: #241619;
+  --imp-line: #5d332e;
   --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 10px 26px -14px rgba(0, 0, 0, .7);
   --shadow-hover: 0 2px 6px rgba(0, 0, 0, .35), 0 18px 34px -16px rgba(0, 0, 0, .8);
 }
@@ -46,6 +54,10 @@ html[data-theme="dark"] {
     --text-3: #79839a;
     --accent: #7ea1ff;
     --accent-soft: #1b2438;
+    --imp: #ff8b7d;
+    --imp-2: #ff6a5c;
+    --imp-soft: #241619;
+    --imp-line: #5d332e;
     --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 10px 26px -14px rgba(0, 0, 0, .7);
     --shadow-hover: 0 2px 6px rgba(0, 0, 0, .35), 0 18px 34px -16px rgba(0, 0, 0, .8);
   }
@@ -204,6 +216,8 @@ html[data-theme="light"] .theme-toggle .icon-moon { display: block; }
   color: var(--accent);
 }
 
+.meta dd strong.imp-num { color: var(--imp); }
+
 .meta-sep {
   width: 1px;
   height: 16px;
@@ -303,6 +317,92 @@ html[data-theme="light"] .theme-toggle .icon-moon { display: block; }
 }
 .search-status b { color: var(--accent); font-weight: 700; }
 
+/* ── 중요도 필터 칩 ───────────────────────────────────────── */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.chip {
+  appearance: none;
+  -webkit-appearance: none;
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 11px;
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  line-height: 1.4;
+  color: var(--text-2);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background .15s, border-color .15s, color .15s, transform .15s, box-shadow .15s;
+}
+
+.chip:hover { color: var(--text); border-color: var(--line-strong); transform: translateY(-1px); }
+.chip:active { transform: translateY(0); }
+.chip:focus-visible {
+  outline: none;
+  box-shadow: var(--shadow), 0 0 0 3px color-mix(in srgb, var(--accent) 26%, transparent);
+}
+
+.chip[aria-pressed="true"] {
+  color: var(--bg);
+  background: var(--text);
+  border-color: var(--text);
+}
+
+.chip-imp[aria-pressed="true"] {
+  color: #fff;
+  background: linear-gradient(135deg, #ff5a4d, #d92d20);
+  border-color: #d92d20;
+  box-shadow: 0 6px 16px -8px rgba(217, 45, 32, .75);
+}
+
+.chip-dot {
+  flex: none;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #e5392b;
+  box-shadow: 0 0 0 3px color-mix(in srgb, #e5392b 16%, transparent);
+}
+.chip-imp[aria-pressed="true"] .chip-dot { background: #fff; box-shadow: none; }
+
+.chip-num {
+  font-size: 0.72rem;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.45;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  color: var(--text-3);
+}
+.chip[aria-pressed="true"] .chip-num {
+  background: color-mix(in srgb, currentColor 18%, transparent);
+  color: inherit;
+}
+
+.filters .search-status {
+  flex: 0 1 auto;
+  margin: 0 2px 0 auto;
+  text-align: right;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
 /* ── 본문 ─────────────────────────────────────────────────── */
 .wrap {
   max-width: var(--max);
@@ -381,8 +481,28 @@ html[data-theme="light"] .theme-toggle .icon-moon { display: block; }
 .card-top {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 8px;
   margin-bottom: 9px;
+}
+
+.card-top .badge { min-width: 0; }
+
+/* 주요 기사 배지 */
+.imp-badge {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 8px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+  color: #fff;
+  background: linear-gradient(135deg, #ff5a4d, #d92d20);
+  border-radius: 7px;
+  white-space: nowrap;
+  box-shadow: 0 2px 6px -2px rgba(217, 45, 32, .5);
 }
 
 .badge {
@@ -429,6 +549,7 @@ html[data-theme="dark"] .badge {
 }
 
 .card-date {
+  margin-left: auto;
   font-size: 0.755rem;
   font-weight: 500;
   color: var(--text-3);
@@ -447,6 +568,31 @@ html[data-theme="dark"] .badge {
 }
 
 .card-link:hover .card-title { color: var(--accent); }
+
+/* ── 주요 기사 카드 ── */
+.card.is-important .card-link {
+  position: relative;
+  border-color: var(--imp-line);
+  background: linear-gradient(180deg, var(--imp-soft) 0%, var(--surface) 62%);
+}
+
+.card.is-important .card-link::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 13px;
+  bottom: 13px;
+  width: 3px;
+  border-radius: 3px;
+  background: linear-gradient(180deg, var(--imp-2), var(--imp));
+}
+
+.card.is-important .card-link:hover,
+.card.is-important .card-link:focus-visible {
+  border-color: var(--imp);
+}
+
+.card.is-important .card-link:hover .card-title { color: var(--imp); }
 
 .card-title mark {
   background: color-mix(in srgb, var(--accent) 18%, transparent);
@@ -545,6 +691,9 @@ html[data-theme="dark"] .badge {
   .brand-mark { width: 46px; height: 46px; font-size: 22px; border-radius: 13px; }
   .card-link { padding: 14px 15px 13px; border-radius: 14px; }
   .card-title { font-size: 0.965rem; }
+  .chip { padding: 5px 10px; font-size: 0.78rem; }
+  .filters { gap: 6px; margin-top: 9px; }
+  .filters .search-status { flex: 1 1 100%; margin: 2px 2px 0 0; text-align: left; }
 }
 
 @media (prefers-reduced-motion: reduce) {

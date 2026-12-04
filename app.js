@@ -1,6 +1,6 @@
 /* ── ADD 기사 모니터링 ───────────────────────────────────────
    데이터: data.js 의 window.ADD_NEWS = { last_checked, articles[] }
-   각 기사: { date: "YYYY-MM-DD", outlet, title, url[, host] }
+   각 기사: { date: "YYYY-MM-DD", important, outlet, title, url[, host] }
    ─────────────────────────────────────────────────────────── */
 (function () {
   "use strict";
@@ -16,6 +16,12 @@
   var searchbar = document.getElementById("searchbar");
   var lastCheckedEl = document.getElementById("lastChecked");
   var totalCountEl = document.getElementById("totalCount");
+  var impCountEl = document.getElementById("impCount");
+  var chipAll = document.getElementById("chipAll");
+  var chipImp = document.getElementById("chipImp");
+  var chipAllNum = document.getElementById("chipAllNum");
+  var chipImpNum = document.getElementById("chipImpNum");
+  var emptyHint = document.getElementById("emptyHint");
 
   /* ── 날짜 도우미 (시간대 영향 없이 UTC로 계산) ── */
   function parts(iso) {
@@ -120,6 +126,7 @@
       p: p,
       outlet: a.outlet || "",
       title: a.title || "",
+      important: a.important === true,
       url: a.url || "#",
       host: a.host || hostOf(a.url),
       order: i
@@ -129,19 +136,26 @@
   });
 
   var total = articles.length;
+  var totalImp = articles.filter(function (a) { return a.important; }).length;
 
   /* ── 머리말 값 ── */
   if (lastCheckedEl) lastCheckedEl.textContent = formatChecked(DATA.last_checked);
   if (totalCountEl) totalCountEl.textContent = total;
+  if (impCountEl) impCountEl.textContent = totalImp;
+  if (chipAllNum) chipAllNum.textContent = total;
+  if (chipImpNum) chipImpNum.textContent = totalImp;
   document.title = "📰 ADD 기사 모니터링 · " + total + "건";
 
   /* ── 렌더링 ── */
+  var onlyImportant = false;   // '주요만 보기' 필터
+
   function render(tokens) {
     var groups = [];
     var byDate = Object.create(null);
     var shown = 0;
 
     articles.forEach(function (a) {
+      if (onlyImportant && !a.important) return;
       if (!matches(a, tokens)) return;
       shown++;
       if (!byDate[a.date]) {
@@ -154,9 +168,10 @@
     var html = groups.map(function (g) {
       var cards = g.items.map(function (a) {
         var hue = hueOf(a.outlet);
-        return '<li class="card">' +
+        return '<li class="card' + (a.important ? " is-important" : "") + '">' +
           '<a class="card-link" href="' + escapeHtml(a.url) + '" target="_blank" rel="noopener noreferrer">' +
             '<div class="card-top">' +
+              (a.important ? '<span class="imp-badge">🔴 주요</span>' : "") +
               '<span class="badge" style="--h:' + hue + '" title="' + escapeHtml(a.outlet) + '">' +
                 highlight(a.outlet, tokens) + '</span>' +
               '<span class="card-date">' + g.p.y + "." + g.p.mo + "." + g.p.d + "</span>" +
@@ -171,7 +186,8 @@
         '<h2 class="day-head">' +
           '<span class="day-num">' + dayLabel(g.p) + "</span>" +
           '<span class="day-week">' + KO_WEEK[g.p.w] + "요일</span>" +
-          '<span class="day-count">' + g.items.length + "건</span>" +
+          (onlyImportant ? '<span class="day-count">주요 ' + g.items.length + "건</span>"
+                         : '<span class="day-count">' + g.items.length + "건</span>") +
         "</h2>" +
         '<ol class="cards">' + cards + "</ol>" +
       "</section>";
@@ -180,13 +196,32 @@
     feed.innerHTML = html;
     empty.hidden = shown !== 0;
     feed.hidden = shown === 0;
+    if (emptyHint) {
+      emptyHint.textContent = onlyImportant
+        ? "‘전체’로 바꾸거나 다른 검색어를 입력해 보세요."
+        : "다른 검색어를 입력해 보세요.";
+    }
 
     if (tokens.length) {
-      status.innerHTML = "검색 결과 <b>" + shown + "</b>건 / 전체 " + total + "건";
+      status.innerHTML = "검색 결과 <b>" + shown + "</b>건 / " +
+        (onlyImportant ? "주요 " + totalImp : "전체 " + total) + "건";
+    } else if (onlyImportant) {
+      status.innerHTML = "🔴 주요 기사 <b>" + shown + "</b>건 / 전체 " + total + "건";
     } else {
       status.textContent = "";
     }
   }
+
+  /* ── 중요도 필터 ── */
+  function setFilter(importantOnly) {
+    onlyImportant = importantOnly;
+    if (chipAll) chipAll.setAttribute("aria-pressed", importantOnly ? "false" : "true");
+    if (chipImp) chipImp.setAttribute("aria-pressed", importantOnly ? "true" : "false");
+    render(tokenize(input.value));
+  }
+
+  if (chipAll) chipAll.addEventListener("click", function () { setFilter(false); });
+  if (chipImp) chipImp.addEventListener("click", function () { setFilter(true); });
 
   /* ── 검색 동작 ── */
   var timer = null;

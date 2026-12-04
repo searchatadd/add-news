@@ -4,8 +4,9 @@
 사용법:
     python3 sync.py /path/to/notes.md
 
-- notes.md 의 `last_checked:` 와 `- YYYY-MM-DD | 언론사 | 제목 | URL` 줄을 읽어
+- notes.md 의 `last_checked:` 와 `- YYYY-MM-DD | [주요 또는 참고] | 언론사 | 제목 | URL` 줄을 읽어
   data.js 를 다시 씁니다(최신 날짜가 위로).
+- 중요도 태그는 `[주요]` → `important: true`, `[참고]` 또는 태그 없음 → `important: false`.
 - 내용이 실제로 바뀐 경우에만 파일을 쓰고, index.html 의 `data.js?v=N` 숫자를 올려
   브라우저 캐시(약 10분) 없이 바로 반영되게 합니다.
 - 바뀐 기사 수를 표준출력으로 알려 줍니다.
@@ -16,7 +17,12 @@ import re
 import sys
 
 HERE = pathlib.Path(__file__).resolve().parent
-LINE = re.compile(r"^-\s*(\d{4}-\d{2}-\d{2})\s*\|\s*([^|]+?)\s*\|\s*(.+?)\s*\|\s*(\S+)\s*$")
+# - 날짜 | 언론사 | 제목 | URL            (태그 없음 → 참고)
+# - 날짜 | [주요] | 언론사 | 제목 | URL
+LINE = re.compile(
+    r"^-\s*(\d{4}-\d{2}-\d{2})\s*\|\s*(?:\[(주요|참고)\]\s*\|\s*)?"
+    r"([^|]+?)\s*\|\s*(.+?)\s*\|\s*(\S+)\s*$"
+)
 
 
 def host_of(url: str) -> str:
@@ -33,17 +39,18 @@ def parse(path: pathlib.Path):
         mm = LINE.match(line.strip())
         if not mm:
             continue
-        date, outlet, title, url = mm.groups()
+        date, tag, outlet, title, url = mm.groups()
         if url in seen:          # 같은 링크는 한 번만
             continue
         seen.add(url)
-        items.append({"date": date, "outlet": outlet, "title": title,
-                      "url": url, "host": host_of(url)})
+        items.append({"date": date, "important": tag == "주요", "outlet": outlet,
+                      "title": title, "url": url, "host": host_of(url)})
     items.sort(key=lambda a: a["date"], reverse=True)   # 안정 정렬: 같은 날은 기록 순서
     return last_checked, items
 
 
 def render(last_checked: str, items) -> str:
+    """data.js 본문. important 키를 항상 넣어 화면 쪽에서 기본값 없이 읽게 한다."""
     out = [
         "/* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */",
         "/* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */",
@@ -87,8 +94,9 @@ def main():
 
     data.write_text(new, encoding="utf-8")
     ver = bump_version(HERE / "index.html", "data.js")
-    print("data.js 갱신 — %d건, 마지막 확인 %s%s" %
-          (len(items), last_checked, " (data.js?v=%d)" % ver if ver else ""))
+    print("data.js 갱신 — %d건(주요 %d건), 마지막 확인 %s%s" %
+          (len(items), sum(1 for a in items if a["important"]), last_checked,
+           " (data.js?v=%d)" % ver if ver else ""))
     print("이제 commit & push 하세요.")
     return 0
 
