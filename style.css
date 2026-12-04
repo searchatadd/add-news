@@ -387,7 +387,7 @@ html[data-theme="light"] .theme-toggle .icon-moon { display: block; }
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  max-width: 62%;
+  max-width: 72%;
   padding: 3px 9px 3px 8px;
   font-size: 0.755rem;
   font-weight: 700;
@@ -446,7 +446,15 @@ html[data-theme="dark"] .badge {
 .card-link:hover .card-title { color: var(--accent); }
 
 .card-title mark {
-  background: color-mix(in srgb, var(--accent) 20%, transparent);
+  background: color-mix(in srgb, var(--accent) 18%, transparent);
+  color: inherit;
+  border-radius: 3px;
+  padding: 0 1px;
+}
+
+/* 배지 안에서는 배지 색에 맞춰 은은하게 */
+.badge mark {
+  background: color-mix(in srgb, currentColor 20%, transparent);
   color: inherit;
   border-radius: 3px;
   padding: 0 1px;
