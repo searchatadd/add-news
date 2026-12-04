@@ -525,9 +525,20 @@ html[data-theme="dark"] .badge {
   .hero { padding: 22px 16px 4px; }
   .searchbar { padding: 12px 16px 10px; }
   .wrap { padding: 4px 16px 48px; }
-  .meta { gap: 13px; padding: 11px 13px; margin-top: 18px; }
+  .meta {
+    flex-wrap: wrap;
+    gap: 6px 12px;
+    padding: 11px 13px;
+    margin-top: 18px;
+  }
+  .meta-item { flex: 1 1 auto; }
+  .meta-sep { display: none; }
   .meta dt { font-size: 0.73rem; }
-  .meta dd { font-size: 0.84rem; }
+  .meta dd {
+    font-size: 0.84rem;
+    overflow: visible;
+    text-overflow: clip;
+  }
   .brand-mark { width: 46px; height: 46px; font-size: 22px; border-radius: 13px; }
   .card-link { padding: 14px 15px 13px; border-radius: 14px; }
   .card-title { font-size: 0.965rem; }
