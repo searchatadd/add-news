@@ -204,7 +204,7 @@
 
     if (tokens.length) {
       status.innerHTML = "검색 결과 <b>" + shown + "</b>건 / " +
-        (onlyImportant ? "주요 " + totalImp : "전체 " + total) + "건";
+        (onlyImportant ? "주요 " + totalImp + "건 중" : "전체 " + total + "건");
     } else if (onlyImportant) {
       status.innerHTML = "🔴 주요 기사 <b>" + shown + "</b>건 / 전체 " + total + "건";
     } else {
