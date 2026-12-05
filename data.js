@@ -1,8 +1,13 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-04T10:30:00+09:00",
+  "last_checked": "2026-12-05T09:05:00+09:00",
   "articles": [
+    {"date": "2026-12-04", "important": true, "outlet": "OBS경인TV", "title": "[단독] 김규하 합참의장 후보자 인사청문회, 17일 열릴 듯", "url": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546013", "host": "obsnews.co.kr"},
+    {"date": "2026-12-04", "important": false, "outlet": "조선비즈", "title": "한화시스템, 3350억 초소형 SAR 군집위성 개발 계약", "url": "https://biz.chosun.com/industry/company/2026/12/04/KHENYKQWX5FU3H2YA5TX3H5XVM/", "host": "biz.chosun.com"},
+    {"date": "2026-12-04", "important": false, "outlet": "조선비즈", "title": "선진국형 국방 R&D로…서울대 AI·로봇·드론·반도체 석학이 나선다", "url": "https://www.chosun.com/economy/industry-company/2026/12/04/HFRTGM3CGNSDEOJVGE2DAYLBMY/", "host": "chosun.com"},
+    {"date": "2026-12-04", "important": false, "outlet": "Combat Society", "title": "2027년 국방예산 72조 6,559억원 확정…사상 첫 70조원 돌파", "url": "https://media.combatsociety.kr/news/20261203-70b6d1", "host": "media.combatsociety.kr"},
+    {"date": "2026-12-04", "important": false, "outlet": "뉴시스", "title": "방사청-법제처 현장간담회…국방반도체법 시행 앞두고 제도개선 논의", "url": "https://www.newsis.com/view/NISX20261204_0003895987", "host": "newsis.com"},
     {"date": "2026-12-04", "important": true, "outlet": "연합뉴스", "title": "합참의장 후보자 \"북중러 안보협력 강화, 심각하게 보고 있어\" (김규하 후보자 청문회 준비 돌입)", "url": "https://www.yna.co.kr/view/AKR20261204042200504", "host": "yna.co.kr"},
     {"date": "2026-12-04", "important": false, "outlet": "뉴스코리아", "title": "필리핀 국방장관, 한국 방산 발전 사례 포럼서 “자국 산업 역량부터 점검”", "url": "https://www.newskorea.ne.kr/news/articleView.html?idxno=22174", "host": "newskorea.ne.kr"},
     {"date": "2026-12-03", "important": true, "outlet": "연합뉴스", "title": "육군총장·공군총장·해병대사령관 취임…\"국민 신뢰받는 軍으로\"(종합) (권대원·김준호·박성순 취임)", "url": "https://www.yna.co.kr/view/AKR20261203092451504", "host": "yna.co.kr"},
