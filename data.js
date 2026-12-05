@@ -1,8 +1,11 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-05T09:05:00+09:00",
+  "last_checked": "2026-12-05T12:06:00+09:00",
   "articles": [
+    {"date": "2026-12-05", "important": false, "outlet": "연합뉴스(매일경제)", "title": "대전 반도체거점연구소 청신호?…'3대 메가' 연관성 강조 통했다", "url": "https://stock.mk.co.kr/news/view/1211925", "host": "stock.mk.co.kr"},
+    {"date": "2026-12-05", "important": false, "outlet": "ZDNet korea", "title": "국산 AI 써도 기업에 종속?…국방 AX 해법 '소버린 테크'", "url": "https://zdnet.co.kr/view/?no=20261204225228", "host": "zdnet.co.kr"},
+    {"date": "2026-12-05", "important": false, "outlet": "위드뉴스", "title": "\"한국 포병 이렇게 달라진다고?\"…K9 포탄 수십km 날며 궤도 꺾는 신관에 '든든'", "url": "https://car.withnews.kr/military/k9-course-correction-fuze", "host": "car.withnews.kr"},
     {"date": "2026-12-04", "important": true, "outlet": "OBS경인TV", "title": "[단독] 김규하 합참의장 후보자 인사청문회, 17일 열릴 듯", "url": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546013", "host": "obsnews.co.kr"},
     {"date": "2026-12-04", "important": false, "outlet": "조선비즈", "title": "한화시스템, 3350억 초소형 SAR 군집위성 개발 계약", "url": "https://biz.chosun.com/industry/company/2026/12/04/KHENYKQWX5FU3H2YA5TX3H5XVM/", "host": "biz.chosun.com"},
     {"date": "2026-12-04", "important": false, "outlet": "조선비즈", "title": "선진국형 국방 R&D로…서울대 AI·로봇·드론·반도체 석학이 나선다", "url": "https://www.chosun.com/economy/industry-company/2026/12/04/HFRTGM3CGNSDEOJVGE2DAYLBMY/", "host": "chosun.com"},
