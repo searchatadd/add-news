@@ -1,8 +1,11 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-06T09:05:00+09:00",
+  "last_checked": "2026-12-06T12:04:00+09:00",
   "articles": [
+    {"date": "2026-12-06", "important": true, "outlet": "세계일보", "title": "KF-21 무장·아파치 성능개량 추가 예산 무산…72조 국방비의 명암 [박수찬의 軍]", "url": "https://www.segye.com/newsView/20261204514864", "host": "segye.com"},
+    {"date": "2026-12-06", "important": false, "outlet": "아시아경제", "title": "화성시, 우주항공산업 육성 본격화…수도권 핵심거점 조성 속도", "url": "https://view.asiae.co.kr/article/2026120609235767518", "host": "view.asiae.co.kr"},
+    {"date": "2026-12-06", "important": false, "outlet": "중소기업신문", "title": "대한항공 방산·항공제조 부문 매출 첫 1조 원 눈앞", "url": "https://www.smedaily.co.kr/news/articleView.html?idxno=367109", "host": "smedaily.co.kr"},
     {"date": "2026-12-05", "important": false, "outlet": "KBS News", "title": "[자막뉴스] 군 정찰위성 소생 불가?…천억 짜린데 보상은 50억", "url": "https://www.youtube.com/watch?v=GlKA3OD1caQ", "host": "youtube.com"},
     {"date": "2026-12-05", "important": false, "outlet": "Second Line of Defense", "title": "Korea Builds a Shore Home for KDDX’s Combat System", "url": "https://sldinfo.com/2026/12/korea-builds-a-shore-home-for-kddxs-combat-system/", "host": "sldinfo.com"},
     {"date": "2026-12-05", "important": false, "outlet": "미디어데일", "title": "\"미사일 잡는 미사일\"…중동 하늘까지 지키는 '천궁Ⅱ'", "url": "http://www.mediadale.com/news/articleView.html?idxno=298784", "host": "mediadale.com"},
