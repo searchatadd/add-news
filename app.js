@@ -128,6 +128,7 @@
       outlet: a.outlet || "",
       title: a.title || "",
       important: a.important === true,
+      topic: a.topic || "",
       url: a.url || "#",
       host: a.host || hostOf(a.url),
       order: i
