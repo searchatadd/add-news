@@ -161,7 +161,7 @@
           (a.topic ? '<span class="topic-badge">#' + highlight(a.topic, tokens) + '</span>' : "") +
           '<span class="badge" style="--h:' + hue + '" title="' + escapeHtml(a.outlet) + '">' +
             highlight(a.outlet, tokens) + '</span>' +
-          '<span class="card-date">' + p.y + "." + p.mo + "." + p.d + "</span>" +
+          '<span class="card-date">' + p.y + "." + p.mo + "." + p.d + ".</span>" +
         "</div>" +
         '<h3 class="card-title">' + highlight(a.title, tokens) + "</h3>" +
         '<span class="card-host">' + highlight(a.host, tokens) + "</span>" +
