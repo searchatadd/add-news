@@ -1,8 +1,14 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-06T12:04:00+09:00",
+  "last_checked": "2026-12-06T21:04:00+09:00",
   "articles": [
+    {"date": "2026-12-06", "important": false, "outlet": "파이낸셜뉴스", "title": "쑥쑥 크는 방산… 대한항공, 올 매출 1조 넘길 듯", "url": "https://www.fnnews.com/news/202612061801001597", "host": "fnnews.com"},
+    {"date": "2026-12-06", "important": false, "outlet": "아주경제", "title": "정명근 화성시장, 수도권 우주항공산업 핵심거점 조성 본격화", "url": "https://www.ajunews.com/view/20261206130453376", "host": "ajunews.com"},
+    {"date": "2026-12-06", "important": false, "outlet": "시그워치", "title": "한화시스템, SAR 군집위성 3,350억 계약", "url": "https://datasignal.kr/news/news-20261206-sar-3-350-8378fc7a", "host": "datasignal.kr"},
+    {"date": "2026-12-06", "important": false, "outlet": "The Defense Post", "title": "South Korea Taps Hanwha to Develop Military Radar Satellites in $254M Deal", "url": "https://thedefensepost.com/2026/12/06/south-korea-taps-hanwha-to-develop-military-radar-satellites-in-254m-deal/", "host": "thedefensepost.com"},
+    {"date": "2026-12-06", "important": false, "outlet": "브라보타임스", "title": "\"국방비는 깎였는데 이건 151배?\" 한국군이 갑자기 돈 쏟아부은 무기 정체", "url": "https://bravotimes.com/swarm-drone-budget-151-times-korea/", "host": "bravotimes.com"},
+    {"date": "2026-12-06", "important": false, "outlet": "강원일보", "title": "춘천출신 김규하 합참의장 후보자 “북중러 안보협력 심각···한미훈련 변화 필요”", "url": "https://www.kwnews.co.kr/article/20261206500294", "host": "kwnews.co.kr"},
     {"date": "2026-12-06", "important": true, "outlet": "세계일보", "title": "KF-21 무장·아파치 성능개량 추가 예산 무산…72조 국방비의 명암 [박수찬의 軍]", "url": "https://www.segye.com/newsView/20261204514864", "host": "segye.com"},
     {"date": "2026-12-06", "important": false, "outlet": "아시아경제", "title": "화성시, 우주항공산업 육성 본격화…수도권 핵심거점 조성 속도", "url": "https://view.asiae.co.kr/article/2026120609235767518", "host": "view.asiae.co.kr"},
     {"date": "2026-12-06", "important": false, "outlet": "중소기업신문", "title": "대한항공 방산·항공제조 부문 매출 첫 1조 원 눈앞", "url": "https://www.smedaily.co.kr/news/articleView.html?idxno=367109", "host": "smedaily.co.kr"},
