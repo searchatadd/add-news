@@ -184,13 +184,20 @@
         shown++;
         if (a.topic) {
           if (!byTopic[a.topic]) {
-            byTopic[a.topic] = { name: a.topic, items: [] };
+            byTopic[a.topic] = { name: a.topic, items: [], latest: a.date, hasImportant: a.important, firstOrder: shown };
             tGroups.push(byTopic[a.topic]);
           }
           byTopic[a.topic].items.push(a);
+          if (a.date > byTopic[a.topic].latest) byTopic[a.topic].latest = a.date;
+          if (a.important) byTopic[a.topic].hasImportant = true;
         } else {
           misc.push(a);
         }
+      });
+      tGroups.sort(function (a, b) {
+        if (a.latest !== b.latest) return a.latest < b.latest ? 1 : -1;
+        if (a.hasImportant !== b.hasImportant) return a.hasImportant ? -1 : 1;
+        return a.firstOrder - b.firstOrder;
       });
       if (misc.length) tGroups.push({ name: "단독 · 기타", items: misc, isMisc: true });
 
