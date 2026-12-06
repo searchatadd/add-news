@@ -1,8 +1,11 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-05T12:06:00+09:00",
+  "last_checked": "2026-12-06T09:05:00+09:00",
   "articles": [
+    {"date": "2026-12-05", "important": false, "outlet": "KBS News", "title": "[자막뉴스] 군 정찰위성 소생 불가?…천억 짜린데 보상은 50억", "url": "https://www.youtube.com/watch?v=GlKA3OD1caQ", "host": "youtube.com"},
+    {"date": "2026-12-05", "important": false, "outlet": "Second Line of Defense", "title": "Korea Builds a Shore Home for KDDX’s Combat System", "url": "https://sldinfo.com/2026/12/korea-builds-a-shore-home-for-kddxs-combat-system/", "host": "sldinfo.com"},
+    {"date": "2026-12-05", "important": false, "outlet": "미디어데일", "title": "\"미사일 잡는 미사일\"…중동 하늘까지 지키는 '천궁Ⅱ'", "url": "http://www.mediadale.com/news/articleView.html?idxno=298784", "host": "mediadale.com"},
     {"date": "2026-12-05", "important": false, "outlet": "연합뉴스(매일경제)", "title": "대전 반도체거점연구소 청신호?…'3대 메가' 연관성 강조 통했다", "url": "https://stock.mk.co.kr/news/view/1211925", "host": "stock.mk.co.kr"},
     {"date": "2026-12-05", "important": false, "outlet": "ZDNet korea", "title": "국산 AI 써도 기업에 종속?…국방 AX 해법 '소버린 테크'", "url": "https://zdnet.co.kr/view/?no=20261204225228", "host": "zdnet.co.kr"},
     {"date": "2026-12-05", "important": false, "outlet": "위드뉴스", "title": "\"한국 포병 이렇게 달라진다고?\"…K9 포탄 수십km 날며 궤도 꺾는 신관에 '든든'", "url": "https://car.withnews.kr/military/k9-course-correction-fuze", "host": "car.withnews.kr"},
