@@ -21,6 +21,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 # - 날짜 | [주요] | 언론사 | 제목 | URL
 LINE = re.compile(
     r"^-\s*(\d{4}-\d{2}-\d{2})\s*\|\s*(?:\[(주요|참고)\]\s*\|\s*)?"
+    r"(?:\[([^\]|]+?)\]\s*\|\s*)?"
     r"([^|]+?)\s*\|\s*(.+?)\s*\|\s*(\S+)\s*$"
 )
 
@@ -39,12 +40,15 @@ def parse(path: pathlib.Path):
         mm = LINE.match(line.strip())
         if not mm:
             continue
-        date, tag, outlet, title, url = mm.groups()
+        date, tag, topic, outlet, title, url = mm.groups()
         if url in seen:          # 같은 링크는 한 번만
             continue
         seen.add(url)
-        items.append({"date": date, "important": tag == "주요", "outlet": outlet,
-                      "title": title, "url": url, "host": host_of(url)})
+        item = {"date": date, "important": tag == "주요", "outlet": outlet,
+                "title": title, "url": url, "host": host_of(url)}
+        if topic:
+            item["topic"] = topic.strip()
+        items.append(item)
     items.sort(key=lambda a: a["date"], reverse=True)   # 안정 정렬: 같은 날은 기록 순서
     return last_checked, items
 

@@ -19,6 +19,7 @@
   var impCountEl = document.getElementById("impCount");
   var chipAll = document.getElementById("chipAll");
   var chipImp = document.getElementById("chipImp");
+  var chipTopic = document.getElementById("chipTopic");
   var chipAllNum = document.getElementById("chipAllNum");
   var chipImpNum = document.getElementById("chipImpNum");
   var emptyHint = document.getElementById("emptyHint");
@@ -73,7 +74,7 @@
 
   function matches(article, tokens) {
     if (!tokens.length) return true;
-    var hay = (article.title + " " + article.outlet + " " + (article.host || "")).toLowerCase();
+    var hay = (article.title + " " + article.outlet + " " + (article.topic || "") + " " + (article.host || "")).toLowerCase();
     for (var i = 0; i < tokens.length; i++) {
       if (hay.indexOf(tokens[i]) === -1) return false;
     }
@@ -148,50 +149,89 @@
 
   /* ── 렌더링 ── */
   var onlyImportant = false;   // '주요만 보기' 필터
+  var groupByTopic = false;    // '이슈별 보기' 모드
+
+  function cardHtml(a, tokens) {
+    var hue = hueOf(a.outlet);
+    var p = a.p;
+    return '<li class="card' + (a.important ? " is-important" : "") + '">' +
+      '<a class="card-link" href="' + escapeHtml(a.url) + '" target="_blank" rel="noopener noreferrer">' +
+        '<div class="card-top">' +
+          (a.important ? '<span class="imp-badge">🔴 주요</span>' : "") +
+          (a.topic ? '<span class="topic-badge">#' + highlight(a.topic, tokens) + '</span>' : "") +
+          '<span class="badge" style="--h:' + hue + '" title="' + escapeHtml(a.outlet) + '">' +
+            highlight(a.outlet, tokens) + '</span>' +
+          '<span class="card-date">' + p.y + "." + p.mo + "." + p.d + "</span>" +
+        "</div>" +
+        '<h3 class="card-title">' + highlight(a.title, tokens) + "</h3>" +
+        '<span class="card-host">' + highlight(a.host, tokens) + "</span>" +
+      "</a>" +
+    "</li>";
+  }
 
   function render(tokens) {
-    var groups = [];
-    var byDate = Object.create(null);
+    var html = "";
     var shown = 0;
 
-    articles.forEach(function (a) {
-      if (onlyImportant && !a.important) return;
-      if (!matches(a, tokens)) return;
-      shown++;
-      if (!byDate[a.date]) {
-        byDate[a.date] = { p: a.p, items: [] };
-        groups.push(byDate[a.date]);
-      }
-      byDate[a.date].items.push(a);
-    });
+    if (groupByTopic) {
+      var tGroups = [];
+      var byTopic = Object.create(null);
+      var misc = [];
+      articles.forEach(function (a) {
+        if (onlyImportant && !a.important) return;
+        if (!matches(a, tokens)) return;
+        shown++;
+        if (a.topic) {
+          if (!byTopic[a.topic]) {
+            byTopic[a.topic] = { name: a.topic, items: [] };
+            tGroups.push(byTopic[a.topic]);
+          }
+          byTopic[a.topic].items.push(a);
+        } else {
+          misc.push(a);
+        }
+      });
+      if (misc.length) tGroups.push({ name: "단독 · 기타", items: misc, isMisc: true });
 
-    var html = groups.map(function (g) {
-      var cards = g.items.map(function (a) {
-        var hue = hueOf(a.outlet);
-        return '<li class="card' + (a.important ? " is-important" : "") + '">' +
-          '<a class="card-link" href="' + escapeHtml(a.url) + '" target="_blank" rel="noopener noreferrer">' +
-            '<div class="card-top">' +
-              (a.important ? '<span class="imp-badge">🔴 주요</span>' : "") +
-              '<span class="badge" style="--h:' + hue + '" title="' + escapeHtml(a.outlet) + '">' +
-                highlight(a.outlet, tokens) + '</span>' +
-              '<span class="card-date">' + g.p.y + "." + g.p.mo + "." + g.p.d + "</span>" +
-            "</div>" +
-            '<h3 class="card-title">' + highlight(a.title, tokens) + "</h3>" +
-            '<span class="card-host">' + highlight(a.host, tokens) + "</span>" +
-          "</a>" +
-        "</li>";
+      html = tGroups.map(function (g) {
+        var cards = g.items.map(function (a) { return cardHtml(a, tokens); }).join("");
+        return '<section class="day">' +
+          '<h2 class="day-head">' +
+            '<span class="day-num">' + (g.isMisc ? "" : "📌 ") + escapeHtml(g.name) + "</span>" +
+            '<span class="day-count">' + g.items.length + "건</span>" +
+          "</h2>" +
+          '<ol class="cards">' + cards + "</ol>" +
+        "</section>";
       }).join("");
+    } else {
+      var groups = [];
+      var byDate = Object.create(null);
 
-      return '<section class="day">' +
-        '<h2 class="day-head">' +
-          '<span class="day-num">' + dayLabel(g.p) + "</span>" +
-          '<span class="day-week">' + KO_WEEK[g.p.w] + "요일</span>" +
-          (onlyImportant ? '<span class="day-count">주요 ' + g.items.length + "건</span>"
-                         : '<span class="day-count">' + g.items.length + "건</span>") +
-        "</h2>" +
-        '<ol class="cards">' + cards + "</ol>" +
-      "</section>";
-    }).join("");
+      articles.forEach(function (a) {
+        if (onlyImportant && !a.important) return;
+        if (!matches(a, tokens)) return;
+        shown++;
+        if (!byDate[a.date]) {
+          byDate[a.date] = { p: a.p, items: [] };
+          groups.push(byDate[a.date]);
+        }
+        byDate[a.date].items.push(a);
+      });
+
+      html = groups.map(function (g) {
+        var cards = g.items.map(function (a) { return cardHtml(a, tokens); }).join("");
+
+        return '<section class="day">' +
+          '<h2 class="day-head">' +
+            '<span class="day-num">' + dayLabel(g.p) + "</span>" +
+            '<span class="day-week">' + KO_WEEK[g.p.w] + "요일</span>" +
+            (onlyImportant ? '<span class="day-count">주요 ' + g.items.length + "건</span>"
+                           : '<span class="day-count">' + g.items.length + "건</span>") +
+          "</h2>" +
+          '<ol class="cards">' + cards + "</ol>" +
+        "</section>";
+      }).join("");
+    }
 
     feed.innerHTML = html;
     empty.hidden = shown !== 0;
@@ -222,6 +262,13 @@
 
   if (chipAll) chipAll.addEventListener("click", function () { setFilter(false); });
   if (chipImp) chipImp.addEventListener("click", function () { setFilter(true); });
+  if (chipTopic) {
+    chipTopic.addEventListener("click", function () {
+      groupByTopic = !groupByTopic;
+      chipTopic.setAttribute("aria-pressed", groupByTopic ? "true" : "false");
+      render(tokenize(input.value));
+    });
+  }
 
   /* ── 검색 동작 ── */
   var timer = null;
