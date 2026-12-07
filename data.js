@@ -1,8 +1,9 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-07T09:05:00+09:00",
+  "last_checked": "2026-12-07T12:05:00+09:00",
   "articles": [
+    {"date": "2026-12-07", "important": false, "outlet": "프레시안", "title": "화성특례시, 수도권 우주항공산업 거점 조성 속도…산학연 전문가 머리 맞대", "url": "https://www.pressian.com/pages/articles/2026120709481141139", "host": "pressian.com", "topic": "화성 우주항공 거점"},
     {"date": "2026-12-07", "important": false, "outlet": "아주경제", "title": "공공기관 지방이전 부지에 공공주택 공급… 민간 매각 제한 추진", "url": "https://www.ajunews.com/view/20261206104703194", "host": "ajunews.com", "topic": "공공기관 지방이전"},
     {"date": "2026-12-07", "important": false, "outlet": "글로벌이코노믹", "title": "넥스트젠 디펜스, KDDX 육상시험장 집중 조명…함정 건조 분리한 두뇌 개량 주목", "url": "https://www.g-enews.com/article/World/2026/12/2026120703051694120990b2dc5_1", "host": "g-enews.com"},
     {"date": "2026-12-07", "important": false, "outlet": "경제일보", "title": "마키나락스, 고양 K-DEX서 함정 정비 AI 공개…단종부품 도면도 찾는다", "url": "https://www.kyungjeilbo.com/view/20261207081509254", "host": "kyungjeilbo.com"},
