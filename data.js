@@ -1,8 +1,11 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-06T21:04:00+09:00",
+  "last_checked": "2026-12-07T09:05:00+09:00",
   "articles": [
+    {"date": "2026-12-07", "important": false, "outlet": "아주경제", "title": "공공기관 지방이전 부지에 공공주택 공급… 민간 매각 제한 추진", "url": "https://www.ajunews.com/view/20261206104703194", "host": "ajunews.com", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-07", "important": false, "outlet": "글로벌이코노믹", "title": "넥스트젠 디펜스, KDDX 육상시험장 집중 조명…함정 건조 분리한 두뇌 개량 주목", "url": "https://www.g-enews.com/article/World/2026/12/2026120703051694120990b2dc5_1", "host": "g-enews.com"},
+    {"date": "2026-12-07", "important": false, "outlet": "경제일보", "title": "마키나락스, 고양 K-DEX서 함정 정비 AI 공개…단종부품 도면도 찾는다", "url": "https://www.kyungjeilbo.com/view/20261207081509254", "host": "kyungjeilbo.com"},
     {"date": "2026-12-06", "important": false, "outlet": "파이낸셜뉴스", "title": "쑥쑥 크는 방산… 대한항공, 올 매출 1조 넘길 듯", "url": "https://www.fnnews.com/news/202612061801001597", "host": "fnnews.com"},
     {"date": "2026-12-06", "important": false, "outlet": "아주경제", "title": "정명근 화성시장, 수도권 우주항공산업 핵심거점 조성 본격화", "url": "https://www.ajunews.com/view/20261206130453376", "host": "ajunews.com", "topic": "화성 우주항공 거점"},
     {"date": "2026-12-06", "important": false, "outlet": "시그워치", "title": "한화시스템, SAR 군집위성 3,350억 계약", "url": "https://datasignal.kr/news/news-20261206-sar-3-350-8378fc7a", "host": "datasignal.kr", "topic": "SAR 군집위성"},
