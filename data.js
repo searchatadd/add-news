@@ -1,8 +1,10 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-07T12:05:00+09:00",
+  "last_checked": "2026-12-08T09:04:00+09:00",
   "articles": [
+    {"date": "2026-12-08", "important": false, "outlet": "뉴스1(스포탈코리아)", "title": "방사청, 'K-DEX 2026'에서 통합홍보관·수출상담실 운영", "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553765503", "host": "sportalkorea.com"},
+    {"date": "2026-12-07", "important": false, "outlet": "글로벌이코노믹", "title": "'탐지에서 지휘결심까지' 유투에스알 AI 대드론 통합체계 선보인다", "url": "https://www.g-enews.com/article/Global-Biz/2026/12/202612071731364353c5557f8da8_1", "host": "g-enews.com"},
     {"date": "2026-12-07", "important": false, "outlet": "프레시안", "title": "화성특례시, 수도권 우주항공산업 거점 조성 속도…산학연 전문가 머리 맞대", "url": "https://www.pressian.com/pages/articles/2026120709481141139", "host": "pressian.com", "topic": "화성 우주항공 거점"},
     {"date": "2026-12-07", "important": false, "outlet": "아주경제", "title": "공공기관 지방이전 부지에 공공주택 공급… 민간 매각 제한 추진", "url": "https://www.ajunews.com/view/20261206104703194", "host": "ajunews.com", "topic": "공공기관 지방이전"},
     {"date": "2026-12-07", "important": false, "outlet": "글로벌이코노믹", "title": "넥스트젠 디펜스, KDDX 육상시험장 집중 조명…함정 건조 분리한 두뇌 개량 주목", "url": "https://www.g-enews.com/article/World/2026/12/2026120703051694120990b2dc5_1", "host": "g-enews.com"},
@@ -43,7 +45,6 @@ window.ADD_NEWS = {
     {"date": "2026-12-02", "important": true, "outlet": "데일리방산", "title": "美 무인편대기는 미사일 쐈는데…국산 LOWUS는 1년 밀려", "url": "https://www.dailydefense.co.kr/news/articleView.html?idxno=3206", "host": "dailydefense.co.kr"},
     {"date": "2026-12-02", "important": false, "outlet": "koyo.co.kr", "title": "생기원, 우주 로봇팔 ‘K-ARM’ 및 반도체 CMP 핵심 장비기술 ‘올해의 10대 기계기술’ 선정", "url": "https://www.koyo.co.kr/html/67b299930.html", "host": "koyo.co.kr"},
     {"date": "2026-12-02", "important": false, "outlet": "연합뉴스(매일경제)", "title": "고흥이냐 제주냐…제2우주센터, 오는 9일 결정된다", "url": "https://stock.mk.co.kr/news/view/1209437", "host": "stock.mk.co.kr"},
-    {"date": "2026-12-02", "important": true, "outlet": "시민24", "title": "(국감)박지혜 국회의원, 장애인 고용률 올랐지만…부담금 내며 장애인 고용 외면하는 공공기관 여전", "url": "http://www.simin24.com/?doc=news%2Fread.htm&ns_id=151923", "host": "simin24.com"},
     {"date": "2026-12-01", "important": true, "outlet": "뉴시스", "title": "국방부 \"커넥티드 차량, 내년부터 군사시설 출입통제…정보유출 위험\"", "url": "https://www.newsis.com/view/NISX20261201_0003891209", "host": "newsis.com"},
     {"date": "2026-12-01", "important": false, "outlet": "세계타임즈", "title": "대전시 2026 무인기시스템 심포지엄 개최", "url": "https://thesegye.com/news/view/1065561912402554", "host": "thesegye.com"},
     {"date": "2026-11-30", "important": true, "outlet": "뉴시스", "title": "합참의장에 육사 출신 김규하…해병대사령관 55년 만에 진급해 합참차장 내정(종합)", "url": "https://www.newsis.com/view/NISX20261130_0003888827", "host": "newsis.com", "topic": "합참의장 인선"},
