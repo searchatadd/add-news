@@ -1,8 +1,14 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-08T12:35:00+09:00",
+  "last_checked": "2026-12-09T08:37:00+09:00",
   "articles": [
+    {"date": "2026-12-09", "important": false, "outlet": "서울경제(영문)", "title": "국방 R&D 특허, 보안 위험도별 소유권 차등 적용 제언(ADD 산업재산권 포함)", "url": "https://en.sedaily.com/business/2026/12/09/defense-rd-patents-should-be-owned-by-security-risk-level", "host": "en.sedaily.com"},
+    {"date": "2026-12-08", "important": false, "outlet": "매일경제", "title": "軍 “2040년까지 고출력 레이저로 탄도미사일 대응…전투기 엔진도 독자개발”", "url": "https://www.mk.co.kr/news/politics/12228773", "host": "mk.co.kr", "topic": "K-DEX 2026"},
+    {"date": "2026-12-08", "important": false, "outlet": "한국경제", "title": "강신철 장관 “국방 신기술 신속 도입 위해 제도 전반 개선해야”", "url": "https://www.hankyung.com/article/202612086576i", "host": "hankyung.com", "topic": "K-DEX 2026"},
+    {"date": "2026-12-08", "important": false, "outlet": "이데일리", "title": "정찰 넘어 전투기와 협업…AI 무인기 '날개'", "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02686326645676552", "host": "edaily.co.kr", "topic": "K-DEX 2026"},
+    {"date": "2026-12-08", "important": false, "outlet": "채널A 뉴스", "title": "[영상] AI 조종사가 목표물 추격…사람 빠진 '미래 전장'", "url": "https://ichannela.com/news/detail/000000563564.do", "host": "ichannela.com", "topic": "K-DEX 2026"},
+    {"date": "2026-12-08", "important": false, "outlet": "동양일보", "title": "‘공공기관 2차 이전’ 발표는 초읽기… 심의는 제자리", "url": "https://www.dynews.co.kr/news/articleView.html?idxno=877576", "host": "dynews.co.kr", "topic": "공공기관 지방이전"},
     {"date": "2026-12-08", "important": false, "outlet": "뉴스핌", "title": "李대통령 \"중앙행정기관 이전 차질 없이…2차 공공기관 이전 계획 꼼꼼히\"", "url": "https://newspim.com/news/view/20261208000378", "host": "newspim.com", "topic": "공공기관 지방이전"},
     {"date": "2026-12-08", "important": false, "outlet": "채널A 뉴스", "title": "방사청, K-방산 수출 활로 지원…절충교역 수출상담 개최", "url": "https://ichannela.com/news/detail/000000563452.do", "host": "ichannela.com", "topic": "K-DEX 2026"},
     {"date": "2026-12-08", "important": false, "outlet": "뉴스핌", "title": "강신철 국방장관, 첫 통합 지상군 방산전서 '수출 세일즈'…\"기술을 전투력으로 연결해야\"", "url": "https://np.newspim.com/news/view/20261208000595", "host": "np.newspim.com", "topic": "K-DEX 2026"},
@@ -46,12 +52,6 @@ window.ADD_NEWS = {
     {"date": "2026-12-02", "important": false, "outlet": "한국경제", "title": "모빌리티 기술까지 전장으로…카카오도 눈독 들인 38조 시장", "url": "https://www.hankyung.com/article/202612023700i", "host": "hankyung.com"},
     {"date": "2026-12-02", "important": false, "outlet": "전자신문", "title": "한남대, 군용항공기 안전성 높인다…감항인증 제도 발전 논의", "url": "https://www.etnews.com/20261202000393", "host": "etnews.com"},
     {"date": "2026-12-02", "important": false, "outlet": "스타트뉴스", "title": "대전시, 대한민국 국방반도체 핵심 거점으로", "url": "http://www.startnews.co.kr/news/articleView.html?idxno=987554", "host": "startnews.co.kr"},
-    {"date": "2026-12-02", "important": true, "outlet": "넥스트저널", "title": "커넥티드카 군사시설 출입 통제, 국산·수입차 조건 다른 국방과학연구소", "url": "https://nextjournal.kr/connected-car-military-access-criteria", "host": "nextjournal.kr"},
-    {"date": "2026-12-02", "important": true, "outlet": "데일리방산", "title": "美 무인편대기는 미사일 쐈는데…국산 LOWUS는 1년 밀려", "url": "https://www.dailydefense.co.kr/news/articleView.html?idxno=3206", "host": "dailydefense.co.kr"},
-    {"date": "2026-12-02", "important": false, "outlet": "koyo.co.kr", "title": "생기원, 우주 로봇팔 ‘K-ARM’ 및 반도체 CMP 핵심 장비기술 ‘올해의 10대 기계기술’ 선정", "url": "https://www.koyo.co.kr/html/67b299930.html", "host": "koyo.co.kr"},
-    {"date": "2026-12-02", "important": false, "outlet": "연합뉴스(매일경제)", "title": "고흥이냐 제주냐…제2우주센터, 오는 9일 결정된다", "url": "https://stock.mk.co.kr/news/view/1209437", "host": "stock.mk.co.kr"},
-    {"date": "2026-12-01", "important": true, "outlet": "뉴시스", "title": "국방부 \"커넥티드 차량, 내년부터 군사시설 출입통제…정보유출 위험\"", "url": "https://www.newsis.com/view/NISX20261201_0003891209", "host": "newsis.com"},
-    {"date": "2026-12-01", "important": false, "outlet": "세계타임즈", "title": "대전시 2026 무인기시스템 심포지엄 개최", "url": "https://thesegye.com/news/view/1065561912402554", "host": "thesegye.com"},
     {"date": "2026-11-30", "important": true, "outlet": "뉴시스", "title": "합참의장에 육사 출신 김규하…해병대사령관 55년 만에 진급해 합참차장 내정(종합)", "url": "https://www.newsis.com/view/NISX20261130_0003888827", "host": "newsis.com", "topic": "합참의장 인선"}
   ]
 };
