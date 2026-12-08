@@ -1,9 +1,14 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-08T09:04:00+09:00",
+  "last_checked": "2026-12-08T12:35:00+09:00",
   "articles": [
-    {"date": "2026-12-08", "important": false, "outlet": "뉴스1(스포탈코리아)", "title": "방사청, 'K-DEX 2026'에서 통합홍보관·수출상담실 운영", "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553765503", "host": "sportalkorea.com"},
+    {"date": "2026-12-08", "important": false, "outlet": "뉴스핌", "title": "李대통령 \"중앙행정기관 이전 차질 없이…2차 공공기관 이전 계획 꼼꼼히\"", "url": "https://newspim.com/news/view/20261208000378", "host": "newspim.com", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-08", "important": false, "outlet": "채널A 뉴스", "title": "방사청, K-방산 수출 활로 지원…절충교역 수출상담 개최", "url": "https://ichannela.com/news/detail/000000563452.do", "host": "ichannela.com", "topic": "K-DEX 2026"},
+    {"date": "2026-12-08", "important": false, "outlet": "뉴스핌", "title": "강신철 국방장관, 첫 통합 지상군 방산전서 '수출 세일즈'…\"기술을 전투력으로 연결해야\"", "url": "https://np.newspim.com/news/view/20261208000595", "host": "np.newspim.com", "topic": "K-DEX 2026"},
+    {"date": "2026-12-08", "important": false, "outlet": "위드뉴스", "title": "“역대 최대 국방비 맞나?”…국회서 6,218억 깎여 나가자 핵심 사업들 ‘초비상’", "url": "https://car.withnews.kr/military/defense-budget-70t-drone-1won", "host": "car.withnews.kr", "topic": "군집드론·2027예산"},
+    {"date": "2026-12-08", "important": false, "outlet": "시대신문", "title": "'해병대 주임무 분리' 무산…'4군 체제' 여야 이견", "url": "https://www.sidae.com/article/2026120810381331711", "host": "sidae.com"},
+    {"date": "2026-12-08", "important": false, "outlet": "뉴스1(스포탈코리아)", "title": "방사청, 'K-DEX 2026'에서 통합홍보관·수출상담실 운영", "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553765503", "host": "sportalkorea.com", "topic": "K-DEX 2026"},
     {"date": "2026-12-07", "important": false, "outlet": "글로벌이코노믹", "title": "'탐지에서 지휘결심까지' 유투에스알 AI 대드론 통합체계 선보인다", "url": "https://www.g-enews.com/article/Global-Biz/2026/12/202612071731364353c5557f8da8_1", "host": "g-enews.com"},
     {"date": "2026-12-07", "important": false, "outlet": "프레시안", "title": "화성특례시, 수도권 우주항공산업 거점 조성 속도…산학연 전문가 머리 맞대", "url": "https://www.pressian.com/pages/articles/2026120709481141139", "host": "pressian.com", "topic": "화성 우주항공 거점"},
     {"date": "2026-12-07", "important": false, "outlet": "아주경제", "title": "공공기관 지방이전 부지에 공공주택 공급… 민간 매각 제한 추진", "url": "https://www.ajunews.com/view/20261206104703194", "host": "ajunews.com", "topic": "공공기관 지방이전"},
@@ -47,10 +52,6 @@ window.ADD_NEWS = {
     {"date": "2026-12-02", "important": false, "outlet": "연합뉴스(매일경제)", "title": "고흥이냐 제주냐…제2우주센터, 오는 9일 결정된다", "url": "https://stock.mk.co.kr/news/view/1209437", "host": "stock.mk.co.kr"},
     {"date": "2026-12-01", "important": true, "outlet": "뉴시스", "title": "국방부 \"커넥티드 차량, 내년부터 군사시설 출입통제…정보유출 위험\"", "url": "https://www.newsis.com/view/NISX20261201_0003891209", "host": "newsis.com"},
     {"date": "2026-12-01", "important": false, "outlet": "세계타임즈", "title": "대전시 2026 무인기시스템 심포지엄 개최", "url": "https://thesegye.com/news/view/1065561912402554", "host": "thesegye.com"},
-    {"date": "2026-11-30", "important": true, "outlet": "뉴시스", "title": "합참의장에 육사 출신 김규하…해병대사령관 55년 만에 진급해 합참차장 내정(종합)", "url": "https://www.newsis.com/view/NISX20261130_0003888827", "host": "newsis.com", "topic": "합참의장 인선"},
-    {"date": "2026-11-30", "important": true, "outlet": "BLACK EDGE", "title": "국방과학연구소, 2026 대한민국 내부통제경영대상 ‘대상‘ 수상", "url": "https://blackedge.news/news/view.php?idx=10257", "host": "blackedge.news"},
-    {"date": "2026-11-30", "important": false, "outlet": "연합뉴스", "title": "\"대전을 국방반도체 산업 거점으로\"…산학연 간담회", "url": "https://www.yna.co.kr/view/AKR20261130060200063", "host": "yna.co.kr"},
-    {"date": "2026-11-30", "important": false, "outlet": "나우뉴스", "title": "中 무기 없는데 韓 천궁-Ⅱ·엘샘 나란히…아랍 매체가 주목한 방공체계 11종 [밀리터리+]", "url": "https://nownews.seoul.co.kr/news/newsView.php?id=20261130601022", "host": "nownews.seoul.co.kr"},
-    {"date": "2026-11-30", "important": false, "outlet": "뉴시스", "title": "제2우주센터 입지 발표 임박…전남광주, 고흥 유치 총력", "url": "https://www.newsis.com/view/NISX20261130_0003888543", "host": "newsis.com"}
+    {"date": "2026-11-30", "important": true, "outlet": "뉴시스", "title": "합참의장에 육사 출신 김규하…해병대사령관 55년 만에 진급해 합참차장 내정(종합)", "url": "https://www.newsis.com/view/NISX20261130_0003888827", "host": "newsis.com", "topic": "합참의장 인선"}
   ]
 };
