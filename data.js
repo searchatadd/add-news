@@ -1,8 +1,15 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-09T08:37:00+09:00",
+  "last_checked": "2026-12-09T12:36:00+09:00",
   "articles": [
+    {"date": "2026-12-09", "important": false, "outlet": "파이낸셜뉴스", "title": "방사청, '무기체계 통합체계지원(IPS)' 업무 발전방안 토론회 개최(ADD 등 80여 명 참석)", "url": "https://www.fnnews.com/news/202612090818086132", "host": "fnnews.com"},
+    {"date": "2026-12-09", "important": false, "outlet": "코요(KOYO)", "title": "생기원 우주 로봇팔 'K-ARM' 올해의 10대 기계기술 선정(ADD·항우연과 위성 협력 추진)", "url": "https://www.koyo.co.kr/html/67b299930.html", "host": "koyo.co.kr"},
+    {"date": "2026-12-09", "important": false, "outlet": "파이낸셜뉴스", "title": "1조원 규모 제2우주센터 입지 오늘 결정(제주 해상발사 사례로 ADD 고체발사체 언급)", "url": "https://www.fnnews.com/news/202612090908368672", "host": "fnnews.com"},
+    {"date": "2026-12-09", "important": false, "outlet": "TV조선", "title": "[영상] 계단 오르고 물속까지…총성 방향도 탐지하는 '국산 로봇 군견(라이보)'", "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990099.html", "host": "news.tvchosun.com", "topic": "K-DEX 2026"},
+    {"date": "2026-12-09", "important": false, "outlet": "ZDNet korea", "title": "이순진 전 합참의장 \"장병이 피부로 느낄 수 있는 국방 AI 필요\"", "url": "https://zdnet.co.kr/view/?no=20261209102619", "host": "zdnet.co.kr", "topic": "K-DEX 2026"},
+    {"date": "2026-12-09", "important": false, "outlet": "파이낸셜뉴스", "title": "지방이전 발표 초읽기(14일 의결·15일 발표 관측)…공제회·KIC '금융기관 예외' 건의", "url": "https://www.fnnews.com/news/202612091031559197", "host": "fnnews.com", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-09", "important": false, "outlet": "연합뉴스", "title": "박수현 충남지사 \"2030 행정통합 추진 충남·대전에 공공기관 우선 배치를\"", "url": "https://www.yna.co.kr/view/AKR20261209050500063?section=local%2Fdaejeon-chungnam-sejong%2Findex", "host": "yna.co.kr", "topic": "공공기관 지방이전"},
     {"date": "2026-12-09", "important": false, "outlet": "서울경제(영문)", "title": "국방 R&D 특허, 보안 위험도별 소유권 차등 적용 제언(ADD 산업재산권 포함)", "url": "https://en.sedaily.com/business/2026/12/09/defense-rd-patents-should-be-owned-by-security-risk-level", "host": "en.sedaily.com"},
     {"date": "2026-12-08", "important": false, "outlet": "매일경제", "title": "軍 “2040년까지 고출력 레이저로 탄도미사일 대응…전투기 엔진도 독자개발”", "url": "https://www.mk.co.kr/news/politics/12228773", "host": "mk.co.kr", "topic": "K-DEX 2026"},
     {"date": "2026-12-08", "important": false, "outlet": "한국경제", "title": "강신철 장관 “국방 신기술 신속 도입 위해 제도 전반 개선해야”", "url": "https://www.hankyung.com/article/202612086576i", "host": "hankyung.com", "topic": "K-DEX 2026"},
@@ -45,13 +52,6 @@ window.ADD_NEWS = {
     {"date": "2026-12-03", "important": true, "outlet": "연합뉴스", "title": "육군총장·공군총장·해병대사령관 취임…\"국민 신뢰받는 軍으로\"(종합) (권대원·김준호·박성순 취임)", "url": "https://www.yna.co.kr/view/AKR20261203092451504", "host": "yna.co.kr"},
     {"date": "2026-12-03", "important": false, "outlet": "한국경제", "title": "[시론] K방산의 넥스트 10년", "url": "https://www.hankyung.com/article/2026120382781", "host": "hankyung.com"},
     {"date": "2026-12-03", "important": false, "outlet": "한국경제TV", "title": "민간 기술을 군 전력으로…K-방산 혁신 생태계 조성 위해 민·군 맞손", "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612030177", "host": "wowtv.co.kr"},
-    {"date": "2026-12-03", "important": false, "outlet": "비즈페이퍼", "title": "에스지아이코리아, 국방과학연구소와 '기체해셕용 EWS' 계약 체결", "url": "https://bizpaper.co.kr/news/2026120297c023aa", "host": "bizpaper.co.kr"},
-    {"date": "2026-12-03", "important": false, "outlet": "비즈페이퍼", "title": "마이크로인피니티, 국방과학연구소와 '양자 복합 센서 제어 및 신호처리 시스템 제작' 계약 체결", "url": "https://bizpaper.co.kr/news/2026120262bcd8e1", "host": "bizpaper.co.kr"},
-    {"date": "2026-12-03", "important": false, "outlet": "유용원의 군사세계(BEMIL)", "title": "[BEMIL 현장취재] 차량에도, 무인기에도… 넥스윌, 20년 전자전 기술로 만든 안티드론 재머", "url": "https://bemil.chosun.com/nbrd/bbs/view.html?b_bbs_id=10168&branch=10&num=2582&pn=1", "host": "bemil.chosun.com"},
-    {"date": "2026-12-03", "important": false, "outlet": "서울뉴스1", "title": "포천시, '한국군 드론의 오늘과 미래' 세미나 및 전시회 성료", "url": "https://www.seoulnews1.com/news/articleView.html?idxno=443669", "host": "seoulnews1.com"},
-    {"date": "2026-12-02", "important": false, "outlet": "한국경제", "title": "모빌리티 기술까지 전장으로…카카오도 눈독 들인 38조 시장", "url": "https://www.hankyung.com/article/202612023700i", "host": "hankyung.com"},
-    {"date": "2026-12-02", "important": false, "outlet": "전자신문", "title": "한남대, 군용항공기 안전성 높인다…감항인증 제도 발전 논의", "url": "https://www.etnews.com/20261202000393", "host": "etnews.com"},
-    {"date": "2026-12-02", "important": false, "outlet": "스타트뉴스", "title": "대전시, 대한민국 국방반도체 핵심 거점으로", "url": "http://www.startnews.co.kr/news/articleView.html?idxno=987554", "host": "startnews.co.kr"},
     {"date": "2026-11-30", "important": true, "outlet": "뉴시스", "title": "합참의장에 육사 출신 김규하…해병대사령관 55년 만에 진급해 합참차장 내정(종합)", "url": "https://www.newsis.com/view/NISX20261130_0003888827", "host": "newsis.com", "topic": "합참의장 인선"}
   ]
 };
