@@ -1,8 +1,14 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-09T12:36:00+09:00",
+  "last_checked": "2026-12-09T21:38:00+09:00",
   "articles": [
+    {"date": "2026-12-09", "important": false, "outlet": "이데일리", "title": "국산 레이저 대공무기 '천광', 伊방산업체(레오나르도) 통해 유럽 '노크'", "url": "https://www3.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03545686645676880", "host": "www3.edaily.co.kr", "topic": "K-DEX 2026"},
+    {"date": "2026-12-09", "important": false, "outlet": "파이낸셜뉴스", "title": "NC AI·현대로템·HD현대重·대한항공 '국방AI 동맹' 체결(ADD 국방 AX 실증 참여 계획)", "url": "https://news.nate.com/view/20261209n30043", "host": "news.nate.com", "topic": "K-DEX 2026"},
+    {"date": "2026-12-09", "important": false, "outlet": "SBS 뉴스", "title": "[영상] '아시아 최대' 지상 방산 전시회 K-DEX 개막…방사청·ADD 통합홍보관 운영", "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885270", "host": "news.sbs.co.kr", "topic": "K-DEX 2026"},
+    {"date": "2026-12-09", "important": false, "outlet": "YTN 사이언스", "title": "[영상] 병사 대신 무인로봇…군 \"유·무인 복합체계 속도\"", "url": "https://science.ytn.co.kr/program/view.php?key=202612091112311682&mcd=0082", "host": "science.ytn.co.kr", "topic": "K-DEX 2026"},
+    {"date": "2026-12-09", "important": false, "outlet": "매일경제", "title": "[단독] 공공기관 2차이전 내주(15일) 발표 검토…먼저 옮기면 이주비용 지원(1,647억 확보)", "url": "https://www.mk.co.kr/news/economy/12230264", "host": "mk.co.kr", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-09", "important": false, "outlet": "쿠키뉴스", "title": "해병대 준4군체제 '입법 장벽'…국군조직법 번안 국방위 부결(위원회 대안 법사위 회부)", "url": "https://www.kukinews.com/article/view/kuk202612090122", "host": "kukinews.com"},
     {"date": "2026-12-09", "important": false, "outlet": "파이낸셜뉴스", "title": "방사청, '무기체계 통합체계지원(IPS)' 업무 발전방안 토론회 개최(ADD 등 80여 명 참석)", "url": "https://www.fnnews.com/news/202612090818086132", "host": "fnnews.com"},
     {"date": "2026-12-09", "important": false, "outlet": "코요(KOYO)", "title": "생기원 우주 로봇팔 'K-ARM' 올해의 10대 기계기술 선정(ADD·항우연과 위성 협력 추진)", "url": "https://www.koyo.co.kr/html/67b299930.html", "host": "koyo.co.kr"},
     {"date": "2026-12-09", "important": false, "outlet": "파이낸셜뉴스", "title": "1조원 규모 제2우주센터 입지 오늘 결정(제주 해상발사 사례로 ADD 고체발사체 언급)", "url": "https://www.fnnews.com/news/202612090908368672", "host": "fnnews.com"},
@@ -44,14 +50,8 @@ window.ADD_NEWS = {
     {"date": "2026-12-05", "important": false, "outlet": "위드뉴스", "title": "\"한국 포병 이렇게 달라진다고?\"…K9 포탄 수십km 날며 궤도 꺾는 신관에 '든든'", "url": "https://car.withnews.kr/military/k9-course-correction-fuze", "host": "car.withnews.kr"},
     {"date": "2026-12-04", "important": true, "outlet": "OBS경인TV", "title": "[단독] 김규하 합참의장 후보자 인사청문회, 17일 열릴 듯", "url": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546013", "host": "obsnews.co.kr", "topic": "합참의장 인선"},
     {"date": "2026-12-04", "important": false, "outlet": "조선비즈", "title": "한화시스템, 3350억 초소형 SAR 군집위성 개발 계약", "url": "https://biz.chosun.com/industry/company/2026/12/04/KHENYKQWX5FU3H2YA5TX3H5XVM/", "host": "biz.chosun.com", "topic": "SAR 군집위성"},
-    {"date": "2026-12-04", "important": false, "outlet": "조선비즈", "title": "선진국형 국방 R&D로…서울대 AI·로봇·드론·반도체 석학이 나선다", "url": "https://www.chosun.com/economy/industry-company/2026/12/04/HFRTGM3CGNSDEOJVGE2DAYLBMY/", "host": "chosun.com"},
+    {"date": "2026-12-04", "important": false, "outlet": "조선비즈", "title": "선진국형 국방 R&D로…서울대 AI·로봇·드론·반도체 석학이 나선다", "url": "https://www.chosun.com/economy/industry-company/2026/12/04/HFRTGM3CGNSDEOJVGE2DAYLBMY/", "host": "chosun.com", "topic": "SAR 군집위성"},
     {"date": "2026-12-04", "important": false, "outlet": "Combat Society", "title": "2027년 국방예산 72조 6,559억원 확정…사상 첫 70조원 돌파", "url": "https://media.combatsociety.kr/news/20261203-70b6d1", "host": "media.combatsociety.kr", "topic": "군집드론·2027예산"},
-    {"date": "2026-12-04", "important": false, "outlet": "뉴시스", "title": "방사청-법제처 현장간담회…국방반도체법 시행 앞두고 제도개선 논의", "url": "https://www.newsis.com/view/NISX20261204_0003895987", "host": "newsis.com"},
-    {"date": "2026-12-04", "important": true, "outlet": "연합뉴스", "title": "합참의장 후보자 \"북중러 안보협력 강화, 심각하게 보고 있어\" (김규하 후보자 청문회 준비 돌입)", "url": "https://www.yna.co.kr/view/AKR20261204042200504", "host": "yna.co.kr", "topic": "합참의장 인선"},
-    {"date": "2026-12-04", "important": false, "outlet": "뉴스코리아", "title": "필리핀 국방장관, 한국 방산 발전 사례 포럼서 “자국 산업 역량부터 점검”", "url": "https://www.newskorea.ne.kr/news/articleView.html?idxno=22174", "host": "newskorea.ne.kr"},
-    {"date": "2026-12-03", "important": true, "outlet": "연합뉴스", "title": "육군총장·공군총장·해병대사령관 취임…\"국민 신뢰받는 軍으로\"(종합) (권대원·김준호·박성순 취임)", "url": "https://www.yna.co.kr/view/AKR20261203092451504", "host": "yna.co.kr"},
-    {"date": "2026-12-03", "important": false, "outlet": "한국경제", "title": "[시론] K방산의 넥스트 10년", "url": "https://www.hankyung.com/article/2026120382781", "host": "hankyung.com"},
-    {"date": "2026-12-03", "important": false, "outlet": "한국경제TV", "title": "민간 기술을 군 전력으로…K-방산 혁신 생태계 조성 위해 민·군 맞손", "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612030177", "host": "wowtv.co.kr"},
-    {"date": "2026-11-30", "important": true, "outlet": "뉴시스", "title": "합참의장에 육사 출신 김규하…해병대사령관 55년 만에 진급해 합참차장 내정(종합)", "url": "https://www.newsis.com/view/NISX20261130_0003888827", "host": "newsis.com", "topic": "합참의장 인선"}
+    {"date": "2026-12-04", "important": false, "outlet": "뉴시스", "title": "방사청-법제처 현장간담회…국방반도체법 시행 앞두고 제도개선 논의", "url": "https://www.newsis.com/view/NISX20261204_0003895987", "host": "newsis.com"}
   ]
 };
