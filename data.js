@@ -1,8 +1,15 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-10T08:36:00+09:00",
+  "last_checked": "2026-12-10T12:36:00+09:00",
   "articles": [
+    {"date": "2026-12-10", "important": true, "outlet": "연합뉴스", "title": "신임 방위사업청장에 김일동 현 차장 임명(ADD 민군협력진흥원 수석연구원 경력)", "url": "https://www.yna.co.kr/view/AKR20261210095300001", "host": "yna.co.kr", "topic": "ADD 당연직 이사 인사"},
+    {"date": "2026-12-10", "important": true, "outlet": "뉴스핌", "title": "한미 합참의장 통화…진영승 의장, 후임 김규하 후보자 청문회 앞두고 사실상 '고별 통화'", "url": "https://www.newspim.com/news/view/20261210000291", "host": "newspim.com", "topic": "합참의장 인선"},
+    {"date": "2026-12-10", "important": true, "outlet": "국토교통부 정책브리핑", "title": "[해명] 2차 공공기관 지방이전 계획 발표 시기(15일설)·배치 방안 확정된 바 없어", "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977614&pWise=sub&pWiseSub=C5", "host": "korea.kr", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-10", "important": false, "outlet": "헤럴드경제", "title": "외교부·국방부 등 5개 부처 세종 이전 법안, 국회 국토위 법안소위 첫 심사 보류", "url": "https://biz.heraldcorp.com/article/10965198", "host": "biz.heraldcorp.com", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-10", "important": false, "outlet": "연합뉴스", "title": "방사청, 국방표준종합정보시스템(KDSIS) '나토(NATO) 표준 검색 시스템' 국내 첫 운영", "url": "https://www.yna.co.kr/view/AKR20261210038000504?section=industry%2Findustrial-enterprise", "host": "yna.co.kr"},
+    {"date": "2026-12-10", "important": false, "outlet": "국회의정저널", "title": "전북도, '전북 특화 방산 신기술 민·군 협력 세미나' 개최(ADD·육군본부 등 70여 명 참석)", "url": "https://xn--3e0b02e5u0ahtafds32h.com/html/view.html?idx=1280540", "host": "xn--3e0b02e5u0ahtafds32h.com"},
+    {"date": "2026-12-10", "important": false, "outlet": "파이낸셜뉴스", "title": "제주 제2우주센터 유치 무산 후 민간 해상발사 독자 추진(2023년 ADD 고체발사체 해상발사 사례 언급)", "url": "https://www.fnnews.com/news/202612100852451820", "host": "fnnews.com"},
     {"date": "2026-12-10", "important": false, "outlet": "중앙일보", "title": "“K방산의 글로벌 경쟁력, 체계 안전에서 찾자”(백상화 ADD 전 안전센터장 패널 참석)", "url": "https://www.joongang.co.kr/article/25486228", "host": "joongang.co.kr", "topic": "K-DEX 2026"},
     {"date": "2026-12-10", "important": false, "outlet": "뉴스1", "title": "내년에만 3000억 투입…공공기관 2차 지방이전(1,647억)·통폐합(700억) 등 본격화", "url": "https://www.news1.kr/economy/trend/6380063", "host": "news1.kr", "topic": "공공기관 지방이전"},
     {"date": "2026-12-09", "important": false, "outlet": "경인일보", "title": "공공기관 지방 이전 발표 임박…이르면 11일 발표 전망(국토부 최종안 제출)", "url": "https://www.kyeongin.com/article/1776286", "host": "kyeongin.com", "topic": "공공기관 지방이전"},
@@ -45,13 +52,6 @@ window.ADD_NEWS = {
     {"date": "2026-12-06", "important": false, "outlet": "강원일보", "title": "춘천출신 김규하 합참의장 후보자 “북중러 안보협력 심각···한미훈련 변화 필요”", "url": "https://www.kwnews.co.kr/article/20261206500294", "host": "kwnews.co.kr", "topic": "합참의장 인선"},
     {"date": "2026-12-06", "important": true, "outlet": "세계일보", "title": "KF-21 무장·아파치 성능개량 추가 예산 무산…72조 국방비의 명암 [박수찬의 軍]", "url": "https://www.segye.com/newsView/20261204514864", "host": "segye.com", "topic": "군집드론·2027예산"},
     {"date": "2026-12-06", "important": false, "outlet": "아시아경제", "title": "화성시, 우주항공산업 육성 본격화…수도권 핵심거점 조성 속도", "url": "https://view.asiae.co.kr/article/2026120609235767518", "host": "view.asiae.co.kr", "topic": "화성 우주항공 거점"},
-    {"date": "2026-12-06", "important": false, "outlet": "중소기업신문", "title": "대한항공 방산·항공제조 부문 매출 첫 1조 원 눈앞", "url": "https://www.smedaily.co.kr/news/articleView.html?idxno=367109", "host": "smedaily.co.kr"},
-    {"date": "2026-12-05", "important": false, "outlet": "KBS News", "title": "[자막뉴스] 군 정찰위성 소생 불가?…천억 짜린데 보상은 50억", "url": "https://www.youtube.com/watch?v=GlKA3OD1caQ", "host": "youtube.com"},
-    {"date": "2026-12-05", "important": false, "outlet": "Second Line of Defense", "title": "Korea Builds a Shore Home for KDDX’s Combat System", "url": "https://sldinfo.com/2026/12/korea-builds-a-shore-home-for-kddxs-combat-system/", "host": "sldinfo.com"},
-    {"date": "2026-12-05", "important": false, "outlet": "미디어데일", "title": "\"미사일 잡는 미사일\"…중동 하늘까지 지키는 '천궁Ⅱ'", "url": "http://www.mediadale.com/news/articleView.html?idxno=298784", "host": "mediadale.com"},
-    {"date": "2026-12-05", "important": false, "outlet": "연합뉴스(매일경제)", "title": "대전 반도체거점연구소 청신호?…'3대 메가' 연관성 강조 통했다", "url": "https://stock.mk.co.kr/news/view/1211925", "host": "stock.mk.co.kr"},
-    {"date": "2026-12-05", "important": false, "outlet": "ZDNet korea", "title": "국산 AI 써도 기업에 종속?…국방 AX 해법 '소버린 테크'", "url": "https://zdnet.co.kr/view/?no=20261204225228", "host": "zdnet.co.kr"},
-    {"date": "2026-12-05", "important": false, "outlet": "위드뉴스", "title": "\"한국 포병 이렇게 달라진다고?\"…K9 포탄 수십km 날며 궤도 꺾는 신관에 '든든'", "url": "https://car.withnews.kr/military/k9-course-correction-fuze", "host": "car.withnews.kr"},
-    {"date": "2026-12-04", "important": true, "outlet": "OBS경인TV", "title": "[단독] 김규하 합참의장 후보자 인사청문회, 17일 열릴 듯", "url": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546013", "host": "obsnews.co.kr", "topic": "합참의장 인선"}
+    {"date": "2026-12-06", "important": false, "outlet": "중소기업신문", "title": "대한항공 방산·항공제조 부문 매출 첫 1조 원 눈앞", "url": "https://www.smedaily.co.kr/news/articleView.html?idxno=367109", "host": "smedaily.co.kr"}
   ]
 };
