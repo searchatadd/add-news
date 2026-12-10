@@ -1,8 +1,14 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-10T12:36:00+09:00",
+  "last_checked": "2026-12-11T08:33:00+09:00",
   "articles": [
+    {"date": "2026-12-11", "important": true, "outlet": "스포탈코리아(뉴스1)", "title": "국회 국방위, 김규하 합참의장 후보자 인사청문회 12월 17일 오전 10시 개최 의결", "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553775465", "host": "sportalkorea.com", "topic": "합참의장 인선"},
+    {"date": "2026-12-11", "important": false, "outlet": "위드뉴스", "title": "방사청, 사거리 30% 늘린 전술지대지미사일 '우레(KTSSM-I) Block-II'(5,370억) 사업계획 승인(ADD·한화 개발)", "url": "https://car.withnews.kr/military/bank383-1207", "host": "car.withnews.kr"},
+    {"date": "2026-12-10", "important": false, "outlet": "파이낸셜뉴스", "title": "한·핀란드 국방과학기술협력 MOU 체결(과학기술자 교류·공동 R&D 확대)", "url": "https://www.fnnews.com/news/202612101431030056", "host": "fnnews.com", "topic": "K-DEX 2026"},
+    {"date": "2026-12-10", "important": false, "outlet": "뉴시스", "title": "한·핀란드, 나토(NATO) 표준 사격계산 소프트웨어(S4) 프로그램 참여 후원 MOU 체결", "url": "https://www.newsis.com/view/NISX20261210_0003903863", "host": "newsis.com", "topic": "K-DEX 2026"},
+    {"date": "2026-12-10", "important": false, "outlet": "헤럴드경제", "title": "국방반도체법 12월 10일 시행…무기체계용 국산 반도체 R&D 전액 지원·인증 우대", "url": "https://biz.heraldcorp.com/article/10965853", "host": "biz.heraldcorp.com"},
+    {"date": "2026-12-10", "important": false, "outlet": "에너지경제신문", "title": "2027년 공공기관 지방이전·기능개혁·세종 이전 예산 약 2,988억 상세 내역 공개", "url": "https://m.ekn.kr/view.php?key=20261210027261641", "host": "m.ekn.kr", "topic": "공공기관 지방이전"},
     {"date": "2026-12-10", "important": true, "outlet": "연합뉴스", "title": "신임 방위사업청장에 김일동 현 차장 임명(ADD 민군협력진흥원 수석연구원 경력)", "url": "https://www.yna.co.kr/view/AKR20261210095300001", "host": "yna.co.kr", "topic": "ADD 당연직 이사 인사"},
     {"date": "2026-12-10", "important": true, "outlet": "뉴스핌", "title": "한미 합참의장 통화…진영승 의장, 후임 김규하 후보자 청문회 앞두고 사실상 '고별 통화'", "url": "https://www.newspim.com/news/view/20261210000291", "host": "newspim.com", "topic": "합참의장 인선"},
     {"date": "2026-12-10", "important": true, "outlet": "국토교통부 정책브리핑", "title": "[해명] 2차 공공기관 지방이전 계획 발표 시기(15일설)·배치 방안 확정된 바 없어", "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977614&pWise=sub&pWiseSub=C5", "host": "korea.kr", "topic": "공공기관 지방이전"},
@@ -46,12 +52,6 @@ window.ADD_NEWS = {
     {"date": "2026-12-07", "important": false, "outlet": "경제일보", "title": "마키나락스, 고양 K-DEX서 함정 정비 AI 공개…단종부품 도면도 찾는다", "url": "https://www.kyungjeilbo.com/view/20261207081509254", "host": "kyungjeilbo.com"},
     {"date": "2026-12-06", "important": false, "outlet": "파이낸셜뉴스", "title": "쑥쑥 크는 방산… 대한항공, 올 매출 1조 넘길 듯", "url": "https://www.fnnews.com/news/202612061801001597", "host": "fnnews.com"},
     {"date": "2026-12-06", "important": false, "outlet": "아주경제", "title": "정명근 화성시장, 수도권 우주항공산업 핵심거점 조성 본격화", "url": "https://www.ajunews.com/view/20261206130453376", "host": "ajunews.com", "topic": "화성 우주항공 거점"},
-    {"date": "2026-12-06", "important": false, "outlet": "시그워치", "title": "한화시스템, SAR 군집위성 3,350억 계약", "url": "https://datasignal.kr/news/news-20261206-sar-3-350-8378fc7a", "host": "datasignal.kr", "topic": "SAR 군집위성"},
-    {"date": "2026-12-06", "important": false, "outlet": "The Defense Post", "title": "South Korea Taps Hanwha to Develop Military Radar Satellites in $254M Deal", "url": "https://thedefensepost.com/2026/12/06/south-korea-taps-hanwha-to-develop-military-radar-satellites-in-254m-deal/", "host": "thedefensepost.com", "topic": "SAR 군집위성"},
-    {"date": "2026-12-06", "important": false, "outlet": "브라보타임스", "title": "\"국방비는 깎였는데 이건 151배?\" 한국군이 갑자기 돈 쏟아부은 무기 정체", "url": "https://bravotimes.com/swarm-drone-budget-151-times-korea/", "host": "bravotimes.com", "topic": "군집드론·2027예산"},
-    {"date": "2026-12-06", "important": false, "outlet": "강원일보", "title": "춘천출신 김규하 합참의장 후보자 “북중러 안보협력 심각···한미훈련 변화 필요”", "url": "https://www.kwnews.co.kr/article/20261206500294", "host": "kwnews.co.kr", "topic": "합참의장 인선"},
-    {"date": "2026-12-06", "important": true, "outlet": "세계일보", "title": "KF-21 무장·아파치 성능개량 추가 예산 무산…72조 국방비의 명암 [박수찬의 軍]", "url": "https://www.segye.com/newsView/20261204514864", "host": "segye.com", "topic": "군집드론·2027예산"},
-    {"date": "2026-12-06", "important": false, "outlet": "아시아경제", "title": "화성시, 우주항공산업 육성 본격화…수도권 핵심거점 조성 속도", "url": "https://view.asiae.co.kr/article/2026120609235767518", "host": "view.asiae.co.kr", "topic": "화성 우주항공 거점"},
-    {"date": "2026-12-06", "important": false, "outlet": "중소기업신문", "title": "대한항공 방산·항공제조 부문 매출 첫 1조 원 눈앞", "url": "https://www.smedaily.co.kr/news/articleView.html?idxno=367109", "host": "smedaily.co.kr"}
+    {"date": "2026-12-06", "important": false, "outlet": "시그워치", "title": "한화시스템, SAR 군집위성 3,350억 계약", "url": "https://datasignal.kr/news/news-20261206-sar-3-350-8378fc7a", "host": "datasignal.kr", "topic": "SAR 군집위성"}
   ]
 };
