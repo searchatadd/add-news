@@ -1,8 +1,13 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-11T08:33:00+09:00",
+  "last_checked": "2026-12-11T12:35:00+09:00",
   "articles": [
+    {"date": "2026-12-11", "important": true, "outlet": "헤럴드경제", "title": "김일동 제15대 방위사업청장 취임…\"국방첨단전력사업법 조속 제정·한미 전방위 협력\"", "url": "https://biz.heraldcorp.com/article/10966683", "host": "biz.heraldcorp.com", "topic": "ADD 당연직 이사 인사"},
+    {"date": "2026-12-11", "important": false, "outlet": "헤럴드경제", "title": "외교·국방부 세종 이전 법안 난항에도…행안부 \"법 통과 즉시 고시\" 실무 준비 완료", "url": "https://biz.heraldcorp.com/article/10966759", "host": "biz.heraldcorp.com", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-11", "important": false, "outlet": "파이낸셜뉴스", "title": "ADD 민군협력진흥원 주관 '2026 민군기술협력 성과발표회' 대전 DCC 개최(실용화율 75.3%·피지컬 AI 확대)", "url": "https://www.fnnews.com/news/202612111036355488", "host": "fnnews.com"},
+    {"date": "2026-12-11", "important": false, "outlet": "한국일보", "title": "한국전기연구원 '제3회 국방기술 발전 세미나' 개최(ADD·방사청 등 150여 명 국방 전기화 논의)", "url": "https://www.hankookilbo.com/news/article/A2026121109150000708", "host": "hankookilbo.com"},
+    {"date": "2026-12-11", "important": false, "outlet": "뉴스투데이", "title": "한화에어로스페이스, 창원서 수출형 지상무기 7종 시연회 개최(ADD·국방위 관계자 초청)", "url": "https://news2day.co.kr/article/20261211500010", "host": "news2day.co.kr", "topic": "K-DEX 2026"},
     {"date": "2026-12-11", "important": true, "outlet": "스포탈코리아(뉴스1)", "title": "국회 국방위, 김규하 합참의장 후보자 인사청문회 12월 17일 오전 10시 개최 의결", "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553775465", "host": "sportalkorea.com", "topic": "합참의장 인선"},
     {"date": "2026-12-11", "important": false, "outlet": "위드뉴스", "title": "방사청, 사거리 30% 늘린 전술지대지미사일 '우레(KTSSM-I) Block-II'(5,370억) 사업계획 승인(ADD·한화 개발)", "url": "https://car.withnews.kr/military/bank383-1207", "host": "car.withnews.kr"},
     {"date": "2026-12-10", "important": false, "outlet": "파이낸셜뉴스", "title": "한·핀란드 국방과학기술협력 MOU 체결(과학기술자 교류·공동 R&D 확대)", "url": "https://www.fnnews.com/news/202612101431030056", "host": "fnnews.com", "topic": "K-DEX 2026"},
@@ -47,11 +52,6 @@ window.ADD_NEWS = {
     {"date": "2026-12-08", "important": false, "outlet": "뉴스1(스포탈코리아)", "title": "방사청, 'K-DEX 2026'에서 통합홍보관·수출상담실 운영", "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553765503", "host": "sportalkorea.com", "topic": "K-DEX 2026"},
     {"date": "2026-12-07", "important": false, "outlet": "글로벌이코노믹", "title": "'탐지에서 지휘결심까지' 유투에스알 AI 대드론 통합체계 선보인다", "url": "https://www.g-enews.com/article/Global-Biz/2026/12/202612071731364353c5557f8da8_1", "host": "g-enews.com"},
     {"date": "2026-12-07", "important": false, "outlet": "프레시안", "title": "화성특례시, 수도권 우주항공산업 거점 조성 속도…산학연 전문가 머리 맞대", "url": "https://www.pressian.com/pages/articles/2026120709481141139", "host": "pressian.com", "topic": "화성 우주항공 거점"},
-    {"date": "2026-12-07", "important": false, "outlet": "아주경제", "title": "공공기관 지방이전 부지에 공공주택 공급… 민간 매각 제한 추진", "url": "https://www.ajunews.com/view/20261206104703194", "host": "ajunews.com", "topic": "공공기관 지방이전"},
-    {"date": "2026-12-07", "important": false, "outlet": "글로벌이코노믹", "title": "넥스트젠 디펜스, KDDX 육상시험장 집중 조명…함정 건조 분리한 두뇌 개량 주목", "url": "https://www.g-enews.com/article/World/2026/12/2026120703051694120990b2dc5_1", "host": "g-enews.com"},
-    {"date": "2026-12-07", "important": false, "outlet": "경제일보", "title": "마키나락스, 고양 K-DEX서 함정 정비 AI 공개…단종부품 도면도 찾는다", "url": "https://www.kyungjeilbo.com/view/20261207081509254", "host": "kyungjeilbo.com"},
-    {"date": "2026-12-06", "important": false, "outlet": "파이낸셜뉴스", "title": "쑥쑥 크는 방산… 대한항공, 올 매출 1조 넘길 듯", "url": "https://www.fnnews.com/news/202612061801001597", "host": "fnnews.com"},
-    {"date": "2026-12-06", "important": false, "outlet": "아주경제", "title": "정명근 화성시장, 수도권 우주항공산업 핵심거점 조성 본격화", "url": "https://www.ajunews.com/view/20261206130453376", "host": "ajunews.com", "topic": "화성 우주항공 거점"},
-    {"date": "2026-12-06", "important": false, "outlet": "시그워치", "title": "한화시스템, SAR 군집위성 3,350억 계약", "url": "https://datasignal.kr/news/news-20261206-sar-3-350-8378fc7a", "host": "datasignal.kr", "topic": "SAR 군집위성"}
+    {"date": "2026-12-07", "important": false, "outlet": "아주경제", "title": "공공기관 지방이전 부지에 공공주택 공급… 민간 매각 제한 추진", "url": "https://www.ajunews.com/view/20261206104703194", "host": "ajunews.com", "topic": "공공기관 지방이전"}
   ]
 };
