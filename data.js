@@ -1,8 +1,9 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-11T21:33:00+09:00",
+  "last_checked": "2026-12-12T08:35:00+09:00",
   "articles": [
+    {"date": "2026-12-11", "important": false, "outlet": "더팩트(네이트)", "title": "국방대·충남대 '2027 국방 피지컬 AI 발전 전략 세미나' 개최(ADD 전문가 패널토의 참여)", "url": "https://news.nate.com/view/20261211n13882", "host": "news.nate.com"},
     {"date": "2026-12-11", "important": false, "outlet": "연합뉴스", "title": "김일동 신임 방사청장 취임 후 간담회 \"한미 조선협력 조만간 성과·완제품 수출서 공동개발로 전환\"", "url": "https://www.yna.co.kr/view/AKR20261211110100504", "host": "yna.co.kr", "topic": "ADD 당연직 이사 인사"},
     {"date": "2026-12-11", "important": false, "outlet": "딜사이트", "title": "개발은 속도전, 도입은 제자리…무인체계 발목 잡는 획득 절차(신속시범 6년 vs '천광' 5년 비교)", "url": "https://dealsite.co.kr/articles/174399", "host": "dealsite.co.kr"},
     {"date": "2026-12-11", "important": true, "outlet": "헤럴드경제", "title": "김일동 제15대 방위사업청장 취임…\"국방첨단전력사업법 조속 제정·한미 전방위 협력\"", "url": "https://biz.heraldcorp.com/article/10966683", "host": "biz.heraldcorp.com", "topic": "ADD 당연직 이사 인사"},
@@ -51,9 +52,6 @@ window.ADD_NEWS = {
     {"date": "2026-12-08", "important": false, "outlet": "뉴스핌", "title": "강신철 국방장관, 첫 통합 지상군 방산전서 '수출 세일즈'…\"기술을 전투력으로 연결해야\"", "url": "https://np.newspim.com/news/view/20261208000595", "host": "np.newspim.com", "topic": "K-DEX 2026"},
     {"date": "2026-12-08", "important": false, "outlet": "위드뉴스", "title": "“역대 최대 국방비 맞나?”…국회서 6,218억 깎여 나가자 핵심 사업들 ‘초비상’", "url": "https://car.withnews.kr/military/defense-budget-70t-drone-1won", "host": "car.withnews.kr", "topic": "군집드론·2027예산"},
     {"date": "2026-12-08", "important": false, "outlet": "시대신문", "title": "'해병대 주임무 분리' 무산…'4군 체제' 여야 이견", "url": "https://www.sidae.com/article/2026120810381331711", "host": "sidae.com"},
-    {"date": "2026-12-08", "important": false, "outlet": "뉴스1(스포탈코리아)", "title": "방사청, 'K-DEX 2026'에서 통합홍보관·수출상담실 운영", "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553765503", "host": "sportalkorea.com", "topic": "K-DEX 2026"},
-    {"date": "2026-12-07", "important": false, "outlet": "글로벌이코노믹", "title": "'탐지에서 지휘결심까지' 유투에스알 AI 대드론 통합체계 선보인다", "url": "https://www.g-enews.com/article/Global-Biz/2026/12/202612071731364353c5557f8da8_1", "host": "g-enews.com"},
-    {"date": "2026-12-07", "important": false, "outlet": "프레시안", "title": "화성특례시, 수도권 우주항공산업 거점 조성 속도…산학연 전문가 머리 맞대", "url": "https://www.pressian.com/pages/articles/2026120709481141139", "host": "pressian.com", "topic": "화성 우주항공 거점"},
-    {"date": "2026-12-07", "important": false, "outlet": "아주경제", "title": "공공기관 지방이전 부지에 공공주택 공급… 민간 매각 제한 추진", "url": "https://www.ajunews.com/view/20261206104703194", "host": "ajunews.com", "topic": "공공기관 지방이전"}
+    {"date": "2026-12-08", "important": false, "outlet": "뉴스1(스포탈코리아)", "title": "방사청, 'K-DEX 2026'에서 통합홍보관·수출상담실 운영", "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553765503", "host": "sportalkorea.com", "topic": "K-DEX 2026"}
   ]
 };
