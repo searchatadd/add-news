@@ -1,8 +1,10 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-11T12:35:00+09:00",
+  "last_checked": "2026-12-11T21:33:00+09:00",
   "articles": [
+    {"date": "2026-12-11", "important": false, "outlet": "연합뉴스", "title": "김일동 신임 방사청장 취임 후 간담회 \"한미 조선협력 조만간 성과·완제품 수출서 공동개발로 전환\"", "url": "https://www.yna.co.kr/view/AKR20261211110100504", "host": "yna.co.kr", "topic": "ADD 당연직 이사 인사"},
+    {"date": "2026-12-11", "important": false, "outlet": "딜사이트", "title": "개발은 속도전, 도입은 제자리…무인체계 발목 잡는 획득 절차(신속시범 6년 vs '천광' 5년 비교)", "url": "https://dealsite.co.kr/articles/174399", "host": "dealsite.co.kr"},
     {"date": "2026-12-11", "important": true, "outlet": "헤럴드경제", "title": "김일동 제15대 방위사업청장 취임…\"국방첨단전력사업법 조속 제정·한미 전방위 협력\"", "url": "https://biz.heraldcorp.com/article/10966683", "host": "biz.heraldcorp.com", "topic": "ADD 당연직 이사 인사"},
     {"date": "2026-12-11", "important": false, "outlet": "헤럴드경제", "title": "외교·국방부 세종 이전 법안 난항에도…행안부 \"법 통과 즉시 고시\" 실무 준비 완료", "url": "https://biz.heraldcorp.com/article/10966759", "host": "biz.heraldcorp.com", "topic": "공공기관 지방이전"},
     {"date": "2026-12-11", "important": false, "outlet": "파이낸셜뉴스", "title": "ADD 민군협력진흥원 주관 '2026 민군기술협력 성과발표회' 대전 DCC 개최(실용화율 75.3%·피지컬 AI 확대)", "url": "https://www.fnnews.com/news/202612111036355488", "host": "fnnews.com"},
