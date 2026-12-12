@@ -1,8 +1,10 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-12T08:35:00+09:00",
+  "last_checked": "2026-12-12T12:35:00+09:00",
   "articles": [
+    {"date": "2026-12-12", "important": false, "outlet": "파이낸셜뉴스", "title": "2차 공공기관 이전안 23일 전후 발표 전망…금감원·국책은행 서울 잔류 무게", "url": "https://www.fnnews.com/news/202612121149345399", "host": "fnnews.com", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-12", "important": false, "outlet": "KPI뉴스", "title": "한화에어로, 사우디 방산 현지화 속도…시험평가 전문업체와 협정(사우디 GAMI 국장 직무대행 방한 중 ADD 방문)", "url": "https://kpinews.kr/newsView/1065571445715990", "host": "kpinews.kr"},
     {"date": "2026-12-11", "important": false, "outlet": "더팩트(네이트)", "title": "국방대·충남대 '2027 국방 피지컬 AI 발전 전략 세미나' 개최(ADD 전문가 패널토의 참여)", "url": "https://news.nate.com/view/20261211n13882", "host": "news.nate.com"},
     {"date": "2026-12-11", "important": false, "outlet": "연합뉴스", "title": "김일동 신임 방사청장 취임 후 간담회 \"한미 조선협력 조만간 성과·완제품 수출서 공동개발로 전환\"", "url": "https://www.yna.co.kr/view/AKR20261211110100504", "host": "yna.co.kr", "topic": "ADD 당연직 이사 인사"},
     {"date": "2026-12-11", "important": false, "outlet": "딜사이트", "title": "개발은 속도전, 도입은 제자리…무인체계 발목 잡는 획득 절차(신속시범 6년 vs '천광' 5년 비교)", "url": "https://dealsite.co.kr/articles/174399", "host": "dealsite.co.kr"},
@@ -50,8 +52,6 @@ window.ADD_NEWS = {
     {"date": "2026-12-08", "important": false, "outlet": "뉴스핌", "title": "李대통령 \"중앙행정기관 이전 차질 없이…2차 공공기관 이전 계획 꼼꼼히\"", "url": "https://newspim.com/news/view/20261208000378", "host": "newspim.com", "topic": "공공기관 지방이전"},
     {"date": "2026-12-08", "important": false, "outlet": "채널A 뉴스", "title": "방사청, K-방산 수출 활로 지원…절충교역 수출상담 개최", "url": "https://ichannela.com/news/detail/000000563452.do", "host": "ichannela.com", "topic": "K-DEX 2026"},
     {"date": "2026-12-08", "important": false, "outlet": "뉴스핌", "title": "강신철 국방장관, 첫 통합 지상군 방산전서 '수출 세일즈'…\"기술을 전투력으로 연결해야\"", "url": "https://np.newspim.com/news/view/20261208000595", "host": "np.newspim.com", "topic": "K-DEX 2026"},
-    {"date": "2026-12-08", "important": false, "outlet": "위드뉴스", "title": "“역대 최대 국방비 맞나?”…국회서 6,218억 깎여 나가자 핵심 사업들 ‘초비상’", "url": "https://car.withnews.kr/military/defense-budget-70t-drone-1won", "host": "car.withnews.kr", "topic": "군집드론·2027예산"},
-    {"date": "2026-12-08", "important": false, "outlet": "시대신문", "title": "'해병대 주임무 분리' 무산…'4군 체제' 여야 이견", "url": "https://www.sidae.com/article/2026120810381331711", "host": "sidae.com"},
-    {"date": "2026-12-08", "important": false, "outlet": "뉴스1(스포탈코리아)", "title": "방사청, 'K-DEX 2026'에서 통합홍보관·수출상담실 운영", "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553765503", "host": "sportalkorea.com", "topic": "K-DEX 2026"}
+    {"date": "2026-12-08", "important": false, "outlet": "위드뉴스", "title": "“역대 최대 국방비 맞나?”…국회서 6,218억 깎여 나가자 핵심 사업들 ‘초비상’", "url": "https://car.withnews.kr/military/defense-budget-70t-drone-1won", "host": "car.withnews.kr", "topic": "군집드론·2027예산"}
   ]
 };
