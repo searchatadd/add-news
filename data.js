@@ -1,8 +1,11 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-12T12:35:00+09:00",
+  "last_checked": "2026-12-13T08:40:00+09:00",
   "articles": [
+    {"date": "2026-12-13", "important": true, "outlet": "이뉴스24", "title": "대한항공, '저피탐 무인편대기(LOWUS)' 기술시범기 2대 ADD 인도…이달 첫 비행·내년 2월 유인기 복합 비행 예정", "url": "https://www.inews24.com/view/2036588", "host": "inews24.com"},
+    {"date": "2026-12-12", "important": false, "outlet": "위드뉴스", "title": "한화시스템, ADD 발주 3,350억 초소형 SAR 군집위성 계약(~2031.11) 및 425사업 5기 완료 정리", "url": "https://car.withnews.kr/military/nis-only-satellite-vs-korea-sar", "host": "car.withnews.kr", "topic": "SAR 군집위성"},
+    {"date": "2026-12-12", "important": false, "outlet": "위드뉴스", "title": "국방반도체법 시행 세부 내용…해외 의존도 99% 해소 위해 국방반도체인증(3년)·지체상금 30% 감면 도입", "url": "https://car.withnews.kr/military/defense-chip-99pct", "host": "car.withnews.kr"},
     {"date": "2026-12-12", "important": false, "outlet": "파이낸셜뉴스", "title": "2차 공공기관 이전안 23일 전후 발표 전망…금감원·국책은행 서울 잔류 무게", "url": "https://www.fnnews.com/news/202612121149345399", "host": "fnnews.com", "topic": "공공기관 지방이전"},
     {"date": "2026-12-12", "important": false, "outlet": "KPI뉴스", "title": "한화에어로, 사우디 방산 현지화 속도…시험평가 전문업체와 협정(사우디 GAMI 국장 직무대행 방한 중 ADD 방문)", "url": "https://kpinews.kr/newsView/1065571445715990", "host": "kpinews.kr"},
     {"date": "2026-12-11", "important": false, "outlet": "더팩트(네이트)", "title": "국방대·충남대 '2027 국방 피지컬 AI 발전 전략 세미나' 개최(ADD 전문가 패널토의 참여)", "url": "https://news.nate.com/view/20261211n13882", "host": "news.nate.com"},
@@ -49,9 +52,6 @@ window.ADD_NEWS = {
     {"date": "2026-12-08", "important": false, "outlet": "이데일리", "title": "정찰 넘어 전투기와 협업…AI 무인기 '날개'", "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02686326645676552", "host": "edaily.co.kr", "topic": "K-DEX 2026"},
     {"date": "2026-12-08", "important": false, "outlet": "채널A 뉴스", "title": "[영상] AI 조종사가 목표물 추격…사람 빠진 '미래 전장'", "url": "https://ichannela.com/news/detail/000000563564.do", "host": "ichannela.com", "topic": "K-DEX 2026"},
     {"date": "2026-12-08", "important": false, "outlet": "동양일보", "title": "‘공공기관 2차 이전’ 발표는 초읽기… 심의는 제자리", "url": "https://www.dynews.co.kr/news/articleView.html?idxno=877576", "host": "dynews.co.kr", "topic": "공공기관 지방이전"},
-    {"date": "2026-12-08", "important": false, "outlet": "뉴스핌", "title": "李대통령 \"중앙행정기관 이전 차질 없이…2차 공공기관 이전 계획 꼼꼼히\"", "url": "https://newspim.com/news/view/20261208000378", "host": "newspim.com", "topic": "공공기관 지방이전"},
-    {"date": "2026-12-08", "important": false, "outlet": "채널A 뉴스", "title": "방사청, K-방산 수출 활로 지원…절충교역 수출상담 개최", "url": "https://ichannela.com/news/detail/000000563452.do", "host": "ichannela.com", "topic": "K-DEX 2026"},
-    {"date": "2026-12-08", "important": false, "outlet": "뉴스핌", "title": "강신철 국방장관, 첫 통합 지상군 방산전서 '수출 세일즈'…\"기술을 전투력으로 연결해야\"", "url": "https://np.newspim.com/news/view/20261208000595", "host": "np.newspim.com", "topic": "K-DEX 2026"},
-    {"date": "2026-12-08", "important": false, "outlet": "위드뉴스", "title": "“역대 최대 국방비 맞나?”…국회서 6,218억 깎여 나가자 핵심 사업들 ‘초비상’", "url": "https://car.withnews.kr/military/defense-budget-70t-drone-1won", "host": "car.withnews.kr", "topic": "군집드론·2027예산"}
+    {"date": "2026-12-08", "important": false, "outlet": "뉴스핌", "title": "李대통령 \"중앙행정기관 이전 차질 없이…2차 공공기관 이전 계획 꼼꼼히\"", "url": "https://newspim.com/news/view/20261208000378", "host": "newspim.com", "topic": "K-DEX 2026"}
   ]
 };
