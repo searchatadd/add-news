@@ -1,8 +1,10 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-13T08:40:00+09:00",
+  "last_checked": "2026-12-14T08:35:00+09:00",
   "articles": [
+    {"date": "2026-12-13", "important": false, "outlet": "글로벌이코노믹", "title": "방사청 방위사업추진위, ADD 개발 전술함대지유도탄('해룡') 3차 추가 양산 의결(2,750억 증액·총 7,450억)", "url": "https://www.g-enews.com/article/Global-Biz/2026/12/202612131451331084c5557f8da8_1", "host": "g-enews.com"},
+    {"date": "2026-12-13", "important": false, "outlet": "중도일보", "title": "조희대 대법원장 탄핵 정국 국회 공전으로 공공기관 2차 지방이전·국군사관학교 대전설치법 등 충청 현안 표류 우려", "url": "https://m.joongdo.co.kr/view.php?key=20261213010004378", "host": "m.joongdo.co.kr", "topic": "공공기관 지방이전"},
     {"date": "2026-12-13", "important": true, "outlet": "이뉴스24", "title": "대한항공, '저피탐 무인편대기(LOWUS)' 기술시범기 2대 ADD 인도…이달 첫 비행·내년 2월 유인기 복합 비행 예정", "url": "https://www.inews24.com/view/2036588", "host": "inews24.com"},
     {"date": "2026-12-12", "important": false, "outlet": "위드뉴스", "title": "한화시스템, ADD 발주 3,350억 초소형 SAR 군집위성 계약(~2031.11) 및 425사업 5기 완료 정리", "url": "https://car.withnews.kr/military/nis-only-satellite-vs-korea-sar", "host": "car.withnews.kr", "topic": "SAR 군집위성"},
     {"date": "2026-12-12", "important": false, "outlet": "위드뉴스", "title": "국방반도체법 시행 세부 내용…해외 의존도 99% 해소 위해 국방반도체인증(3년)·지체상금 30% 감면 도입", "url": "https://car.withnews.kr/military/defense-chip-99pct", "host": "car.withnews.kr"},
@@ -50,8 +52,6 @@ window.ADD_NEWS = {
     {"date": "2026-12-08", "important": false, "outlet": "매일경제", "title": "軍 “2040년까지 고출력 레이저로 탄도미사일 대응…전투기 엔진도 독자개발”", "url": "https://www.mk.co.kr/news/politics/12228773", "host": "mk.co.kr", "topic": "K-DEX 2026"},
     {"date": "2026-12-08", "important": false, "outlet": "한국경제", "title": "강신철 장관 “국방 신기술 신속 도입 위해 제도 전반 개선해야”", "url": "https://www.hankyung.com/article/202612086576i", "host": "hankyung.com", "topic": "K-DEX 2026"},
     {"date": "2026-12-08", "important": false, "outlet": "이데일리", "title": "정찰 넘어 전투기와 협업…AI 무인기 '날개'", "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02686326645676552", "host": "edaily.co.kr", "topic": "K-DEX 2026"},
-    {"date": "2026-12-08", "important": false, "outlet": "채널A 뉴스", "title": "[영상] AI 조종사가 목표물 추격…사람 빠진 '미래 전장'", "url": "https://ichannela.com/news/detail/000000563564.do", "host": "ichannela.com", "topic": "K-DEX 2026"},
-    {"date": "2026-12-08", "important": false, "outlet": "동양일보", "title": "‘공공기관 2차 이전’ 발표는 초읽기… 심의는 제자리", "url": "https://www.dynews.co.kr/news/articleView.html?idxno=877576", "host": "dynews.co.kr", "topic": "공공기관 지방이전"},
-    {"date": "2026-12-08", "important": false, "outlet": "뉴스핌", "title": "李대통령 \"중앙행정기관 이전 차질 없이…2차 공공기관 이전 계획 꼼꼼히\"", "url": "https://newspim.com/news/view/20261208000378", "host": "newspim.com", "topic": "K-DEX 2026"}
+    {"date": "2026-12-08", "important": false, "outlet": "채널A 뉴스", "title": "[영상] AI 조종사가 목표물 추격…사람 빠진 '미래 전장'", "url": "https://ichannela.com/news/detail/000000563564.do", "host": "ichannela.com", "topic": "K-DEX 2026"}
   ]
 };
