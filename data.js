@@ -1,8 +1,10 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-14T21:35:00+09:00",
+  "last_checked": "2026-12-15T08:35:00+09:00",
   "articles": [
+    {"date": "2026-12-14", "important": false, "outlet": "스포츠서울", "title": "하이라이트TV 특집 다큐 '더 쉐도우 : 미래 전장 속 K-방산' 방송…ADD·KIDA 등 제작 협력", "url": "https://www.sportsseoul.com/news/read/1656525", "host": "sportsseoul.com"},
+    {"date": "2026-12-14", "important": false, "outlet": "파이낸스투데이", "title": "한국항공우주(KAI), ADD와 맺은 'Link-K(한국형 합동전술데이터링크) 완성형 항공기 체계통합' 계약(1,409억) 종료일을 2026년 12월 14일(지급내역서 수령일)로 정정 공시", "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=406821", "host": "fntoday.co.kr"},
     {"date": "2026-12-14", "important": true, "outlet": "연합뉴스", "title": "김규하 합참의장 후보자 청문회(17일) 앞두고 자녀 사립초 위장전입 의혹 제기 및 해명(\"부동산 투기 아닌 군 복무 여건 고려, 송구\")", "url": "https://www.yna.co.kr/view/AKR20261214070751504", "host": "yna.co.kr", "topic": "합참의장 인선"},
     {"date": "2026-12-14", "important": false, "outlet": "아주경제", "title": "국회 국방위 계류 법안 369건 중 199건 미심사 적체…국방첨단전력사업법·국방인공지능법·방위산업기술보호법 등 처리 지연", "url": "https://www.ajunews.com/view/20261214130821826", "host": "ajunews.com"},
     {"date": "2026-12-14", "important": false, "outlet": "TJB", "title": "대전시, 대덕특구 연계 과학·방산 등 40개 기관 유치 종합지원대책(특공 50%·임시청사 14곳) 발표…충남도 국방 포함 50개 기관 제안", "url": "https://www.tjb.co.kr/news06/category/view/id/107265/version/1", "host": "tjb.co.kr", "topic": "공공기관 지방이전"},
@@ -50,8 +52,6 @@ window.ADD_NEWS = {
     {"date": "2026-12-09", "important": false, "outlet": "파이낸셜뉴스", "title": "방사청, '무기체계 통합체계지원(IPS)' 업무 발전방안 토론회 개최(ADD 등 80여 명 참석)", "url": "https://www.fnnews.com/news/202612090818086132", "host": "fnnews.com"},
     {"date": "2026-12-09", "important": false, "outlet": "코요(KOYO)", "title": "생기원 우주 로봇팔 'K-ARM' 올해의 10대 기계기술 선정(ADD·항우연과 위성 협력 추진)", "url": "https://www.koyo.co.kr/html/67b299930.html", "host": "koyo.co.kr"},
     {"date": "2026-12-09", "important": false, "outlet": "파이낸셜뉴스", "title": "1조원 규모 제2우주센터 입지 오늘 결정(제주 해상발사 사례로 ADD 고체발사체 언급)", "url": "https://www.fnnews.com/news/202612090908368672", "host": "fnnews.com"},
-    {"date": "2026-12-09", "important": false, "outlet": "TV조선", "title": "[영상] 계단 오르고 물속까지…총성 방향도 탐지하는 '국산 로봇 군견(라이보)'", "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990099.html", "host": "news.tvchosun.com", "topic": "K-DEX 2026"},
-    {"date": "2026-12-09", "important": false, "outlet": "ZDNet korea", "title": "이순진 전 합참의장 \"장병이 피부로 느낄 수 있는 국방 AI 필요\"", "url": "https://zdnet.co.kr/view/?no=20261209102619", "host": "zdnet.co.kr", "topic": "K-DEX 2026"},
-    {"date": "2026-12-09", "important": false, "outlet": "파이낸셜뉴스", "title": "지방이전 발표 초읽기(14일 의결·15일 발표 관측)…공제회·KIC '금융기관 예외' 건의", "url": "https://www.fnnews.com/news/202612091031559197", "host": "fnnews.com", "topic": "공공기관 지방이전"}
+    {"date": "2026-12-09", "important": false, "outlet": "TV조선", "title": "[영상] 계단 오르고 물속까지…총성 방향도 탐지하는 '국산 로봇 군견(라이보)'", "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990099.html", "host": "news.tvchosun.com", "topic": "K-DEX 2026"}
   ]
 };
