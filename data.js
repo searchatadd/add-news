@@ -1,8 +1,12 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-15T12:33:00+09:00",
+  "last_checked": "2026-12-15T21:33:00+09:00",
   "articles": [
+    {"date": "2026-12-15", "important": true, "outlet": "연합뉴스", "title": "김규하 합참의장 후보자(ADD 당연직 이사) 추가 서면답변(\"전작권 대비 연합지휘구조 검토·합동작전사 창설 언급, 지휘 통일 보장, 일본 개입 여지 없어\", 종소세 48.6만 추가 납부)", "url": "https://www.yna.co.kr/view/AKR20261215053251504", "host": "yna.co.kr", "topic": "합참의장 인선"},
+    {"date": "2026-12-15", "important": false, "outlet": "연합뉴스", "title": "서울연구원 정책포럼 \"공공기관 2차 이전, 단순 배치 넘어 수도권(R&D·금융)·비수도권 강점 연계 및 소수 대도시 집중 이전 필요\"", "url": "https://www.yna.co.kr/view/AKR20261215151300004", "host": "yna.co.kr", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-15", "important": false, "outlet": "MTN 머니투데이방송", "title": "장원준 교수 기고 \"K-방산 제2도약 위해 국방위 소위 불발된 '국방첨단전력사업법' 제정·신속전력화(MVP) 시급\"", "url": "https://news.mtn.co.kr/article/2026121517395280088", "host": "news.mtn.co.kr"},
+    {"date": "2026-12-15", "important": false, "outlet": "KFN 국방뉴스", "title": "[영상] 국방과학연구소, 국내 최초 '10km급 무선 양자암호통신' 야외 실증 성공 리포트", "url": "https://www.youtube.com/watch?v=mAfFqXTB4h0", "host": "youtube.com"},
     {"date": "2026-12-15", "important": true, "outlet": "연합뉴스", "title": "ADD, 외부 통신망 없이 일체형 광학계로 암호키를 송수신하는 '10㎞급 차량형 이동식 무선 양자암호통신' 국내 최초 개발·야외 실증 성공(드론·위성 적용 추진)", "url": "https://www.yna.co.kr/view/AKR20261215040800504", "host": "yna.co.kr"},
     {"date": "2026-12-15", "important": true, "outlet": "연합뉴스", "title": "김규하 합참의장 후보자(ADD 당연직 이사), 국회 국방위 서면답변서 제출(\"전작권 전환 여건 성숙·미와 이견 조율 가능\", 통합사관학교 창설 긍정)", "url": "https://www.yna.co.kr/view/AKR20261215053200504", "host": "yna.co.kr", "topic": "합참의장 인선"},
     {"date": "2026-12-15", "important": false, "outlet": "데일리한국", "title": "2차 공공기관 지방이전(수도권 350여 곳 대상) 이달 발표 임박 속 정주여건·가족 정착 대책은 내년 1분기 예고로 현장 우려 제기", "url": "https://daily.hankooki.com/news/articleView.html?idxno=1435531", "host": "daily.hankooki.com", "topic": "공공기관 지방이전"},
@@ -47,11 +51,6 @@ window.ADD_NEWS = {
     {"date": "2026-12-10", "important": false, "outlet": "중앙일보", "title": "“K방산의 글로벌 경쟁력, 체계 안전에서 찾자”(백상화 ADD 전 안전센터장 패널 참석)", "url": "https://www.joongang.co.kr/article/25486228", "host": "joongang.co.kr", "topic": "K-DEX 2026"},
     {"date": "2026-12-10", "important": false, "outlet": "뉴스1", "title": "내년에만 3000억 투입…공공기관 2차 지방이전(1,647억)·통폐합(700억) 등 본격화", "url": "https://www.news1.kr/economy/trend/6380063", "host": "news1.kr", "topic": "공공기관 지방이전"},
     {"date": "2026-12-09", "important": false, "outlet": "경인일보", "title": "공공기관 지방 이전 발표 임박…이르면 11일 발표 전망(국토부 최종안 제출)", "url": "https://www.kyeongin.com/article/1776286", "host": "kyeongin.com", "topic": "공공기관 지방이전"},
-    {"date": "2026-12-09", "important": false, "outlet": "포인트데일리", "title": "김병주 민주당 방산특위, K-DEX 찾아 수출 지원 논의…“수출금융·입법 서두를 것”", "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329328", "host": "pointdaily.co.kr", "topic": "K-DEX 2026"},
-    {"date": "2026-12-09", "important": false, "outlet": "이데일리", "title": "국산 레이저 대공무기 '천광', 伊방산업체(레오나르도) 통해 유럽 '노크'", "url": "https://www3.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03545686645676880", "host": "www3.edaily.co.kr", "topic": "K-DEX 2026"},
-    {"date": "2026-12-09", "important": false, "outlet": "파이낸셜뉴스", "title": "NC AI·현대로템·HD현대重·대한항공 '국방AI 동맹' 체결(ADD 국방 AX 실증 참여 계획)", "url": "https://news.nate.com/view/20261209n30043", "host": "news.nate.com", "topic": "K-DEX 2026"},
-    {"date": "2026-12-09", "important": false, "outlet": "SBS 뉴스", "title": "[영상] '아시아 최대' 지상 방산 전시회 K-DEX 개막…방사청·ADD 통합홍보관 운영", "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885270", "host": "news.sbs.co.kr", "topic": "K-DEX 2026"},
-    {"date": "2026-12-09", "important": false, "outlet": "YTN 사이언스", "title": "[영상] 병사 대신 무인로봇…군 \"유·무인 복합체계 속도\"", "url": "https://science.ytn.co.kr/program/view.php?key=202612091112311682&mcd=0082", "host": "science.ytn.co.kr", "topic": "K-DEX 2026"},
-    {"date": "2026-12-09", "important": false, "outlet": "매일경제", "title": "[단독] 공공기관 2차이전 내주(15일) 발표 검토…먼저 옮기면 이주비용 지원(1,647억 확보)", "url": "https://www.mk.co.kr/news/economy/12230264", "host": "mk.co.kr", "topic": "공공기관 지방이전"}
+    {"date": "2026-12-09", "important": false, "outlet": "포인트데일리", "title": "김병주 민주당 방산특위, K-DEX 찾아 수출 지원 논의…“수출금융·입법 서두를 것”", "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329328", "host": "pointdaily.co.kr", "topic": "K-DEX 2026"}
   ]
 };
