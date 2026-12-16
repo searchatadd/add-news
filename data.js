@@ -1,8 +1,12 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-16T12:33:00+09:00",
+  "last_checked": "2026-12-16T21:34:00+09:00",
   "articles": [
+    {"date": "2026-12-16", "important": true, "outlet": "머니투데이", "title": "김규하 합참의장 후보자(ADD 당연직 이사) 서면답변(\"전작권 전환 후 병렬형 지휘구조 도입 시 한미 합의 최신화 필요·합동작전사 창설·FOC 검증 차기 SCM 승인\")", "url": "https://www.mt.co.kr/politics/2026/12/16/2026121610535754249", "host": "mt.co.kr", "topic": "합참의장 인선"},
+    {"date": "2026-12-16", "important": false, "outlet": "연합뉴스", "title": "국토부, 오는 23일 오전 10시 '제2차 공공기관 지방이전 계획' 합동 브리핑 공식 발표 예고(수도권 350여 곳 대상·내년 선도이전 착수)", "url": "https://www.yna.co.kr/view/AKR20261216176200003", "host": "yna.co.kr", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-16", "important": false, "outlet": "세종방송", "title": "백성현 논산시장, 충남 지방정부회의서 논산 국방국가산단·ADD 국방미래기술연구센터 기반 연계 한국국방연구원(KIDA) 논산 유치 건의", "url": "http://www.sejongtv.kr/news/articleView.html?idxno=239333", "host": "sejongtv.kr", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-16", "important": false, "outlet": "쿠키뉴스", "title": "2027 국방예산(72조 6,559억) 국회 세부 증감 공개…군집드론 R&D 151억 증액·중거리자폭드론 시험평가 이견 383억 감액", "url": "https://www.kukinews.com/article/view/kuk202612160166", "host": "kukinews.com"},
     {"date": "2026-12-16", "important": true, "outlet": "세계일보", "title": "김규하 합참의장 후보자(ADD 당연직 이사) 서면답변(\"러 군사기술 이전·우크라 파병 실전경험 땐 北 감시·타격·방공 전력 단기간 향상 우려\")", "url": "https://www.segye.com/newsView/20261216508051", "host": "segye.com", "topic": "합참의장 인선"},
     {"date": "2026-12-16", "important": false, "outlet": "문화일보", "title": "방사청·ADD·기품원·방산업계, 대전청사서 K-탄약 나토(NATO) 상호운용성·수출 협의체 'Team-ACE' 회의 개최", "url": "https://www.munhwa.com/article/11639051", "host": "munhwa.com"},
     {"date": "2026-12-16", "important": false, "outlet": "뉴스인스페이스", "title": "지식재산처, 한국 '위성용 전자광학 탑재체' 최근 5년 특허 증가율 세계 1위(연 18.9%)…국내 ADD·항우연·방사청 등 출원 참여", "url": "https://www.newsinspace.kr/news/articleView.html?idxno=2483", "host": "newsinspace.kr"},
