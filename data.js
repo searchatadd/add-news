@@ -1,8 +1,11 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-16T21:34:00+09:00",
+  "last_checked": "2026-12-17T08:33:00+09:00",
   "articles": [
+    {"date": "2026-12-17", "important": true, "outlet": "뉴스1", "title": "김규하 합참의장 후보자(ADD 당연직 이사) 인사청문회 오늘(17일) 오전 10시 국회 국방위 개최…야당 보이콧 속 전작권 전환·연합연습·북핵 대응 쟁점", "url": "https://www.news1.kr/diplomacy/defense-diplomacy/6389144", "host": "news1.kr", "topic": "합참의장 인선"},
+    {"date": "2026-12-17", "important": false, "outlet": "디지털타임스", "title": "23일 10시 한성숙 총리·국토장관 '2차 공공기관 지방이전' 합동 브리핑 확정…국방·외교 등 예외 외 이전 원칙 및 내년 임차 선도이전 1,647억 반영", "url": "https://www.dt.co.kr/article/12101070", "host": "dt.co.kr", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-16", "important": false, "outlet": "국방일보", "title": "육군 7기동군단 '기동전연구소 연말 토크콘서트' 개최…ADD·국방부·방산업체 등 300여 명 참석해 아미타이거(Army TIGER) 발전 방향 논의", "url": "https://kookbang.dema.mil.kr/newsWeb/20261217/4/ATCE_CTGR_0010030000/view.do", "host": "kookbang.dema.mil.kr"},
     {"date": "2026-12-16", "important": true, "outlet": "머니투데이", "title": "김규하 합참의장 후보자(ADD 당연직 이사) 서면답변(\"전작권 전환 후 병렬형 지휘구조 도입 시 한미 합의 최신화 필요·합동작전사 창설·FOC 검증 차기 SCM 승인\")", "url": "https://www.mt.co.kr/politics/2026/12/16/2026121610535754249", "host": "mt.co.kr", "topic": "합참의장 인선"},
     {"date": "2026-12-16", "important": false, "outlet": "연합뉴스", "title": "국토부, 오는 23일 오전 10시 '제2차 공공기관 지방이전 계획' 합동 브리핑 공식 발표 예고(수도권 350여 곳 대상·내년 선도이전 착수)", "url": "https://www.yna.co.kr/view/AKR20261216176200003", "host": "yna.co.kr", "topic": "공공기관 지방이전"},
     {"date": "2026-12-16", "important": false, "outlet": "세종방송", "title": "백성현 논산시장, 충남 지방정부회의서 논산 국방국가산단·ADD 국방미래기술연구센터 기반 연계 한국국방연구원(KIDA) 논산 유치 건의", "url": "http://www.sejongtv.kr/news/articleView.html?idxno=239333", "host": "sejongtv.kr", "topic": "공공기관 지방이전"},
@@ -49,13 +52,6 @@ window.ADD_NEWS = {
     {"date": "2026-12-11", "important": false, "outlet": "위드뉴스", "title": "방사청, 사거리 30% 늘린 전술지대지미사일 '우레(KTSSM-I) Block-II'(5,370억) 사업계획 승인(ADD·한화 개발)", "url": "https://car.withnews.kr/military/bank383-1207", "host": "car.withnews.kr"},
     {"date": "2026-12-10", "important": false, "outlet": "파이낸셜뉴스", "title": "한·핀란드 국방과학기술협력 MOU 체결(과학기술자 교류·공동 R&D 확대)", "url": "https://www.fnnews.com/news/202612101431030056", "host": "fnnews.com", "topic": "K-DEX 2026"},
     {"date": "2026-12-10", "important": false, "outlet": "뉴시스", "title": "한·핀란드, 나토(NATO) 표준 사격계산 소프트웨어(S4) 프로그램 참여 후원 MOU 체결", "url": "https://www.newsis.com/view/NISX20261210_0003903863", "host": "newsis.com", "topic": "K-DEX 2026"},
-    {"date": "2026-12-10", "important": false, "outlet": "헤럴드경제", "title": "국방반도체법 12월 10일 시행…무기체계용 국산 반도체 R&D 전액 지원·인증 우대", "url": "https://biz.heraldcorp.com/article/10965853", "host": "biz.heraldcorp.com"},
-    {"date": "2026-12-10", "important": false, "outlet": "에너지경제신문", "title": "2027년 공공기관 지방이전·기능개혁·세종 이전 예산 약 2,988억 상세 내역 공개", "url": "https://m.ekn.kr/view.php?key=20261210027261641", "host": "m.ekn.kr", "topic": "공공기관 지방이전"},
-    {"date": "2026-12-10", "important": true, "outlet": "연합뉴스", "title": "신임 방위사업청장에 김일동 현 차장 임명(ADD 민군협력진흥원 수석연구원 경력)", "url": "https://www.yna.co.kr/view/AKR20261210095300001", "host": "yna.co.kr", "topic": "ADD 당연직 이사 인사"},
-    {"date": "2026-12-10", "important": true, "outlet": "뉴스핌", "title": "한미 합참의장 통화…진영승 의장, 후임 김규하 후보자 청문회 앞두고 사실상 '고별 통화'", "url": "https://www.newspim.com/news/view/20261210000291", "host": "newspim.com", "topic": "합참의장 인선"},
-    {"date": "2026-12-10", "important": true, "outlet": "국토교통부 정책브리핑", "title": "[해명] 2차 공공기관 지방이전 계획 발표 시기(15일설)·배치 방안 확정된 바 없어", "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977614&pWise=sub&pWiseSub=C5", "host": "korea.kr", "topic": "공공기관 지방이전"},
-    {"date": "2026-12-10", "important": false, "outlet": "헤럴드경제", "title": "외교부·국방부 등 5개 부처 세종 이전 법안, 국회 국토위 법안소위 첫 심사 보류", "url": "https://biz.heraldcorp.com/article/10965198", "host": "biz.heraldcorp.com", "topic": "공공기관 지방이전"},
-    {"date": "2026-12-10", "important": false, "outlet": "연합뉴스", "title": "방사청, 국방표준종합정보시스템(KDSIS) '나토(NATO) 표준 검색 시스템' 국내 첫 운영", "url": "https://www.yna.co.kr/view/AKR20261210038000504?section=industry%2Findustrial-enterprise", "host": "yna.co.kr"},
-    {"date": "2026-12-10", "important": false, "outlet": "국회의정저널", "title": "전북도, '전북 특화 방산 신기술 민·군 협력 세미나' 개최(ADD·육군본부 등 70여 명 참석)", "url": "https://xn--3e0b02e5u0ahtafds32h.com/html/view.html?idx=1280540", "host": "xn--3e0b02e5u0ahtafds32h.com"}
+    {"date": "2026-12-10", "important": false, "outlet": "헤럴드경제", "title": "국방반도체법 12월 10일 시행…무기체계용 국산 반도체 R&D 전액 지원·인증 우대", "url": "https://biz.heraldcorp.com/article/10965853", "host": "biz.heraldcorp.com"}
   ]
 };
