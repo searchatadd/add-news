@@ -1,8 +1,13 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-16T08:34:00+09:00",
+  "last_checked": "2026-12-16T12:33:00+09:00",
   "articles": [
+    {"date": "2026-12-16", "important": true, "outlet": "세계일보", "title": "김규하 합참의장 후보자(ADD 당연직 이사) 서면답변(\"러 군사기술 이전·우크라 파병 실전경험 땐 北 감시·타격·방공 전력 단기간 향상 우려\")", "url": "https://www.segye.com/newsView/20261216508051", "host": "segye.com", "topic": "합참의장 인선"},
+    {"date": "2026-12-16", "important": false, "outlet": "문화일보", "title": "방사청·ADD·기품원·방산업계, 대전청사서 K-탄약 나토(NATO) 상호운용성·수출 협의체 'Team-ACE' 회의 개최", "url": "https://www.munhwa.com/article/11639051", "host": "munhwa.com"},
+    {"date": "2026-12-16", "important": false, "outlet": "뉴스인스페이스", "title": "지식재산처, 한국 '위성용 전자광학 탑재체' 최근 5년 특허 증가율 세계 1위(연 18.9%)…국내 ADD·항우연·방사청 등 출원 참여", "url": "https://www.newsinspace.kr/news/articleView.html?idxno=2483", "host": "newsinspace.kr"},
+    {"date": "2026-12-16", "important": false, "outlet": "파이낸셜뉴스", "title": "마키나락스-LIG시스템 국방·제조 AI 협력 MOU 체결(기존 'ADD AI 참모 개발환경 구축 사업' 수주 언급)", "url": "https://www.fnnews.com/news/202612161028254138", "host": "fnnews.com"},
+    {"date": "2026-12-16", "important": false, "outlet": "산업일보(기계기술)", "title": "생기원 우주 로봇팔 'K-ARM' 올해의 10대 기계기술 선정…ADD·항우연과 위성 체계 개발 기술 협력 추진 중", "url": "https://www.koyo.co.kr/html/67b299930.html", "host": "koyo.co.kr"},
     {"date": "2026-12-16", "important": false, "outlet": "한국일보", "title": "손승호 건양대 안보대학원장 기고 \"논산 국방산단·ADD 국방미래기술연구센터 권역 중심 중소 방산기업 시험·실증 병목 해소 제언\"", "url": "https://www.hankookilbo.com/news/article/A2026121509330002254", "host": "hankookilbo.com"},
     {"date": "2026-12-15", "important": true, "outlet": "연합뉴스", "title": "김규하 합참의장 후보자(ADD 당연직 이사) 추가 서면답변(\"전작권 대비 연합지휘구조 검토·합동작전사 창설 언급, 지휘 통일 보장, 일본 개입 여지 없어\", 종소세 48.6만 추가 납부)", "url": "https://www.yna.co.kr/view/AKR20261215053251504", "host": "yna.co.kr", "topic": "합참의장 인선"},
     {"date": "2026-12-15", "important": false, "outlet": "연합뉴스", "title": "서울연구원 정책포럼 \"공공기관 2차 이전, 단순 배치 넘어 수도권(R&D·금융)·비수도권 강점 연계 및 소수 대도시 집중 이전 필요\"", "url": "https://www.yna.co.kr/view/AKR20261215151300004", "host": "yna.co.kr", "topic": "공공기관 지방이전"},
@@ -47,10 +52,6 @@ window.ADD_NEWS = {
     {"date": "2026-12-10", "important": true, "outlet": "국토교통부 정책브리핑", "title": "[해명] 2차 공공기관 지방이전 계획 발표 시기(15일설)·배치 방안 확정된 바 없어", "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977614&pWise=sub&pWiseSub=C5", "host": "korea.kr", "topic": "공공기관 지방이전"},
     {"date": "2026-12-10", "important": false, "outlet": "헤럴드경제", "title": "외교부·국방부 등 5개 부처 세종 이전 법안, 국회 국토위 법안소위 첫 심사 보류", "url": "https://biz.heraldcorp.com/article/10965198", "host": "biz.heraldcorp.com", "topic": "공공기관 지방이전"},
     {"date": "2026-12-10", "important": false, "outlet": "연합뉴스", "title": "방사청, 국방표준종합정보시스템(KDSIS) '나토(NATO) 표준 검색 시스템' 국내 첫 운영", "url": "https://www.yna.co.kr/view/AKR20261210038000504?section=industry%2Findustrial-enterprise", "host": "yna.co.kr"},
-    {"date": "2026-12-10", "important": false, "outlet": "국회의정저널", "title": "전북도, '전북 특화 방산 신기술 민·군 협력 세미나' 개최(ADD·육군본부 등 70여 명 참석)", "url": "https://xn--3e0b02e5u0ahtafds32h.com/html/view.html?idx=1280540", "host": "xn--3e0b02e5u0ahtafds32h.com"},
-    {"date": "2026-12-10", "important": false, "outlet": "파이낸셜뉴스", "title": "제주 제2우주센터 유치 무산 후 민간 해상발사 독자 추진(2023년 ADD 고체발사체 해상발사 사례 언급)", "url": "https://www.fnnews.com/news/202612100852451820", "host": "fnnews.com"},
-    {"date": "2026-12-10", "important": false, "outlet": "중앙일보", "title": "“K방산의 글로벌 경쟁력, 체계 안전에서 찾자”(백상화 ADD 전 안전센터장 패널 참석)", "url": "https://www.joongang.co.kr/article/25486228", "host": "joongang.co.kr", "topic": "K-DEX 2026"},
-    {"date": "2026-12-10", "important": false, "outlet": "뉴스1", "title": "내년에만 3000억 투입…공공기관 2차 지방이전(1,647억)·통폐합(700억) 등 본격화", "url": "https://www.news1.kr/economy/trend/6380063", "host": "news1.kr", "topic": "공공기관 지방이전"},
-    {"date": "2026-12-09", "important": false, "outlet": "경인일보", "title": "공공기관 지방 이전 발표 임박…이르면 11일 발표 전망(국토부 최종안 제출)", "url": "https://www.kyeongin.com/article/1776286", "host": "kyeongin.com", "topic": "공공기관 지방이전"}
+    {"date": "2026-12-10", "important": false, "outlet": "국회의정저널", "title": "전북도, '전북 특화 방산 신기술 민·군 협력 세미나' 개최(ADD·육군본부 등 70여 명 참석)", "url": "https://xn--3e0b02e5u0ahtafds32h.com/html/view.html?idx=1280540", "host": "xn--3e0b02e5u0ahtafds32h.com"}
   ]
 };
