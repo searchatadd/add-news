@@ -1,8 +1,12 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-17T12:33:00+09:00",
+  "last_checked": "2026-12-18T08:35:00+09:00",
   "articles": [
+    {"date": "2026-12-17", "important": true, "outlet": "연합뉴스", "title": "김규하 합참의장 후보자(ADD 당연직 이사) 인사청문회, 국민의힘 불참 속 여당·개혁신당만 참여해 '반쪽' 진행…국방위 오는 21일 전체회의서 청문보고서 채택 추진", "url": "https://www.yna.co.kr/view/AKR20261217157551001", "host": "yna.co.kr", "topic": "합참의장 인선"},
+    {"date": "2026-12-17", "important": false, "outlet": "이데일리", "title": "제6회 국방로봇학회 학술대회서 민지홍 ADD 국방AI기술연구원 2부장 강연(\"시뮬레이터·엣지 AI 외산 의존 높아, 민관 데이터 공유 및 신속 실증 패스트트랙 필요\")", "url": "https://www2.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04300086645679504", "host": "www2.edaily.co.kr"},
+    {"date": "2026-12-17", "important": false, "outlet": "연합뉴스", "title": "KAIST·국방대 '국방첨단과학기술사관학교' 운영 협약 체결…2028년 입교 목표로 매년 최대 30명 선발, 졸업 후 ADD 등 국방연구기관 6년 의무복무", "url": "https://www.yna.co.kr/view/AKR20261217129600063", "host": "yna.co.kr"},
+    {"date": "2026-12-17", "important": false, "outlet": "프레스데일리", "title": "허성무 의원, 5.5조 규모 첨단항공엔진 국산화 정책자료집 발간…내년 1월 관련 법안 발의 및 ADD 서산 해미시험장 방문해 시험 인프라 연계 점검 계획", "url": "https://pressdaily.co.kr/View.aspx?No=4364267", "host": "pressdaily.co.kr"},
     {"date": "2026-12-17", "important": true, "outlet": "연합뉴스", "title": "김규하 합참의장 후보자(ADD 당연직 이사) 인사청문회, 야당 보이콧으로 시작 못 하고 정회…오후 2시 재개 예정", "url": "https://www.yna.co.kr/view/AKR20261217083800001?section=politics%2Fall", "host": "yna.co.kr", "topic": "합참의장 인선"},
     {"date": "2026-12-17", "important": true, "outlet": "연합뉴스", "title": "방사청, 국방과학기술료 고시 개정 발령(내년 1월 시행)…ADD·방사청 이전 기술 활용 무기 최초 수출 시 기술료 50% 감면, 중소기업 70%로 상향", "url": "https://www.yna.co.kr/view/AKR20261217095900504?section=politics%2Fdefense", "host": "yna.co.kr"},
     {"date": "2026-12-17", "important": false, "outlet": "뉴스1", "title": "국방부, '국군사관학교' 전자책 발간…자운대·KAIST·ADD·ETRI 연계 충청권 첨단국방 네트워크 및 국방AI데이터센터·국방원자력안전기술원 구상 제시", "url": "https://www.news1.kr/diplomacy/defense-diplomacy/6389877", "host": "news1.kr"},
