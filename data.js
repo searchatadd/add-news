@@ -1,8 +1,13 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-17T08:33:00+09:00",
+  "last_checked": "2026-12-17T12:33:00+09:00",
   "articles": [
+    {"date": "2026-12-17", "important": true, "outlet": "연합뉴스", "title": "김규하 합참의장 후보자(ADD 당연직 이사) 인사청문회, 야당 보이콧으로 시작 못 하고 정회…오후 2시 재개 예정", "url": "https://www.yna.co.kr/view/AKR20261217083800001?section=politics%2Fall", "host": "yna.co.kr", "topic": "합참의장 인선"},
+    {"date": "2026-12-17", "important": true, "outlet": "연합뉴스", "title": "방사청, 국방과학기술료 고시 개정 발령(내년 1월 시행)…ADD·방사청 이전 기술 활용 무기 최초 수출 시 기술료 50% 감면, 중소기업 70%로 상향", "url": "https://www.yna.co.kr/view/AKR20261217095900504?section=politics%2Fdefense", "host": "yna.co.kr"},
+    {"date": "2026-12-17", "important": false, "outlet": "뉴스1", "title": "국방부, '국군사관학교' 전자책 발간…자운대·KAIST·ADD·ETRI 연계 충청권 첨단국방 네트워크 및 국방AI데이터센터·국방원자력안전기술원 구상 제시", "url": "https://www.news1.kr/diplomacy/defense-diplomacy/6389877", "host": "news1.kr"},
+    {"date": "2026-12-17", "important": false, "outlet": "파이낸셜뉴스", "title": "방사청·기품원·국기연, '2026 국방반도체 발전포럼' 개최…내년 신규 R&D 565억 투입 및 2027년 사업자 지정·신뢰성 인증 추진", "url": "https://www.fnnews.com/news/202612171015393978", "host": "fnnews.com"},
+    {"date": "2026-12-17", "important": false, "outlet": "연합뉴스", "title": "온라인상 '2차 공공기관 지방이전 지라시' 유포에 국토부 \"사실 아니다…수사 의뢰 등 엄정 대응\"", "url": "https://www.yna.co.kr/view/AKR20261217073300003", "host": "yna.co.kr", "topic": "공공기관 지방이전"},
     {"date": "2026-12-17", "important": true, "outlet": "뉴스1", "title": "김규하 합참의장 후보자(ADD 당연직 이사) 인사청문회 오늘(17일) 오전 10시 국회 국방위 개최…야당 보이콧 속 전작권 전환·연합연습·북핵 대응 쟁점", "url": "https://www.news1.kr/diplomacy/defense-diplomacy/6389144", "host": "news1.kr", "topic": "합참의장 인선"},
     {"date": "2026-12-17", "important": false, "outlet": "디지털타임스", "title": "23일 10시 한성숙 총리·국토장관 '2차 공공기관 지방이전' 합동 브리핑 확정…국방·외교 등 예외 외 이전 원칙 및 내년 임차 선도이전 1,647억 반영", "url": "https://www.dt.co.kr/article/12101070", "host": "dt.co.kr", "topic": "공공기관 지방이전"},
     {"date": "2026-12-16", "important": false, "outlet": "국방일보", "title": "육군 7기동군단 '기동전연구소 연말 토크콘서트' 개최…ADD·국방부·방산업체 등 300여 명 참석해 아미타이거(Army TIGER) 발전 방향 논의", "url": "https://kookbang.dema.mil.kr/newsWeb/20261217/4/ATCE_CTGR_0010030000/view.do", "host": "kookbang.dema.mil.kr"},
@@ -47,11 +52,6 @@ window.ADD_NEWS = {
     {"date": "2026-12-11", "important": false, "outlet": "헤럴드경제", "title": "외교·국방부 세종 이전 법안 난항에도…행안부 \"법 통과 즉시 고시\" 실무 준비 완료", "url": "https://biz.heraldcorp.com/article/10966759", "host": "biz.heraldcorp.com", "topic": "공공기관 지방이전"},
     {"date": "2026-12-11", "important": false, "outlet": "파이낸셜뉴스", "title": "ADD 민군협력진흥원 주관 '2026 민군기술협력 성과발표회' 대전 DCC 개최(실용화율 75.3%·피지컬 AI 확대)", "url": "https://www.fnnews.com/news/202612111036355488", "host": "fnnews.com"},
     {"date": "2026-12-11", "important": false, "outlet": "한국일보", "title": "한국전기연구원 '제3회 국방기술 발전 세미나' 개최(ADD·방사청 등 150여 명 국방 전기화 논의)", "url": "https://www.hankookilbo.com/news/article/A2026121109150000708", "host": "hankookilbo.com"},
-    {"date": "2026-12-11", "important": false, "outlet": "뉴스투데이", "title": "한화에어로스페이스, 창원서 수출형 지상무기 7종 시연회 개최(ADD·국방위 관계자 초청)", "url": "https://news2day.co.kr/article/20261211500010", "host": "news2day.co.kr", "topic": "K-DEX 2026"},
-    {"date": "2026-12-11", "important": true, "outlet": "스포탈코리아(뉴스1)", "title": "국회 국방위, 김규하 합참의장 후보자 인사청문회 12월 17일 오전 10시 개최 의결", "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553775465", "host": "sportalkorea.com", "topic": "합참의장 인선"},
-    {"date": "2026-12-11", "important": false, "outlet": "위드뉴스", "title": "방사청, 사거리 30% 늘린 전술지대지미사일 '우레(KTSSM-I) Block-II'(5,370억) 사업계획 승인(ADD·한화 개발)", "url": "https://car.withnews.kr/military/bank383-1207", "host": "car.withnews.kr"},
-    {"date": "2026-12-10", "important": false, "outlet": "파이낸셜뉴스", "title": "한·핀란드 국방과학기술협력 MOU 체결(과학기술자 교류·공동 R&D 확대)", "url": "https://www.fnnews.com/news/202612101431030056", "host": "fnnews.com", "topic": "K-DEX 2026"},
-    {"date": "2026-12-10", "important": false, "outlet": "뉴시스", "title": "한·핀란드, 나토(NATO) 표준 사격계산 소프트웨어(S4) 프로그램 참여 후원 MOU 체결", "url": "https://www.newsis.com/view/NISX20261210_0003903863", "host": "newsis.com", "topic": "K-DEX 2026"},
-    {"date": "2026-12-10", "important": false, "outlet": "헤럴드경제", "title": "국방반도체법 12월 10일 시행…무기체계용 국산 반도체 R&D 전액 지원·인증 우대", "url": "https://biz.heraldcorp.com/article/10965853", "host": "biz.heraldcorp.com"}
+    {"date": "2026-12-11", "important": false, "outlet": "뉴스투데이", "title": "한화에어로스페이스, 창원서 수출형 지상무기 7종 시연회 개최(ADD·국방위 관계자 초청)", "url": "https://news2day.co.kr/article/20261211500010", "host": "news2day.co.kr", "topic": "K-DEX 2026"}
   ]
 };
