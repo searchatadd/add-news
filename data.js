@@ -1,8 +1,12 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-18T08:35:00+09:00",
+  "last_checked": "2026-12-18T12:35:00+09:00",
   "articles": [
+    {"date": "2026-12-18", "important": true, "outlet": "동아일보(네이트)", "title": "ADD 독자 개발 소형무장헬기 탑재 공대지유도탄 '천검(天劍)'(정동길 연구원), 과기정통부 '2026 국가연구개발 우수성과 100선' 기계·소재 분야 최우수성과(12건) 선정", "url": "https://news.nate.com/view/20261218n01531", "host": "news.nate.com"},
+    {"date": "2026-12-18", "important": false, "outlet": "뉴스핌", "title": "K-무인기 춘추전국시대 분석…ADD 개발 한국형 장거리 자폭무인기 'K-루카스(K-LUCAS)' 2030년 이전 전력화 앞당김 및 8월 마라도함 추락 원인(발사관 결함) 언급", "url": "https://newspim.com/news/view/20261218000588", "host": "newspim.com"},
+    {"date": "2026-12-18", "important": false, "outlet": "세계일보", "title": "공군·KAI, 복좌형 KF-21 기반 전자전투임무기 'KF-21EJ' 추진(20여 대 규모)…핵심 전자전 재머는 내년 선행연구로 ADD 또는 방산업체 주관 결정 예정", "url": "https://www.segye.com/newsView/20261218503801", "host": "segye.com"},
+    {"date": "2026-12-18", "important": false, "outlet": "이데일리", "title": "국회 국방위 김병주 의원, 21일 '국방 AX 신뢰 인프라 구축전략' 토론회 개최…방산 자료 유출 47건 지적 및 국방첨단전력사업법·국방인공지능법 심사 시 데이터 무결성 검증 반영 예고", "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02515766645679832", "host": "edaily.co.kr"},
     {"date": "2026-12-17", "important": true, "outlet": "연합뉴스", "title": "김규하 합참의장 후보자(ADD 당연직 이사) 인사청문회, 국민의힘 불참 속 여당·개혁신당만 참여해 '반쪽' 진행…국방위 오는 21일 전체회의서 청문보고서 채택 추진", "url": "https://www.yna.co.kr/view/AKR20261217157551001", "host": "yna.co.kr", "topic": "합참의장 인선"},
     {"date": "2026-12-17", "important": false, "outlet": "이데일리", "title": "제6회 국방로봇학회 학술대회서 민지홍 ADD 국방AI기술연구원 2부장 강연(\"시뮬레이터·엣지 AI 외산 의존 높아, 민관 데이터 공유 및 신속 실증 패스트트랙 필요\")", "url": "https://www2.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04300086645679504", "host": "www2.edaily.co.kr"},
     {"date": "2026-12-17", "important": false, "outlet": "연합뉴스", "title": "KAIST·국방대 '국방첨단과학기술사관학교' 운영 협약 체결…2028년 입교 목표로 매년 최대 30명 선발, 졸업 후 ADD 등 국방연구기관 6년 의무복무", "url": "https://www.yna.co.kr/view/AKR20261217129600063", "host": "yna.co.kr"},
