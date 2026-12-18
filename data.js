@@ -1,8 +1,11 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-18T12:35:00+09:00",
+  "last_checked": "2026-12-19T08:33:00+09:00",
   "articles": [
+    {"date": "2026-12-19", "important": false, "outlet": "뉴시스", "title": "23일 2차 공공기관 지방이전 발표 앞두고 20일 고위당정·22일 국무회의 확정 예정…이전 대상 거론 공제회·금융권 집단 반발 확산", "url": "https://www.newsis.com/view/NISX20261218_0003914747", "host": "newsis.com", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-18", "important": true, "outlet": "연합뉴스", "title": "브런슨 주한미군사령관, 퇴임 앞둔 진영승 합참의장(ADD 당연직 이사) 환송식 개최…후임 김규하 후보자 청문회 마치고 임명 절차 대기", "url": "https://www.yna.co.kr/view/AKR20261218137500504", "host": "yna.co.kr", "topic": "합참의장 인선"},
+    {"date": "2026-12-18", "important": false, "outlet": "파이낸셜뉴스", "title": "방사청·국기연, '방산혁신기업 100' 5기 19개사 추가 선정해 목표 100개사 완수(내년 '200개사'로 확대)…ADD·기품원 양 날개 역할 언급", "url": "https://www.fnnews.com/news/202612181046185935", "host": "fnnews.com"},
     {"date": "2026-12-18", "important": true, "outlet": "동아일보(네이트)", "title": "ADD 독자 개발 소형무장헬기 탑재 공대지유도탄 '천검(天劍)'(정동길 연구원), 과기정통부 '2026 국가연구개발 우수성과 100선' 기계·소재 분야 최우수성과(12건) 선정", "url": "https://news.nate.com/view/20261218n01531", "host": "news.nate.com"},
     {"date": "2026-12-18", "important": false, "outlet": "뉴스핌", "title": "K-무인기 춘추전국시대 분석…ADD 개발 한국형 장거리 자폭무인기 'K-루카스(K-LUCAS)' 2030년 이전 전력화 앞당김 및 8월 마라도함 추락 원인(발사관 결함) 언급", "url": "https://newspim.com/news/view/20261218000588", "host": "newspim.com"},
     {"date": "2026-12-18", "important": false, "outlet": "세계일보", "title": "공군·KAI, 복좌형 KF-21 기반 전자전투임무기 'KF-21EJ' 추진(20여 대 규모)…핵심 전자전 재머는 내년 선행연구로 ADD 또는 방산업체 주관 결정 예정", "url": "https://www.segye.com/newsView/20261218503801", "host": "segye.com"},
