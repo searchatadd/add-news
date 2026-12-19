@@ -1,8 +1,10 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-19T08:33:00+09:00",
+  "last_checked": "2026-12-19T12:33:00+09:00",
   "articles": [
+    {"date": "2026-12-19", "important": false, "outlet": "한겨레", "title": "이재명 대통령, 미국 순방 중 SNS로 \"한은 독립성, 지방 이전 예외 근거 아냐…국방·외교 등 특별한 사유 외 원칙적 이전\" 공개 협조 촉구", "url": "https://www.hani.co.kr/arti/politics/politics_general/1292725.html", "host": "hani.co.kr", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-19", "important": false, "outlet": "뉴시스(네이트)", "title": "[K방산 오디세이] ADD 주관 개발 보병용 대전차 유도무기 '현궁'(부품 95% 국산화·적외선 영상(IIR) 탐색기), 무인차량·드론·무인수상정 등 무인 플랫폼 확장 모색", "url": "https://news.nate.com/view/20261219n03593", "host": "news.nate.com"},
     {"date": "2026-12-19", "important": false, "outlet": "뉴시스", "title": "23일 2차 공공기관 지방이전 발표 앞두고 20일 고위당정·22일 국무회의 확정 예정…이전 대상 거론 공제회·금융권 집단 반발 확산", "url": "https://www.newsis.com/view/NISX20261218_0003914747", "host": "newsis.com", "topic": "공공기관 지방이전"},
     {"date": "2026-12-18", "important": true, "outlet": "연합뉴스", "title": "브런슨 주한미군사령관, 퇴임 앞둔 진영승 합참의장(ADD 당연직 이사) 환송식 개최…후임 김규하 후보자 청문회 마치고 임명 절차 대기", "url": "https://www.yna.co.kr/view/AKR20261218137500504", "host": "yna.co.kr", "topic": "합참의장 인선"},
     {"date": "2026-12-18", "important": false, "outlet": "파이낸셜뉴스", "title": "방사청·국기연, '방산혁신기업 100' 5기 19개사 추가 선정해 목표 100개사 완수(내년 '200개사'로 확대)…ADD·기품원 양 날개 역할 언급", "url": "https://www.fnnews.com/news/202612181046185935", "host": "fnnews.com"},
