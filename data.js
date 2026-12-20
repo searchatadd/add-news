@@ -1,7 +1,7 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-20T21:35:00+09:00",
+  "last_checked": "2026-12-21T08:35:00+09:00",
   "articles": [
     {"date": "2026-12-20", "important": false, "outlet": "동아일보", "title": "K방산 저비용 드론 요격무기 경쟁 본격화…ADD 개발 50kW급 고출력 레이저 '천광'(한화시스템 시제 제작, 표적 드론 3대 요격·1발 2천원) 및 KAI 'K-루카스'·LIG 'L-빔+' 등 언급", "url": "https://www.donga.com/news/Economy/article/all/20261220/135232531/1", "host": "donga.com"},
     {"date": "2026-12-20", "important": false, "outlet": "동아일보", "title": "제13차 고위당정협의회서 '2차 공공기관 이전, 지역 전략산업 연계 집적 배치' 및 관련 법률 개정 긴밀 협력 합의(23일 공식 발표 앞둬)", "url": "https://www.donga.com/news/Politics/article/all/20261220/135234476/1", "host": "donga.com", "topic": "공공기관 지방이전"},
