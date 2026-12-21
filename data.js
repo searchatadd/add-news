@@ -1,8 +1,13 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-21T12:35:00+09:00",
+  "last_checked": "2026-12-22T08:35:00+09:00",
   "articles": [
+    {"date": "2026-12-22", "important": false, "outlet": "땅집고", "title": "23일 2차 공공기관 지방이전 발표 앞두고 한은·공제회 반발·산은 형평성 논란 및 1차 이전(9조 1,549억 투입·가족 동반이주율 60.6%) 성과 검증 필요 기고", "url": "https://realty.chosun.com/site/data/html_dir/2026/12/21/2026122102503.html", "host": "realty.chosun.com", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-21", "important": true, "outlet": "연합뉴스", "title": "이재명 대통령, 김규하 합동참모의장(ADD 당연직 이사) 임명안 최종 재가(내정 3주 만, 국회 국방위 민주당 단독 청문보고서 채택 당일)", "url": "https://www.yna.co.kr/view/AKR20261221169300001", "host": "yna.co.kr", "topic": "합참의장 인선"},
+    {"date": "2026-12-21", "important": true, "outlet": "순천독립신문", "title": "박성순 중장, 제39대 해병대사령관(ADD 당연직 이사) 취임 조명(12월 3일 취임, 해병대 기갑 병과 최초 사단장·사령관·1년 만의 초고속 승진)", "url": "https://www.sunchon123.com/news.php?slug=%EC%83%81%EC%82%AC%EC%B4%88%EC%88%9C%EC%B2%9C%EA%B3%A0-%EC%B6%9C%EC%8B%A0-%EB%B0%95%EC%84%B1%EC%88%9C-%EC%A4%91%EC%9E%A5-%EC%A0%9C39%EB%8C%80-%ED%95%B4%EB%B3%91%EB%8C%80%EC%82%AC%EB%A0%B9%EA%B4%80-%EC%B7%A8%EC%9E%841%EB%85%84-%EB%A7%8C%EC%9D%98-%EC%B4%88%EA%B3%A0%EC%86%8D-%EC%8A%B9%EC%A7%84-a9cce", "host": "sunchon123.com", "topic": "ADD 당연직 이사 인사"},
+    {"date": "2026-12-21", "important": false, "outlet": "매일경제", "title": "2차 공공기관 지방이전 발표 임박 속 대전시(과학·연구·산업 기관)·충남도(기후·에너지·국방 기관) 막판 유치 총력전", "url": "https://www.mk.co.kr/news/society/12239429", "host": "mk.co.kr", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-21", "important": false, "outlet": "TJB", "title": "국회 국방위 '대전 자운대 국군사관학교 설치법' 입법 공청회 개최…각 군 동창회 반대 vs 인구절벽 통합 찬성 대립(대덕특구 국방 연구기관 연계 구상)", "url": "https://www.tjb.co.kr/news05/bodo/view/id/107496/version/1", "host": "tjb.co.kr"},
     {"date": "2026-12-21", "important": true, "outlet": "뉴시스", "title": "ADD, 소형무장헬기(LAH) 공대지유도탄 '천검'(기계·소재 최우수) 외 광개토-Ⅲ 배치-Ⅱ '통합소나체계'·'수동형 레이더 기만 재밍'·'무인기 표준 프로토콜' 등 4건 과기정통부 '2026 국가연구개발 우수성과 100선' 선정", "url": "https://www.newsis.com/view/NISX20261221_0003917120", "host": "newsis.com"},
     {"date": "2026-12-21", "important": false, "outlet": "뉴데일리", "title": "23일 정부서울청사 2차 공공기관 지방이전(수도권 350여 곳 대상) 발표 앞두고 한은·농협·마사회 반발 확산…통폐합 173개 기관 월 20만 원(2년) 특별수당 등 제시", "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150128.html", "host": "biz.newdaily.co.kr", "topic": "공공기관 지방이전"},
     {"date": "2026-12-20", "important": false, "outlet": "동아일보", "title": "K방산 저비용 드론 요격무기 경쟁 본격화…ADD 개발 50kW급 고출력 레이저 '천광'(한화시스템 시제 제작, 표적 드론 3대 요격·1발 2천원) 및 KAI 'K-루카스'·LIG 'L-빔+' 등 언급", "url": "https://www.donga.com/news/Economy/article/all/20261220/135232531/1", "host": "donga.com"},
