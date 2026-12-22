@@ -1,8 +1,15 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-22T12:35:00+09:00",
+  "last_checked": "2026-12-23T08:35:00+09:00",
   "articles": [
+    {"date": "2026-12-23", "important": false, "outlet": "디지털타임스", "title": "오늘(23일) 오전 10시 제2차 공공기관 지방이전 대상·지역 공식 발표(수도권 350여 곳 검토·국방/외교 예외 원칙)", "url": "https://www.dt.co.kr/article/12102068", "host": "dt.co.kr", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-23", "important": false, "outlet": "중앙일보", "title": "김일동 방위사업청장 기고…2027년 방위력개선비 22조 2,864억·국방R&D 5조 8,911억 집행 방향(국방반도체·첨단항공엔진·MUAV 등)", "url": "https://www.joongang.co.kr/article/25490039", "host": "joongang.co.kr"},
+    {"date": "2026-12-22", "important": true, "outlet": "연합뉴스", "title": "김규하 제46대 합동참모의장(ADD 당연직 이사) 공식 취임…전작권 전환 준비·작전지휘관 회의 첫 업무(진영승 전임 의장 전역)", "url": "https://www.yna.co.kr/view/AKR20261222118351504", "host": "yna.co.kr", "topic": "합참의장 인선"},
+    {"date": "2026-12-22", "important": false, "outlet": "국방일보", "title": "[미래전장 국방우주(하)] ADD 주관 군위성통신체계Ⅲ(2026~2032, 1조 2,700억)·초소형 SAR 군집위성·KPS 사업 정리", "url": "https://kookbang.dema.mil.kr/newsWeb/20261223/1/ATCE_CTGR_0020060016/view.do", "host": "kookbang.dema.mil.kr"},
+    {"date": "2026-12-22", "important": false, "outlet": "뉴스웨이", "title": "한화시스템, ADD 발주 초소형 SAR 군집위성(3,350억) 포함 총 4,642억 위성 수주…SIA 지분 25.59% 인수로 우주사업 수직계열화", "url": "https://newsway.co.kr/news/view?ud=2026122214175592730", "host": "newsway.co.kr"},
+    {"date": "2026-12-22", "important": false, "outlet": "매일경제", "title": "방사청 국방과학기술료 고시 개정 조명…내년부터 최초 수출 50%·중소기업 70% 감면 및 전투용 적합 탈락 시 비용 보상 근거", "url": "https://www.mk.co.kr/news/business/12240319", "host": "mk.co.kr"},
+    {"date": "2026-12-22", "important": false, "outlet": "연합뉴스(YouTube)", "title": "[영상] 최신예 이지스구축함 '다산정약용함' 조기 인도(국산 통합소나체계·KVLS 탑재)", "url": "https://www.youtube.com/watch?v=nQEymTyfIJ0", "host": "youtube.com"},
     {"date": "2026-12-22", "important": false, "outlet": "포쓰저널", "title": "8,200t급 다산정약용함(국산 통합소나) 해군 인도 및 KDDX(한국형 차기 구축함, 7.8조) 사업 조명…ADD 해양연구센터(강원 삼척) 6,700㎡ 육상체계통합시험장 내년 본격 가동", "url": "https://www.4th.kr/news/articleView.html?idxno=2124665", "host": "4th.kr"},
     {"date": "2026-12-22", "important": false, "outlet": "중앙일보(네이트)", "title": "전남 고흥 외나로도 우주발사체 국가산단(2028년 착공) 2공구(106만㎡)를 ADD 우주항공 R&D 거점(국방 연계구역)으로 활용…외초리 국방용 발사장·민군 겸용 발사장 조성", "url": "https://news.nate.com/view/20261222n00184", "host": "news.nate.com"},
     {"date": "2026-12-22", "important": false, "outlet": "연합뉴스", "title": "정부 '2027년 경제정책방향' 발표…23일 발표될 2차 공공기관 이전 내년 선도 착수 및 이전지역 과학고·외고·국제고 지정·설립 신속 지원 방침", "url": "https://www.yna.co.kr/view/AKR20261221120100003", "host": "yna.co.kr", "topic": "공공기관 지방이전"},
