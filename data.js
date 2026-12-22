@@ -1,8 +1,13 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-22T08:35:00+09:00",
+  "last_checked": "2026-12-22T12:35:00+09:00",
   "articles": [
+    {"date": "2026-12-22", "important": false, "outlet": "포쓰저널", "title": "8,200t급 다산정약용함(국산 통합소나) 해군 인도 및 KDDX(한국형 차기 구축함, 7.8조) 사업 조명…ADD 해양연구센터(강원 삼척) 6,700㎡ 육상체계통합시험장 내년 본격 가동", "url": "https://www.4th.kr/news/articleView.html?idxno=2124665", "host": "4th.kr"},
+    {"date": "2026-12-22", "important": false, "outlet": "중앙일보(네이트)", "title": "전남 고흥 외나로도 우주발사체 국가산단(2028년 착공) 2공구(106만㎡)를 ADD 우주항공 R&D 거점(국방 연계구역)으로 활용…외초리 국방용 발사장·민군 겸용 발사장 조성", "url": "https://news.nate.com/view/20261222n00184", "host": "news.nate.com"},
+    {"date": "2026-12-22", "important": false, "outlet": "연합뉴스", "title": "정부 '2027년 경제정책방향' 발표…23일 발표될 2차 공공기관 이전 내년 선도 착수 및 이전지역 과학고·외고·국제고 지정·설립 신속 지원 방침", "url": "https://www.yna.co.kr/view/AKR20261221120100003", "host": "yna.co.kr", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-22", "important": false, "outlet": "쿠키뉴스", "title": "이재명 정부 첫 국방전략서(NDS), 군무회의 마치고 대통령 재가만 남아…향후 합동군사전략서(JMS)·국방과학기술 기본계획(DSTIMP)·예산 편성의 근거 문서", "url": "https://www.kukinews.com/article/view/kuk202612220058", "host": "kukinews.com"},
+    {"date": "2026-12-22", "important": false, "outlet": "시대신문(네이트)", "title": "[무인전쟁 시대, K-드론의 길①] 여야 발의 국방첨단전력사업법안(신속획득법) 11/25 국방위 법안소위 불발·2027년 드론/대드론 예산 7,746억(국방비 1.07%) 분석", "url": "https://news.nate.com/view/20261222n02662", "host": "news.nate.com"},
     {"date": "2026-12-22", "important": false, "outlet": "땅집고", "title": "23일 2차 공공기관 지방이전 발표 앞두고 한은·공제회 반발·산은 형평성 논란 및 1차 이전(9조 1,549억 투입·가족 동반이주율 60.6%) 성과 검증 필요 기고", "url": "https://realty.chosun.com/site/data/html_dir/2026/12/21/2026122102503.html", "host": "realty.chosun.com", "topic": "공공기관 지방이전"},
     {"date": "2026-12-21", "important": true, "outlet": "연합뉴스", "title": "이재명 대통령, 김규하 합동참모의장(ADD 당연직 이사) 임명안 최종 재가(내정 3주 만, 국회 국방위 민주당 단독 청문보고서 채택 당일)", "url": "https://www.yna.co.kr/view/AKR20261221169300001", "host": "yna.co.kr", "topic": "합참의장 인선"},
     {"date": "2026-12-21", "important": true, "outlet": "순천독립신문", "title": "박성순 중장, 제39대 해병대사령관(ADD 당연직 이사) 취임 조명(12월 3일 취임, 해병대 기갑 병과 최초 사단장·사령관·1년 만의 초고속 승진)", "url": "https://www.sunchon123.com/news.php?slug=%EC%83%81%EC%82%AC%EC%B4%88%EC%88%9C%EC%B2%9C%EA%B3%A0-%EC%B6%9C%EC%8B%A0-%EB%B0%95%EC%84%B1%EC%88%9C-%EC%A4%91%EC%9E%A5-%EC%A0%9C39%EB%8C%80-%ED%95%B4%EB%B3%91%EB%8C%80%EC%82%AC%EB%A0%B9%EA%B4%80-%EC%B7%A8%EC%9E%841%EB%85%84-%EB%A7%8C%EC%9D%98-%EC%B4%88%EA%B3%A0%EC%86%8D-%EC%8A%B9%EC%A7%84-a9cce", "host": "sunchon123.com", "topic": "ADD 당연직 이사 인사"},
