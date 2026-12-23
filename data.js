@@ -1,8 +1,17 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-23T08:35:00+09:00",
+  "last_checked": "2026-12-23T12:35:00+09:00",
   "articles": [
+    {"date": "2026-12-23", "important": true, "outlet": "뉴시스", "title": "KIST 설립 60년 만에 대전행…ADD 부설 국방신속획득기술연구원(신속원) 포함 대전 19곳(과기·R&D 8곳) 이전 확정, 내년 하반기 착수", "url": "https://www.newsis.com/view/NISX20261223_0003920728", "host": "newsis.com", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-23", "important": true, "outlet": "쿠키뉴스", "title": "제2차 공공기관 이전 확정…국방부 세종행 명시(시기·청사·합참 동반 여부는 미정), KIDA 계룡·국방전직교육원 천안·신속원 대전·군인공제회 전북 배치", "url": "https://www.kukinews.com/article/view/kuk202612230044", "host": "kukinews.com", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-23", "important": true, "outlet": "연합뉴스", "title": "[표] 제2차 공공기관 지방이전 계획(174개 기관) 지역별 전체 배치표 공개", "url": "https://www.yna.co.kr/view/AKR20261223062100001", "host": "yna.co.kr", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-23", "important": true, "outlet": "뉴시스", "title": "대전시, 19개 공공기관 2032년까지 이전 완료 목표…임시청사 후보지 14곳 활용·행정부시장 총괄 TF 가동", "url": "https://www.newsis.com/view/NISX20261223_0003921012", "host": "newsis.com", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-23", "important": true, "outlet": "태안저널", "title": "2025년 행정심판 승소 이후 2026.8.1~12.30 석도 동쪽 0.5km 해상 공유수면 허가 등재 확인…ADD 접안시설 재개 여부 해명 요구(신청인·목적 미확인)", "url": "https://taeanjournal.com/View.aspx?No=4370987", "host": "taeanjournal.com", "topic": "태안 석도 시험장"},
+    {"date": "2026-12-23", "important": false, "outlet": "연합뉴스", "title": "강신철 국방부 장관(ADD 당연직 이사) \"전작권 전환 시 작계 당연히 업데이트\" 첫 명시적 언급(국방부는 \"구체 논의 없음\" 설명)", "url": "https://www.yna.co.kr/view/AKR20261223038600504", "host": "yna.co.kr"},
+    {"date": "2026-12-23", "important": false, "outlet": "연합뉴스", "title": "국산 장거리레이더 양산 착수(LIG D&A 2,559억 계약·2030년 전력화 목표, 탐지거리 25%·정확도 20% 향상)", "url": "https://www.yna.co.kr/view/AKR20261223061700504", "host": "yna.co.kr"},
+    {"date": "2026-12-23", "important": false, "outlet": "OBS경인TV", "title": "[단독] 대장 6명 인사 한 달 만인 12월 30일쯤 중장급 이하 장성 후속 진급·보직 인사 단행 전망", "url": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548070", "host": "obsnews.co.kr"},
+    {"date": "2026-12-23", "important": false, "outlet": "koyo.co.kr", "title": "생기원 우주 로봇팔 'K-ARM', 올해의 10대 기계기술 선정…ADD·항우연과 위성 체계 개발 기술 협력 추진 중", "url": "https://www.koyo.co.kr/html/67b299930.html", "host": "koyo.co.kr"},
     {"date": "2026-12-23", "important": false, "outlet": "디지털타임스", "title": "오늘(23일) 오전 10시 제2차 공공기관 지방이전 대상·지역 공식 발표(수도권 350여 곳 검토·국방/외교 예외 원칙)", "url": "https://www.dt.co.kr/article/12102068", "host": "dt.co.kr", "topic": "공공기관 지방이전"},
     {"date": "2026-12-23", "important": false, "outlet": "중앙일보", "title": "김일동 방위사업청장 기고…2027년 방위력개선비 22조 2,864억·국방R&D 5조 8,911억 집행 방향(국방반도체·첨단항공엔진·MUAV 등)", "url": "https://www.joongang.co.kr/article/25490039", "host": "joongang.co.kr"},
     {"date": "2026-12-22", "important": true, "outlet": "연합뉴스", "title": "김규하 제46대 합동참모의장(ADD 당연직 이사) 공식 취임…전작권 전환 준비·작전지휘관 회의 첫 업무(진영승 전임 의장 전역)", "url": "https://www.yna.co.kr/view/AKR20261222118351504", "host": "yna.co.kr", "topic": "합참의장 인선"},
@@ -53,7 +62,6 @@ window.ADD_NEWS = {
     {"date": "2026-12-16", "important": false, "outlet": "문화일보", "title": "방사청·ADD·기품원·방산업계, 대전청사서 K-탄약 나토(NATO) 상호운용성·수출 협의체 'Team-ACE' 회의 개최", "url": "https://www.munhwa.com/article/11639051", "host": "munhwa.com"},
     {"date": "2026-12-16", "important": false, "outlet": "뉴스인스페이스", "title": "지식재산처, 한국 '위성용 전자광학 탑재체' 최근 5년 특허 증가율 세계 1위(연 18.9%)…국내 ADD·항우연·방사청 등 출원 참여", "url": "https://www.newsinspace.kr/news/articleView.html?idxno=2483", "host": "newsinspace.kr"},
     {"date": "2026-12-16", "important": false, "outlet": "파이낸셜뉴스", "title": "마키나락스-LIG시스템 국방·제조 AI 협력 MOU 체결(기존 'ADD AI 참모 개발환경 구축 사업' 수주 언급)", "url": "https://www.fnnews.com/news/202612161028254138", "host": "fnnews.com"},
-    {"date": "2026-12-16", "important": false, "outlet": "산업일보(기계기술)", "title": "생기원 우주 로봇팔 'K-ARM' 올해의 10대 기계기술 선정…ADD·항우연과 위성 체계 개발 기술 협력 추진 중", "url": "https://www.koyo.co.kr/html/67b299930.html", "host": "koyo.co.kr"},
     {"date": "2026-12-16", "important": false, "outlet": "한국일보", "title": "손승호 건양대 안보대학원장 기고 \"논산 국방산단·ADD 국방미래기술연구센터 권역 중심 중소 방산기업 시험·실증 병목 해소 제언\"", "url": "https://www.hankookilbo.com/news/article/A2026121509330002254", "host": "hankookilbo.com"},
     {"date": "2026-12-15", "important": true, "outlet": "연합뉴스", "title": "김규하 합참의장 후보자(ADD 당연직 이사) 추가 서면답변(\"전작권 대비 연합지휘구조 검토·합동작전사 창설 언급, 지휘 통일 보장, 일본 개입 여지 없어\", 종소세 48.6만 추가 납부)", "url": "https://www.yna.co.kr/view/AKR20261215053251504", "host": "yna.co.kr", "topic": "합참의장 인선"},
     {"date": "2026-12-15", "important": false, "outlet": "연합뉴스", "title": "서울연구원 정책포럼 \"공공기관 2차 이전, 단순 배치 넘어 수도권(R&D·금융)·비수도권 강점 연계 및 소수 대도시 집중 이전 필요\"", "url": "https://www.yna.co.kr/view/AKR20261215151300004", "host": "yna.co.kr", "topic": "공공기관 지방이전"},
