@@ -1,8 +1,17 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-23T12:35:00+09:00",
+  "last_checked": "2026-12-24T08:35:00+09:00",
   "articles": [
+    {"date": "2026-12-24", "important": false, "outlet": "한국R&D신문", "title": "홍익대 세종캠퍼스산학협력단, ADD 발주 '수명평가 및 잔존수명 예측 기법 연구' 제한경쟁 계약 체결(9,000만 원, 2026.12.21~2028.12.20)", "url": "https://www.k-rnd.net/biz/162/", "host": "k-rnd.net"},
+    {"date": "2026-12-24", "important": false, "outlet": "중앙일보", "title": "방사청 핵추진잠수함사업단장 기고…2027년 '장보고 N사업' 예산 966억 편성(하반기 선도함 상세설계·건조 계약 및 핵추진·통합전투체계 R&D 착수 목표)", "url": "https://www.joongang.co.kr/article/25490429", "host": "joongang.co.kr"},
+    {"date": "2026-12-23", "important": true, "outlet": "연합뉴스", "title": "과기정통부(구혁채 제1차관)·국방부(이두희 차관)·방사청(김일동 청장), 제1회 미래국방 R&D(연구개발) 정책협의회 출범…ADD 소장·KIST(한국과학기술연구원) 원장·신속원장·국기연소장 참석 및 7개 기술분과 국방첨단기술협의체 가동", "url": "https://www.yna.co.kr/view/AKR20261223090700017", "host": "yna.co.kr", "topic": "미래국방 R&D 정책협의회"},
+    {"date": "2026-12-23", "important": true, "outlet": "파이낸셜뉴스", "title": "병력 11만 명(-20%) 감소 대응·정부 R&D(39.4조) 중 국방 R&D(5.9조, 14.9%) 연계…내년 1월 과기관계장관회의 상정 목표 '임무중심 기획' 전환 방향 점검", "url": "https://www.fnnews.com/news/202612231442579294", "host": "fnnews.com", "topic": "미래국방 R&D 정책협의회"},
+    {"date": "2026-12-23", "important": true, "outlet": "EconoJabis", "title": "쎄트렉아이, ADD와 맺은 MNS(군용 항법위성) 송신기 시제 공급계약(92억 527만 원) 종료일 2028.10.31→2030.06.30(607일 연장) 정정 공시(계약상대방 요청·금액 변동 없음)", "url": "https://www.econojabis.com/article/news-0ff7bf9ce8a158e17bdc", "host": "econojabis.com", "topic": "MNS 송신기 시제 계약"},
+    {"date": "2026-12-23", "important": false, "outlet": "이뉴스투데이", "title": "2027년 신형 무기체계 R&D(수직이착륙 정찰무인기 2.16조·군집드론 151억·이동형 레이저 블록Ⅱ) 및 ADD·한화시스템 '천광' 국산 레이저발진기(격추 2~4초→1~2초 단축·국산화율 90%) 조명", "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2507885", "host": "enewstoday.co.kr"},
+    {"date": "2026-12-23", "important": false, "outlet": "태극뉴스", "title": "경남 거창군 'AI·드론·로봇 산업 실증수도 조성 자문단'(16명) 출범…ADD·항우연·국기연·KAI·대한항공·LIG D&A 참여", "url": "https://taegeuknews.com/gyeongnam/10723/", "host": "taegeuknews.com"},
+    {"date": "2026-12-23", "important": false, "outlet": "디지털타임스", "title": "2차 공공기관 이전 후속 분석…예외 조항 삭제로 공제회·중앙회 포섭, 내년 하반기 선(先) 임차 이전에 입법(지방분권균형성장법)·노정 갈등 및 통폐합 기관 재심사 변수", "url": "https://www.dt.co.kr/article/12102108", "host": "dt.co.kr", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-23", "important": false, "outlet": "뉴시스", "title": "충남 논산·계룡 유치 경쟁 끝 한국국방연구원(KIDA) 계룡 이전 확정…3군 본부 연계 국방클러스터 전담 TF 구성(논산시 허탈감)", "url": "https://www.newsis.com/view/NISX20261223_0003921061", "host": "newsis.com", "topic": "공공기관 지방이전"},
     {"date": "2026-12-23", "important": true, "outlet": "뉴시스", "title": "KIST 설립 60년 만에 대전행…ADD 부설 국방신속획득기술연구원(신속원) 포함 대전 19곳(과기·R&D 8곳) 이전 확정, 내년 하반기 착수", "url": "https://www.newsis.com/view/NISX20261223_0003920728", "host": "newsis.com", "topic": "공공기관 지방이전"},
     {"date": "2026-12-23", "important": true, "outlet": "쿠키뉴스", "title": "제2차 공공기관 이전 확정…국방부 세종행 명시(시기·청사·합참 동반 여부는 미정), KIDA 계룡·국방전직교육원 천안·신속원 대전·군인공제회 전북 배치", "url": "https://www.kukinews.com/article/view/kuk202612230044", "host": "kukinews.com", "topic": "공공기관 지방이전"},
     {"date": "2026-12-23", "important": true, "outlet": "연합뉴스", "title": "[표] 제2차 공공기관 지방이전 계획(174개 기관) 지역별 전체 배치표 공개", "url": "https://www.yna.co.kr/view/AKR20261223062100001", "host": "yna.co.kr", "topic": "공공기관 지방이전"},
