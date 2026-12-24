@@ -1,10 +1,17 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-24T08:35:00+09:00",
+  "last_checked": "2026-12-24T12:35:00+09:00",
   "articles": [
+    {"date": "2026-12-24", "important": true, "outlet": "한국경제TV", "title": "국방부, AI·드론·무인체계 전장 변화 대비 '미래전 TF(Task Force)' 구성 추진(장관 직속 국방보좌관실 한시 조직 거론, 전날 범부처 R&D 협의회 후속)", "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=202612240475i", "host": "wowtv.co.kr", "topic": "미래국방 R&D 정책협의회"},
+    {"date": "2026-12-24", "important": true, "outlet": "대전MBC", "title": "[리포트] 대전 19개(4천여 명)·세종 27개(7천 명)·충남 12개(2천5백 명) 등 충청권 58곳·1만 3천여 명(전체의 1/3) 이전 보도", "url": "https://tjmbc.co.kr/NewsArticle/880759", "host": "tjmbc.co.kr", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-24", "important": false, "outlet": "시사매거진", "title": "이응우 계룡시장, KIDA(한국국방연구원) 계룡 이전 후속 계획(500여 명·계룡대/하대실지구 신청사·홈플러스 임시청사) 및 대전 배치 확정된 국방신속획득기술연구원(신속원) 등 추가 유치 의지 표명", "url": "https://www.sisamagazine.co.kr/article/1000000001915", "host": "sisamagazine.co.kr", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-24", "important": false, "outlet": "뉴데일리", "title": "2차 공공기관 지방이전 반발 확산(한은·협동조합·충청권 42.5% 쏠림) 및 1차 이전 한계 분석(가족동반이주율 71%·평균 28.6개월 지연·상가공실률 38.3%)", "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450092.html", "host": "biz.newdaily.co.kr", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-24", "important": false, "outlet": "기독일보", "title": "KIST 등 수도권 정부출연연 4곳 이전 세부 정리(KIST는 단계적 이전, 과기사업화진흥원→한국연구재단 통합 등 대전 과기·R&D 8곳 전체 명단)", "url": "https://www.christiandaily.co.kr/news/169806", "host": "christiandaily.co.kr", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-24", "important": false, "outlet": "이투데이", "title": "2027 국방예산 72조 6,559억(+7.3%)·방위력개선비 22조 2,864억(+11.7%) 확정…KIDA \"2035년 GDP 대비 3.5% 달성 시 연평균 약 9% 증액·신규 소요 발굴 필요\"", "url": "https://news.nate.com/view/20261224n01464", "host": "news.nate.com"},
     {"date": "2026-12-24", "important": false, "outlet": "한국R&D신문", "title": "홍익대 세종캠퍼스산학협력단, ADD 발주 '수명평가 및 잔존수명 예측 기법 연구' 제한경쟁 계약 체결(9,000만 원, 2026.12.21~2028.12.20)", "url": "https://www.k-rnd.net/biz/162/", "host": "k-rnd.net"},
     {"date": "2026-12-24", "important": false, "outlet": "중앙일보", "title": "방사청 핵추진잠수함사업단장 기고…2027년 '장보고 N사업' 예산 966억 편성(하반기 선도함 상세설계·건조 계약 및 핵추진·통합전투체계 R&D 착수 목표)", "url": "https://www.joongang.co.kr/article/25490429", "host": "joongang.co.kr"},
+    {"date": "2026-12-23", "important": false, "outlet": "과기정통부", "title": "[보도자료] 민간 첨단기술을 미래국방의 핵심전력으로! 과기정통부·국방부·방사청 제1회 미래국방 R&D 정책협의회 원문 보도자료", "url": "https://www.msit.go.kr/bbs/view.do?bbsSeqNo=94&mId=307&mPid=208&nttSeqNo=3188148&sCode=user", "host": "msit.go.kr", "topic": "미래국방 R&D 정책협의회"},
     {"date": "2026-12-23", "important": true, "outlet": "연합뉴스", "title": "과기정통부(구혁채 제1차관)·국방부(이두희 차관)·방사청(김일동 청장), 제1회 미래국방 R&D(연구개발) 정책협의회 출범…ADD 소장·KIST(한국과학기술연구원) 원장·신속원장·국기연소장 참석 및 7개 기술분과 국방첨단기술협의체 가동", "url": "https://www.yna.co.kr/view/AKR20261223090700017", "host": "yna.co.kr", "topic": "미래국방 R&D 정책협의회"},
     {"date": "2026-12-23", "important": true, "outlet": "파이낸셜뉴스", "title": "병력 11만 명(-20%) 감소 대응·정부 R&D(39.4조) 중 국방 R&D(5.9조, 14.9%) 연계…내년 1월 과기관계장관회의 상정 목표 '임무중심 기획' 전환 방향 점검", "url": "https://www.fnnews.com/news/202612231442579294", "host": "fnnews.com", "topic": "미래국방 R&D 정책협의회"},
     {"date": "2026-12-23", "important": true, "outlet": "EconoJabis", "title": "쎄트렉아이, ADD와 맺은 MNS(군용 항법위성) 송신기 시제 공급계약(92억 527만 원) 종료일 2028.10.31→2030.06.30(607일 연장) 정정 공시(계약상대방 요청·금액 변동 없음)", "url": "https://www.econojabis.com/article/news-0ff7bf9ce8a158e17bdc", "host": "econojabis.com", "topic": "MNS 송신기 시제 계약"},
