@@ -1,8 +1,15 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-24T12:35:00+09:00",
+  "last_checked": "2026-12-25T08:37:00+09:00",
   "articles": [
+    {"date": "2026-12-24", "important": true, "outlet": "연합뉴스", "title": "김규하 신임 합동참모의장(ADD 당연직 이사), 취임 이틀 만 첫 현장점검(해병대 2사단·해군 2함대·공군작전사령부 KAOC·KAMD 점검, '적 도발 시 철저히 응징')", "url": "https://www.yna.co.kr/view/AKR20261224138500504", "host": "yna.co.kr", "topic": "합참의장 인선"},
+    {"date": "2026-12-24", "important": true, "outlet": "채널A", "title": "국방부 '미래전 TF(Task Force)' 세부안 추가(준장급 팀장·각 군 현역 중심, 전작권 전환 대비 연합작계·지휘체계·AI·드론 첨단전력 운영 방안 연구)", "url": "https://ichannela.com/news/detail/000000566057.do", "host": "ichannela.com", "topic": "미래국방 R&D 정책협의회"},
+    {"date": "2026-12-24", "important": false, "outlet": "연합뉴스", "title": "LIG D&A, 방사청과 총 3,267억 원 계약 공시 — 해양정보함-Ⅲ 정보수집체계 3종 체계개발(2,179억, ~2033.11) 및 ADD 주도 개발 '현궁(Raybolt)' 4-2차 추가 양산(1,088억, ~2029.12)", "url": "https://news.nate.com/view/20261224n15453", "host": "news.nate.com"},
+    {"date": "2026-12-24", "important": false, "outlet": "뉴시스(넷피엑스)", "title": "한화시스템, 방사청과 ADD 주관 개발 레이저 대공무기 '천광(Block-I)' 1,653억 원 추가 물량 양산 계약(23일 공시, ~2029.12.31, 레오나르도 대드론 협력 MOU 병기)", "url": "https://www.netpx.co.kr/app/boards/views/military_news/11868?page=1&q=&s_type=", "host": "netpx.co.kr"},
+    {"date": "2026-12-24", "important": false, "outlet": "한겨레", "title": "2차 이전 174개 기관 중 한국은행·농협중앙회 등 18곳 법률 개정 필요(3곳은 개별법+지방분권법 이중 개정), 국토부 시행령 25조 1항 삭제 추진", "url": "https://www.hani.co.kr/arti/economy/economy_general/1293555.html", "host": "hani.co.kr", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-24", "important": false, "outlet": "뉴시스", "title": "백성현 논산시장, 한국국방연구원(KIDA) 논산 유치 무산·계룡 확정 관련해 충남도·정치권 책임 있는 해명 요구", "url": "https://www.newsis.com/view/NISX20261224_0003923386", "host": "newsis.com", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-24", "important": false, "outlet": "코리아스탠다드", "title": "국방부, 관계부처 11곳 참여 '핵추진잠수함 범정부협의체(TF)' 제3차 전체회의 개최(23일) — 특별법 정부안 vs 의원안 쟁점·한미 핵연료 협상 지연 점검", "url": "https://www.koreastandard.news/article/%EA%B5%AD%EB%B0%A9%EB%B6%80-%ED%95%B5%EC%B6%94%EC%A7%84%EC%9E%A0%EC%88%98%ED%95%A8-%EB%B2%94%EC%A0%95%EB%B6%80%ED%98%91%EC%9D%98%EC%B2%B4-3%EC%B0%A8-%ED%9A%8C%EC%9D%98-%EB%82%B4%EB%85%84-my14j8cw", "host": "koreastandard.news"},
     {"date": "2026-12-24", "important": true, "outlet": "한국경제TV", "title": "국방부, AI·드론·무인체계 전장 변화 대비 '미래전 TF(Task Force)' 구성 추진(장관 직속 국방보좌관실 한시 조직 거론, 전날 범부처 R&D 협의회 후속)", "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=202612240475i", "host": "wowtv.co.kr", "topic": "미래국방 R&D 정책협의회"},
     {"date": "2026-12-24", "important": true, "outlet": "대전MBC", "title": "[리포트] 대전 19개(4천여 명)·세종 27개(7천 명)·충남 12개(2천5백 명) 등 충청권 58곳·1만 3천여 명(전체의 1/3) 이전 보도", "url": "https://tjmbc.co.kr/NewsArticle/880759", "host": "tjmbc.co.kr", "topic": "공공기관 지방이전"},
     {"date": "2026-12-24", "important": false, "outlet": "시사매거진", "title": "이응우 계룡시장, KIDA(한국국방연구원) 계룡 이전 후속 계획(500여 명·계룡대/하대실지구 신청사·홈플러스 임시청사) 및 대전 배치 확정된 국방신속획득기술연구원(신속원) 등 추가 유치 의지 표명", "url": "https://www.sisamagazine.co.kr/article/1000000001915", "host": "sisamagazine.co.kr", "topic": "공공기관 지방이전"},
