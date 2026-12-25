@@ -1,8 +1,17 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-25T08:37:00+09:00",
+  "last_checked": "2026-12-26T08:34:00+09:00",
   "articles": [
+    {"date": "2026-12-26", "important": true, "outlet": "헤럴드경제", "title": "[단독] 한국형 핵잠 특별법, 당정 합의 도출…대통령 직속 20명 규모 '핵잠 전략위원회'(존속 10년·국방장관/방사청장 포함) 신설 통합안 국회 국방위 소위 보고(내년 초 본회의 의결 전망)", "url": "https://biz.heraldcorp.com/article/10980016", "host": "biz.heraldcorp.com", "topic": "핵추진잠수함 특별법"},
+    {"date": "2026-12-26", "important": false, "outlet": "뉴시스", "title": "[K방산 오디세이] ADD 개발 주관·LIG D&A 체계종합 국산 함대함 유도무기 '해성(海星)' 개발사(1996 탐색~2003 실사격 성공) 및 2012년 콜롬비아 첫 유도무기 수출·해룡 파생 조명", "url": "https://www.newsis.com/view/NISX20261224_0003923415", "host": "newsis.com"},
+    {"date": "2026-12-25", "important": false, "outlet": "세계일보", "title": "2차 이전 174곳 중 민주당이 15곳 관련 법 개정 추진(지방분권법 5곳·개별법 13곳·중복 3곳)…한은법 여야 맞불 발의 및 예보·수협·새마을금고·신복위 노조 반발 확산", "url": "https://www.segye.com/newsView/20261225504317", "host": "segye.com", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-25", "important": false, "outlet": "국민일보", "title": "2차 지방이전 대상 174곳 중 공운위 경영평가 가점 대상은 공기업 5·준정부 11곳(9.2%)뿐…기타공공기관 109곳·미지정 49곳은 권고 수준", "url": "https://www.kmib.co.kr/article/20261224501921", "host": "kmib.co.kr", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-25", "important": false, "outlet": "매일경제", "title": "지역고용활성화법 국회 통과 지연으로 내년 하반기 이전 착수 후 2028년 시행 전망…고용·가족 지원 공백 우려", "url": "https://www.mk.co.kr/news/economy/12242997", "host": "mk.co.kr", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-25", "important": false, "outlet": "주간조선", "title": "[단독] DMZ 지뢰 폭발사고 후 군, 무인지뢰제거장비(MV-4) 4대(48억 원) 2028년 조기 확보 추진…국방위 예산 심사 반영 속 급경사 지형 한계·KR-1(1,699억) 연계 실효성 지적", "url": "https://weekly.chosun.com/news/articleView.html?idxno=61056", "host": "weekly.chosun.com"},
+    {"date": "2026-12-25", "important": false, "outlet": "IT신문", "title": "NC AI 월드 모델 과제(5월 ADD 발주, 현대로템 컨소시엄)와 12월 국방 AI 4사 협약(HD현대중공업·대한항공 추가) 범위 대조", "url": "https://itnewspaper.co.kr/news/ai-mxzku3z3", "host": "itnewspaper.co.kr"},
+    {"date": "2026-12-25", "important": false, "outlet": "톱뉴스프레스", "title": "창간기획 '창원공단·ADD와 방위산업 태동(1970~1979)' — 1970년 창설·번개사업·백곰 발사~한미 미사일 지침 정리", "url": "https://www.topnewspress.kr/2026/12/100-add-19701979.html", "host": "topnewspress.kr"},
+    {"date": "2026-12-25", "important": false, "outlet": "지식인사이드(튜브레터)", "title": "[영상 요약] '이미 개발 끝?' 한국이 핵잠수함을 갖는 순간(샤를세환 X 지현진 ADD 실장 1부) — 장보고-3·천광 한계·신관 기본기·ADD 정년(61.99세)과 암묵지 보존 논의", "url": "https://tubeletter.whoq.kr/share/VLdlftDhCPHVEJWM", "host": "tubeletter.whoq.kr"},
     {"date": "2026-12-24", "important": true, "outlet": "연합뉴스", "title": "김규하 신임 합동참모의장(ADD 당연직 이사), 취임 이틀 만 첫 현장점검(해병대 2사단·해군 2함대·공군작전사령부 KAOC·KAMD 점검, '적 도발 시 철저히 응징')", "url": "https://www.yna.co.kr/view/AKR20261224138500504", "host": "yna.co.kr", "topic": "합참의장 인선"},
     {"date": "2026-12-24", "important": true, "outlet": "채널A", "title": "국방부 '미래전 TF(Task Force)' 세부안 추가(준장급 팀장·각 군 현역 중심, 전작권 전환 대비 연합작계·지휘체계·AI·드론 첨단전력 운영 방안 연구)", "url": "https://ichannela.com/news/detail/000000566057.do", "host": "ichannela.com", "topic": "미래국방 R&D 정책협의회"},
     {"date": "2026-12-24", "important": false, "outlet": "연합뉴스", "title": "LIG D&A, 방사청과 총 3,267억 원 계약 공시 — 해양정보함-Ⅲ 정보수집체계 3종 체계개발(2,179억, ~2033.11) 및 ADD 주도 개발 '현궁(Raybolt)' 4-2차 추가 양산(1,088억, ~2029.12)", "url": "https://news.nate.com/view/20261224n15453", "host": "news.nate.com"},
