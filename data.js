@@ -1,8 +1,14 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-26T12:34:00+09:00",
+  "last_checked": "2026-12-26T21:34:00+09:00",
   "articles": [
+    {"date": "2026-12-26", "important": true, "outlet": "SBS", "title": "이 대통령 \"핵잠 상세설계 착수\"…핵연료 협상 지지부진 — 선체(한화오션·HD현대중공업)·소형 원자로(원자력연구소·ADD)·전투체계(ADD·방산업체) 역할 분담, 내년 예산 966억·기본설계 막바지 및 한미 핵연료 실무협상 지연·반대론 보도", "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910585", "host": "news.sbs.co.kr", "topic": "핵추진잠수함 특별법"},
+    {"date": "2026-12-26", "important": false, "outlet": "OBS경인TV", "title": "내년 핵잠수함 상세설계 착수한다는 데…가능할까? — 배수량·임무 사양 미확정, 재래식 잠수함 개념·기본설계만 2~3년 소요 및 사업타당성 면제에도 한미 실무협의 시점 불투명 등 일정 현실성 지적", "url": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548406", "host": "obsnews.co.kr", "topic": "핵추진잠수함 특별법"},
+    {"date": "2026-12-26", "important": false, "outlet": "K디펜스뉴스", "title": "[심층분석] 공군 이동형 레이더 6년 넘게 표류…국산화가 답이다 — 노후 TPS-77 대체 사업 유찰·결렬 장기화 지적, 국산 고정형 장거리레이더 핵심기술(GaN 송수신 모듈·방열 등) 기반 국내 R&D 전환 제언", "url": "https://kdefensenews.com/m/view.php?idx=1748&mcode=&page=26", "host": "kdefensenews.com"},
+    {"date": "2026-12-26", "important": false, "outlet": "스토리스팟", "title": "KIDA 놓친 논산 정치권, 책임 공방서 자성·화합으로 — 백성현 논산시장 유치 무산 사과 및 대안으로 국군복지단 논산 유치 제시(박수현 충남지사와 협의)", "url": "https://storyspot.kr/index.php?act=dispNewsroomArticle&module=newsroom&post_id=1ca008bd532d3c3f59019e23c2953627", "host": "storyspot.kr", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-26", "important": false, "outlet": "USAKIM", "title": "공공기관 지방 이전, 여야 '정치적 셈법' 충돌 — 26일 국민의힘(졸속 이전·원점 재검토, 송언석 한은법 개정안 발의) vs 민주당(정략적 반대 반박) 공식 논평 공방", "url": "https://www.usakim.com/news/%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80-%EC%A7%80%EB%B0%A9-%EC%9D%B4%EC%A0%84-%EC%97%AC%EC%95%BC-%EC%A0%95%EC%B9%98%EC%A0%81-%EC%85%88%EB%B2%95-%EC%B6%A9%EB%8F%8C-223024", "host": "usakim.com", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-26", "important": false, "outlet": "군행타임즈", "title": "혁신도시 공실 44%…174곳 또 이전? — 1차 이전 성적표(2026 3분기 김천 44.6%·전북 26% 공실률, 가족동반 71.0%, 2024년 수도권→혁신도시 893명 순유출 전환) 종합", "url": "http://www.gunhaengtimes.com/news/view.php?idx=3789", "host": "gunhaengtimes.com", "topic": "공공기관 지방이전"},
     {"date": "2026-12-26", "important": true, "outlet": "연합뉴스", "title": "李대통령 \"핵잠 건조절차 이미 시작…강력한 자력방위 시대 열 것\" — SNS로 내년 상세설계 착수 목표·작년 10월 경주 한미 정상 합의에 따른 핵물질 사용 용인 및 농축 우라늄 도입 절차 협의 중임을 직접 재확인", "url": "https://www.yna.co.kr/view/AKR20261226031200001", "host": "yna.co.kr", "topic": "핵추진잠수함 특별법"},
     {"date": "2026-12-26", "important": false, "outlet": "문화일보", "title": "국기연(KRIT) 보고서, 중동전쟁 장기화 속 '천궁-Ⅱ' 단일 판매에서 레이저·유도무기·고출력 전자기파(HPM) 포함 대드론 '하드킬' 패키지 및 유지·보수·정비(MRO) '시스템 수출' 전환 제언", "url": "https://www.munhwa.com/article/11641338", "host": "munhwa.com"},
     {"date": "2026-12-26", "important": false, "outlet": "뉴스웍스", "title": "\"나눠 먹기 배제\" vs \"고무줄 잣대\" — 한은·예보·농협·수협 노조와 국민의힘·민주당 경남/제주도당이 배치 기준 공개 요구, 5개 개별법 개정 협상 국면 정리", "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=908038", "host": "newsworks.co.kr", "topic": "공공기관 지방이전"},
