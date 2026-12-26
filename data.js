@@ -1,8 +1,13 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-26T08:34:00+09:00",
+  "last_checked": "2026-12-26T12:34:00+09:00",
   "articles": [
+    {"date": "2026-12-26", "important": true, "outlet": "연합뉴스", "title": "李대통령 \"핵잠 건조절차 이미 시작…강력한 자력방위 시대 열 것\" — SNS로 내년 상세설계 착수 목표·작년 10월 경주 한미 정상 합의에 따른 핵물질 사용 용인 및 농축 우라늄 도입 절차 협의 중임을 직접 재확인", "url": "https://www.yna.co.kr/view/AKR20261226031200001", "host": "yna.co.kr", "topic": "핵추진잠수함 특별법"},
+    {"date": "2026-12-26", "important": false, "outlet": "문화일보", "title": "국기연(KRIT) 보고서, 중동전쟁 장기화 속 '천궁-Ⅱ' 단일 판매에서 레이저·유도무기·고출력 전자기파(HPM) 포함 대드론 '하드킬' 패키지 및 유지·보수·정비(MRO) '시스템 수출' 전환 제언", "url": "https://www.munhwa.com/article/11641338", "host": "munhwa.com"},
+    {"date": "2026-12-26", "important": false, "outlet": "뉴스웍스", "title": "\"나눠 먹기 배제\" vs \"고무줄 잣대\" — 한은·예보·농협·수협 노조와 국민의힘·민주당 경남/제주도당이 배치 기준 공개 요구, 5개 개별법 개정 협상 국면 정리", "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=908038", "host": "newsworks.co.kr", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-26", "important": false, "outlet": "세계타임즈", "title": "경남도의회 정희성 부위원장, 2차 이전 174곳 중 경남 6곳(3.4%) 배치 형평성 비판 및 전면 재검토·평가 결과 공개 촉구", "url": "https://thesegye.com/news/view/1065575873209779", "host": "thesegye.com", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-26", "important": false, "outlet": "쿠키뉴스", "title": "[2026 산업 결산] 수주잔고 6조 원 줄어든 K방산 — 2027 국방예산 72조 6,559억(+7.3%) 속 EU(유럽연합) SAFE 역내 부품 원가 65% 조건 등 해외 수주 장벽 분석", "url": "https://www.kukinews.com/article/view/kuk202612240040", "host": "kukinews.com"},
     {"date": "2026-12-26", "important": true, "outlet": "헤럴드경제", "title": "[단독] 한국형 핵잠 특별법, 당정 합의 도출…대통령 직속 20명 규모 '핵잠 전략위원회'(존속 10년·국방장관/방사청장 포함) 신설 통합안 국회 국방위 소위 보고(내년 초 본회의 의결 전망)", "url": "https://biz.heraldcorp.com/article/10980016", "host": "biz.heraldcorp.com", "topic": "핵추진잠수함 특별법"},
     {"date": "2026-12-26", "important": false, "outlet": "뉴시스", "title": "[K방산 오디세이] ADD 개발 주관·LIG D&A 체계종합 국산 함대함 유도무기 '해성(海星)' 개발사(1996 탐색~2003 실사격 성공) 및 2012년 콜롬비아 첫 유도무기 수출·해룡 파생 조명", "url": "https://www.newsis.com/view/NISX20261224_0003923415", "host": "newsis.com"},
     {"date": "2026-12-25", "important": false, "outlet": "세계일보", "title": "2차 이전 174곳 중 민주당이 15곳 관련 법 개정 추진(지방분권법 5곳·개별법 13곳·중복 3곳)…한은법 여야 맞불 발의 및 예보·수협·새마을금고·신복위 노조 반발 확산", "url": "https://www.segye.com/newsView/20261225504317", "host": "segye.com", "topic": "공공기관 지방이전"},
