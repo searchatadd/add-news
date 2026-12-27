@@ -1,8 +1,13 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-27T08:38:00+09:00",
+  "last_checked": "2026-12-27T12:38:00+09:00",
   "articles": [
+    {"date": "2026-12-27", "important": false, "outlet": "파이낸셜뉴스(뉴스1)", "title": "한국은행 부총재 단장 이전 대응 TF 구성·예보 노조 공개토론회 요청 및 정부 '금통위 서울 잔류+유연 이전' 검토…여야 한은법 맞불 발의로 입법 진통 예고", "url": "https://www.fnnews.com/news/202612271157175207", "host": "fnnews.com", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-27", "important": false, "outlet": "이뉴스투데이", "title": "경상남도시장·군수협의회, 174곳 중 경남 6곳(3.4%) 배정 및 우주항공·방산·조선·원전 R&D 기능 부재 비판(집중 유치 9곳 중 한국저작권보호원 1곳만 반영)", "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508807", "host": "enewstoday.co.kr", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-27", "important": false, "outlet": "뉴시스", "title": "KIDA(한국국방연구원) 논산 유치 무산 두고 백성현 시장 vs 이건창 시의회 의장(황명선 의원 국감·1만 109명 서명부 전달 언급) 공방 확산", "url": "https://www.newsis.com/view/NISX20261227_0003924694", "host": "newsis.com", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-27", "important": false, "outlet": "아시아타임즈", "title": "[한화시스템의 미래전략]② ADD 발주 초소형 SAR(Synthetic Aperture Radar, 합성개구레이더) 군집위성(3,350억) + 다목적실용위성 8호(1,292억) 수주 및 제주우주센터 연 최대 100기 양산 체계 정리", "url": "https://www.asiatime.co.kr/article/20261227500016", "host": "asiatime.co.kr"},
+    {"date": "2026-12-27", "important": false, "outlet": "세계일보", "title": "[박수찬의 軍] 한국판 루카스 드론…중국산 부품 없이 싸게 만들 수 있나 — ADD 중형 자폭무인기(10시간·1,500km·ATR(Automatic Target Recognition, 자동표적인식), 고가·8월 해상 추락)와 한화·KAI 저가 양산 경쟁 분석", "url": "https://www.segye.com/newsView/20261225502556", "host": "segye.com"},
     {"date": "2026-12-27", "important": true, "outlet": "헤럴드경제", "title": "유용원 \"핵잠 특별법 1월 본회의 통과 목표\" — 3척 건조·유지·핵연료 교체 기준 30조 원 이상 사업, 정권 교체 영향 줄이려 일반 국방예산과 분리된 핵잠 '특별회계' 신설 입법(국가재정법 개정) 추진 예고", "url": "https://biz.heraldcorp.com/article/10980011", "host": "biz.heraldcorp.com", "topic": "핵추진잠수함 특별법"},
     {"date": "2026-12-27", "important": false, "outlet": "머니투데이", "title": "공공기관 지방이전 '전선 확대' — 이재명 대통령 X 공개질의·추진 의지 재확인 후 예보 노조가 한은 포함 공개토론회 공식 요청(농협중앙회 신축비 2,000억+ 추산)", "url": "https://www.mt.co.kr/finance/2026/12/27/2026122623085355235", "host": "mt.co.kr", "topic": "공공기관 지방이전"},
     {"date": "2026-12-27", "important": false, "outlet": "글로벌이코노믹", "title": "국산 장거리레이더(2,559억·전시거리 25%↑)·천광 블록-I(1,653억)·ADD 발주 초소형 SAR(Synthetic Aperture Radar, 합성개구레이더) 군집위성(3,350억) 3축 감시·방공망 정리 및 해룡 계속 양산(총사업비 7,410억)·LIG D&A 제재 집행정지 종합", "url": "https://www.g-enews.com/article/Politics/2026/12/202612261800334871fbbec65dfb_1", "host": "g-enews.com"},
