@@ -1,8 +1,12 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-27T12:38:00+09:00",
+  "last_checked": "2026-12-28T08:35:00+09:00",
   "articles": [
+    {"date": "2026-12-27", "important": true, "outlet": "월드타임스", "title": "과기정통부 '2026년 국가연구개발 우수성과 100선' 최우수성과(12건)에 ADD '천검(天劍)' 선정 — 소형무장헬기 탑재 국내 최초 독자 개발 공대지유도탄(정동길, 2024~2025년 총 3,877억 원 양산 계약)", "url": "https://worldtimes.info/View.aspx?No=4375715", "host": "worldtimes.info"},
+    {"date": "2026-12-27", "important": false, "outlet": "아시아투데이", "title": "전작권 전환에 K방산 특수 기대…한화시스템(AKJCCS(Allied Korea Joint Command Control System, 연합지휘통제체계)·SAR(Synthetic Aperture Radar, 합성개구레이더))·LIG D&A(ADD 주관 L-SAM-II(Long-range Surface-to-Air Missile II, 장거리 지대공유도무기 II) 5,677억) 수혜 전망", "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010524", "host": "asiatoday.co.kr"},
+    {"date": "2026-12-27", "important": false, "outlet": "중도일보", "title": "대전 이전 19개 공공기관(4,000명+) 중 KIST(Korea Institute of Science and Technology, 한국과학기술연구원)·한국건설기술연구원이 절반(2,000명) — 서울 본원 유지·대전 신규 거점 검토 및 연축지구 추가 부지 확보 과제", "url": "https://www.joongdo.co.kr/web/view.php?key=20261226010008962&lcode=&series=", "host": "joongdo.co.kr", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-27", "important": false, "outlet": "전북도민일보", "title": "전북행 15개 기관(농협·투자공사·9개 공제회) 노조 반발(12/28 교직원공제회 규탄 시위) 및 10곳 법령 개정 과제 점검", "url": "https://domin.co.kr/news/articleView.html?idxno=1579996&sc_section_code=S1N6", "host": "domin.co.kr", "topic": "공공기관 지방이전"},
     {"date": "2026-12-27", "important": false, "outlet": "파이낸셜뉴스(뉴스1)", "title": "한국은행 부총재 단장 이전 대응 TF 구성·예보 노조 공개토론회 요청 및 정부 '금통위 서울 잔류+유연 이전' 검토…여야 한은법 맞불 발의로 입법 진통 예고", "url": "https://www.fnnews.com/news/202612271157175207", "host": "fnnews.com", "topic": "공공기관 지방이전"},
     {"date": "2026-12-27", "important": false, "outlet": "이뉴스투데이", "title": "경상남도시장·군수협의회, 174곳 중 경남 6곳(3.4%) 배정 및 우주항공·방산·조선·원전 R&D 기능 부재 비판(집중 유치 9곳 중 한국저작권보호원 1곳만 반영)", "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508807", "host": "enewstoday.co.kr", "topic": "공공기관 지방이전"},
     {"date": "2026-12-27", "important": false, "outlet": "뉴시스", "title": "KIDA(한국국방연구원) 논산 유치 무산 두고 백성현 시장 vs 이건창 시의회 의장(황명선 의원 국감·1만 109명 서명부 전달 언급) 공방 확산", "url": "https://www.newsis.com/view/NISX20261227_0003924694", "host": "newsis.com", "topic": "공공기관 지방이전"},
