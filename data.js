@@ -1,8 +1,11 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-28T21:35:00+09:00",
+  "last_checked": "2026-12-29T08:37:00+09:00",
   "articles": [
+    {"date": "2026-12-29", "important": false, "outlet": "뉴시스", "title": "방위사업청, '무인수색차량 Block-I' 체계개발 성공 — 유·무인 복합전투체계 발전용(통제차량 1대+무인차량 2대 구성, 방사청 발표)", "url": "https://www.newsis.com/view/NISI20261229_0021581341", "host": "newsis.com"},
+    {"date": "2026-12-29", "important": false, "outlet": "코리아기계뉴스", "title": "생기원, 우주 로봇팔 'K-ARM'·반도체 CMP(Chemical Mechanical Polishing, 화학기계연마) '올해의 10대 기계기술' 선정 — ADD·항우연과 위성 체계 개발 기술 협력 추진", "url": "https://www.koyo.co.kr/html/67b299930.html", "host": "koyo.co.kr"},
+    {"date": "2026-12-28", "important": false, "outlet": "중도일보", "title": "이전 반대에 분원 신설까지 거론… \"공공기관 지방이전 원칙 지켜야\" (12/29 1면) — KIST(Korea Institute of Science and Technology, 한국과학기술연구원) 서울 본원 유지·대전 분원 검토 및 한국은행 반발 비판", "url": "https://www.joongdo.co.kr/web/view.php?key=20261228010009423&lcode=&series=", "host": "joongdo.co.kr", "topic": "공공기관 지방이전"},
     {"date": "2026-12-28", "important": true, "outlet": "아이뉴스24", "title": "'건조 절차 시작' 한국형 핵잠…조선소 선정·핵연료 확보는 과제 — 한화오션이 2022년 ADD와 계약해 맡은 기본설계 연내 마무리 목표, 내년 하반기 경쟁입찰로 상세설계·선도함 건조 업체 선정 계획(문근식 교수 \"업체 변경 시 추가 시간·비용\" 지적)", "url": "http://www.inews24.com/view/9992624", "host": "inews24.com", "topic": "핵추진잠수함 특별법"},
     {"date": "2026-12-28", "important": false, "outlet": "전자신문", "title": "황정아 의원, '한국형 DARPA(Defense Advanced Research Projects Agency, 국방고등연구계획국)법'(과학기술기본법 개정안) 대표발의 — 도전적 R&D 전담기관 지정·정부 재정지원·책임 PM(Project Manager, 과제책임자) 자율성 법적 근거 마련", "url": "https://www.etnews.com/20261228000299", "host": "etnews.com"},
     {"date": "2026-12-28", "important": false, "outlet": "국방일보", "title": "[알쏭달쏭 군사상식] 양자기술과 국방보안 — ADD 국내 최초 차량형 양자암호통신(외부망 없이 약 10km 광학 레이저 송수신·야외 실증 성공, 드론·위성 확대 계획) 및 QKD(Quantum Key Distribution, 양자키분배)·PQC(Post-Quantum Cryptography, 양자내성암호) 동향", "url": "https://kookbang.dema.mil.kr/newsWeb/20261229/8/ATCE_CTGR_0010010000/view.do", "host": "kookbang.dema.mil.kr"},
@@ -85,7 +88,6 @@ window.ADD_NEWS = {
     {"date": "2026-12-23", "important": false, "outlet": "연합뉴스", "title": "강신철 국방부 장관(ADD 당연직 이사) \"전작권 전환 시 작계 당연히 업데이트\" 첫 명시적 언급(국방부는 \"구체 논의 없음\" 설명)", "url": "https://www.yna.co.kr/view/AKR20261223038600504", "host": "yna.co.kr"},
     {"date": "2026-12-23", "important": false, "outlet": "연합뉴스", "title": "국산 장거리레이더 양산 착수(LIG D&A 2,559억 계약·2030년 전력화 목표, 탐지거리 25%·정확도 20% 향상)", "url": "https://www.yna.co.kr/view/AKR20261223061700504", "host": "yna.co.kr"},
     {"date": "2026-12-23", "important": false, "outlet": "OBS경인TV", "title": "[단독] 대장 6명 인사 한 달 만인 12월 30일쯤 중장급 이하 장성 후속 진급·보직 인사 단행 전망", "url": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548070", "host": "obsnews.co.kr"},
-    {"date": "2026-12-23", "important": false, "outlet": "koyo.co.kr", "title": "생기원 우주 로봇팔 'K-ARM', 올해의 10대 기계기술 선정…ADD·항우연과 위성 체계 개발 기술 협력 추진 중", "url": "https://www.koyo.co.kr/html/67b299930.html", "host": "koyo.co.kr"},
     {"date": "2026-12-23", "important": false, "outlet": "디지털타임스", "title": "오늘(23일) 오전 10시 제2차 공공기관 지방이전 대상·지역 공식 발표(수도권 350여 곳 검토·국방/외교 예외 원칙)", "url": "https://www.dt.co.kr/article/12102068", "host": "dt.co.kr", "topic": "공공기관 지방이전"},
     {"date": "2026-12-23", "important": false, "outlet": "중앙일보", "title": "김일동 방위사업청장 기고…2027년 방위력개선비 22조 2,864억·국방R&D 5조 8,911억 집행 방향(국방반도체·첨단항공엔진·MUAV 등)", "url": "https://www.joongang.co.kr/article/25490039", "host": "joongang.co.kr"},
     {"date": "2026-12-22", "important": true, "outlet": "연합뉴스", "title": "김규하 제46대 합동참모의장(ADD 당연직 이사) 공식 취임…전작권 전환 준비·작전지휘관 회의 첫 업무(진영승 전임 의장 전역)", "url": "https://www.yna.co.kr/view/AKR20261222118351504", "host": "yna.co.kr", "topic": "합참의장 인선"},
