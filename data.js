@@ -1,10 +1,13 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-29T08:37:00+09:00",
+  "last_checked": "2026-12-29T12:38:00+09:00",
   "articles": [
+    {"date": "2026-12-29", "important": false, "outlet": "연합뉴스", "title": "與, '공공기관 지방 이전' 국회 특위 구성 추진…입법 속도전 — 가칭 '제2차 공공기관 이전 지원 특별위원회' 구성 공식 제안 및 한은·농협·수협 등 15개 기관 소재지 개정 입법 착수 예고", "url": "https://www.yna.co.kr/view/AKR20261229080300001?section=local%2Fall", "host": "yna.co.kr", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-29", "important": false, "outlet": "뉴스토마토", "title": "전차보다 먼저 적진 살핀다…무인수색차량 개발 성공 — 뉴시스 기보고 건 후속으로 탐색개발 이력(2018.10~2021.4, 통신 단절 시 자동 복귀) 및 10월 양평 아미타이거 플러스(Army TIGER+) 지뢰지대 선두 투입 내용 추가", "url": "https://www.newstomato.com/ReadNews.aspx?no=1325625", "host": "newstomato.com"},
     {"date": "2026-12-29", "important": false, "outlet": "뉴시스", "title": "방위사업청, '무인수색차량 Block-I' 체계개발 성공 — 유·무인 복합전투체계 발전용(통제차량 1대+무인차량 2대 구성, 방사청 발표)", "url": "https://www.newsis.com/view/NISI20261229_0021581341", "host": "newsis.com"},
     {"date": "2026-12-29", "important": false, "outlet": "코리아기계뉴스", "title": "생기원, 우주 로봇팔 'K-ARM'·반도체 CMP(Chemical Mechanical Polishing, 화학기계연마) '올해의 10대 기계기술' 선정 — ADD·항우연과 위성 체계 개발 기술 협력 추진", "url": "https://www.koyo.co.kr/html/67b299930.html", "host": "koyo.co.kr"},
+    {"date": "2026-12-28", "important": false, "outlet": "정책브리핑(방위사업청)", "title": "[2027년 국방예산] 대한민국의 미래 전장을 바꿀 국방기술 — LLM(Large Language Model, 대형언어모델) 기반 자율전투체계 AI(Artificial Intelligence, 인공지능) 에이전트 50억·HEL(High Energy Laser, 고에너지 레이저) 대기외란 보정 29억·군집드론 대응 고출력 전자기파 80억·국산 SoC(System on Chip, 시스템온칩) 기반 차세대 FCC(Flight Control Computer, 비행제어컴퓨터) 및 통신모뎀 89억 반영", "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148978848&pWise=sub&pWiseSub=R4", "host": "korea.kr"},
     {"date": "2026-12-28", "important": false, "outlet": "중도일보", "title": "이전 반대에 분원 신설까지 거론… \"공공기관 지방이전 원칙 지켜야\" (12/29 1면) — KIST(Korea Institute of Science and Technology, 한국과학기술연구원) 서울 본원 유지·대전 분원 검토 및 한국은행 반발 비판", "url": "https://www.joongdo.co.kr/web/view.php?key=20261228010009423&lcode=&series=", "host": "joongdo.co.kr", "topic": "공공기관 지방이전"},
     {"date": "2026-12-28", "important": true, "outlet": "아이뉴스24", "title": "'건조 절차 시작' 한국형 핵잠…조선소 선정·핵연료 확보는 과제 — 한화오션이 2022년 ADD와 계약해 맡은 기본설계 연내 마무리 목표, 내년 하반기 경쟁입찰로 상세설계·선도함 건조 업체 선정 계획(문근식 교수 \"업체 변경 시 추가 시간·비용\" 지적)", "url": "http://www.inews24.com/view/9992624", "host": "inews24.com", "topic": "핵추진잠수함 특별법"},
     {"date": "2026-12-28", "important": false, "outlet": "전자신문", "title": "황정아 의원, '한국형 DARPA(Defense Advanced Research Projects Agency, 국방고등연구계획국)법'(과학기술기본법 개정안) 대표발의 — 도전적 R&D 전담기관 지정·정부 재정지원·책임 PM(Project Manager, 과제책임자) 자율성 법적 근거 마련", "url": "https://www.etnews.com/20261228000299", "host": "etnews.com"},
