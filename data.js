@@ -1,8 +1,14 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-29T12:38:00+09:00",
+  "last_checked": "2026-12-30T08:40:00+09:00",
   "articles": [
+    {"date": "2026-12-30", "important": false, "outlet": "국회의정저널", "title": "삼척시종합사회복지관·삼척시가족센터, 국방과학연구소 삼척해양연구센터의 후원으로 아동·청소년 3,600만원 장학금 지원 — 2022년부터 5년째 지역 아동·청소년 30명 전액 교육 장학금 후원", "url": "https://xn--3e0b02e5u0ahtafds32h.com/html/view.html?idx=1302073", "host": "xn--3e0b02e5u0ahtafds32h.com"},
+    {"date": "2026-12-29", "important": true, "outlet": "아시아뉴스통신", "title": "황정아 의원, '연구기관 투자 세제 지원법' 국회 본회의 통과 — 국방과학연구소 등 연구기관의 연구용 부동산 취득세·재산세 50% 감면 기한을 2029년 말까지 3년 연장(2027-01-01 시행, 필리버스터 철회로 일몰 이틀 앞두고 통과)", "url": "https://www.anewsa.com/detail.php?number=3232709", "host": "anewsa.com"},
+    {"date": "2026-12-29", "important": false, "outlet": "뉴스핌", "title": "[단독] 대전 공공기관 유치 실제 19곳일까…허태정 시장, 정부 대응력 논란 — 대전 배정 19개 중 최소 7곳이 정부 기능개혁 통폐합·편입 대상이라 독립기관 순증 14곳 추산(국방신속획득기술연구원 등 대전 배정 현황)", "url": "https://np.newspim.com/news/view/20261229001126", "host": "np.newspim.com", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-29", "important": false, "outlet": "데이터투자", "title": "에스오에스랩, 국방과학연구소와 8억원 규모 양자통신 정렬용 라이다 장치 계약 — 8억 9,090만 원(매출액 대비 14.64%), 계약기간 2026-12-28~2030-07-29(1,309일)", "url": "https://www.datatooza.com/article/20261229132918599352ef3c60e8_80", "host": "datatooza.com"},
+    {"date": "2026-12-29", "important": false, "outlet": "동아일보", "title": "AI(Artificial Intelligence, 인공지능)·자율주행 무인수색차량 Block-I 체계개발 완료…기계화부대 선두서 수색·정찰 — 기보고 건 후속으로 6×6 차륜형·한화디펜스 개발 통합·기본형(화학탐지·경기관총)/지뢰탐지형·사업비 1,284억 원·2027년 양산 목표 및 Block-II(2028~2031년) 계획 추가", "url": "https://www.donga.com/news/Physical%2BAI/article/all/20261229/135282466/2", "host": "donga.com"},
+    {"date": "2026-12-29", "important": false, "outlet": "국민일보", "title": "軍 \"독자적 핵잠 개발 가능\"⋯ 잠수함용 원자로 기술 관건 — 선체(조선업체)·잠수함용 원자로(ADD 주도) 역할 분담, 육상용 SMART(System-integrated Modular Advanced Reactor, 일체형 소형원자로)·i-SMR(innovative Small Modular Reactor, 혁신형 소형모듈원전) 적용 한계 및 미국 협조 변수", "url": "https://www.kmib.co.kr/article/20261228502013", "host": "kmib.co.kr", "topic": "핵추진잠수함 특별법"},
     {"date": "2026-12-29", "important": false, "outlet": "연합뉴스", "title": "與, '공공기관 지방 이전' 국회 특위 구성 추진…입법 속도전 — 가칭 '제2차 공공기관 이전 지원 특별위원회' 구성 공식 제안 및 한은·농협·수협 등 15개 기관 소재지 개정 입법 착수 예고", "url": "https://www.yna.co.kr/view/AKR20261229080300001?section=local%2Fall", "host": "yna.co.kr", "topic": "공공기관 지방이전"},
     {"date": "2026-12-29", "important": false, "outlet": "뉴스토마토", "title": "전차보다 먼저 적진 살핀다…무인수색차량 개발 성공 — 뉴시스 기보고 건 후속으로 탐색개발 이력(2018.10~2021.4, 통신 단절 시 자동 복귀) 및 10월 양평 아미타이거 플러스(Army TIGER+) 지뢰지대 선두 투입 내용 추가", "url": "https://www.newstomato.com/ReadNews.aspx?no=1325625", "host": "newstomato.com"},
     {"date": "2026-12-29", "important": false, "outlet": "뉴시스", "title": "방위사업청, '무인수색차량 Block-I' 체계개발 성공 — 유·무인 복합전투체계 발전용(통제차량 1대+무인차량 2대 구성, 방사청 발표)", "url": "https://www.newsis.com/view/NISI20261229_0021581341", "host": "newsis.com"},
