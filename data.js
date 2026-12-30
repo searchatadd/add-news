@@ -1,8 +1,12 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-30T08:40:00+09:00",
+  "last_checked": "2026-12-30T12:40:00+09:00",
   "articles": [
+    {"date": "2026-12-30", "important": true, "outlet": "헤드노트(국방부 공고 제2026-587호)", "title": "「국방과학기술혁신 촉진법 시행령」 일부개정령안 입법예고(~2027-02-10) — 국방부장관의 AI·드론 등 전력지원체계 R&D 출연금 지급·관리 근거 신설, 미래도전국방기술 산학연 주관 과제 관리업무 ADD→국방기술품질원 이관(ADD 수행 사업은 ADD 위탁 명확화), 시행계획 점검·평가 지원 전문기관 의뢰 근거 마련", "url": "https://headnote.kr/government/legislative-announcements/90200", "host": "headnote.kr"},
+    {"date": "2026-12-30", "important": true, "outlet": "한국경제TV(연합뉴스)", "title": "한화에어로, 국산 공대지 유도미사일 '천검' 출하 — 29일 충북 보은사업장 첫 출하식(ADD 주관 개발 착수 11년 만 전력화 개시, 총 3,877억 원 계약 물량 2028년까지 군 납품, 3월 안흥 품질인증사격시험 전 표적 명중, LAH(Light Armed Helicopter, 소형무장헬기)·MAH(Marine Attack Helicopter, 상륙공격헬기) 발사대 완료)", "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=AKR20261230037500003", "host": "wowtv.co.kr"},
+    {"date": "2026-12-30", "important": false, "outlet": "KPI뉴스", "title": "포스텍 김경태 교수 연구팀, 방사청 주최·ADD 주관 '룬샷 경진대회' 최우수 연구과제 선정 — 군집 무인수상정 조기 대응 다중 센서 기반 군집 규모 추정·식별 연구(2025년 첫 시행, 5개 기관 12개월·4억 원 지원, 향후 '미래도전국방기술' 과제 우대)", "url": "https://www.kpinews.kr/newsView/1065574837061772", "host": "kpinews.kr"},
+    {"date": "2026-12-30", "important": false, "outlet": "포인트데일리", "title": "독립기념관, 2026년 12월 국방보훈 공공기관 브랜드평판 1위…ADD 2위 — ADD 평판지수 104만 8,095(전월 155만 7,768 대비 32.72%↓), 3위 국방전직교육원", "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331759", "host": "pointdaily.co.kr"},
     {"date": "2026-12-30", "important": false, "outlet": "국회의정저널", "title": "삼척시종합사회복지관·삼척시가족센터, 국방과학연구소 삼척해양연구센터의 후원으로 아동·청소년 3,600만원 장학금 지원 — 2022년부터 5년째 지역 아동·청소년 30명 전액 교육 장학금 후원", "url": "https://xn--3e0b02e5u0ahtafds32h.com/html/view.html?idx=1302073", "host": "xn--3e0b02e5u0ahtafds32h.com"},
     {"date": "2026-12-29", "important": true, "outlet": "아시아뉴스통신", "title": "황정아 의원, '연구기관 투자 세제 지원법' 국회 본회의 통과 — 국방과학연구소 등 연구기관의 연구용 부동산 취득세·재산세 50% 감면 기한을 2029년 말까지 3년 연장(2027-01-01 시행, 필리버스터 철회로 일몰 이틀 앞두고 통과)", "url": "https://www.anewsa.com/detail.php?number=3232709", "host": "anewsa.com"},
     {"date": "2026-12-29", "important": false, "outlet": "뉴스핌", "title": "[단독] 대전 공공기관 유치 실제 19곳일까…허태정 시장, 정부 대응력 논란 — 대전 배정 19개 중 최소 7곳이 정부 기능개혁 통폐합·편입 대상이라 독립기관 순증 14곳 추산(국방신속획득기술연구원 등 대전 배정 현황)", "url": "https://np.newspim.com/news/view/20261229001126", "host": "np.newspim.com", "topic": "공공기관 지방이전"},
