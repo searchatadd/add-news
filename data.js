@@ -1,8 +1,11 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-30T21:40:00+09:00",
+  "last_checked": "2026-12-31T08:42:00+09:00",
   "articles": [
+    {"date": "2026-12-31", "important": false, "outlet": "국토교통부", "title": "제2차 공공기관 지방이전계획 관련 이전공공기관 지정 고시문 — 「지방자치분권 및 균형성장에 관한 특별법」 제25조제1항·지방시대위원회 심의·의결을 거쳐 이전공공기관 및 이전 지역 확정 고시(12/31 공표)", "url": "https://molit.go.kr/USR/I0204/m_45/dtl.jsp?gubun=4&idx=19115&lcmspage=1&old_search_dept_nm=&psize=10&search=&search_dept_id=&search_dept_nm=&search_regdate_e=&search_regdate_s=", "host": "molit.go.kr", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-30", "important": false, "outlet": "방위사업청(보도자료)", "title": "무인수색차량 Block-I 체계개발 완료, 미래 전장 감시·정찰의 새로운 가능성을 열다 — ADD 주관(2022.11~) 원격통제·자율주행 기술 기반 수색·정찰 차량 개발 완료 공식 보도자료(docSeq 59754, 기보고 언론 기사의 공식 원문)", "url": "https://www.dapa.go.kr/dapa/doc/selectDoc.do?bbsSeq=326&docSeq=59754&menuSeq=3069", "host": "dapa.go.kr"},
+    {"date": "2026-12-30", "important": false, "outlet": "인베스트코리아(연합뉴스)", "title": "민간 첨단기술을 국방력으로…범부처 미래국방 R&D 협의회 출범 — 과기정통부 제1차관·국방부 차관·방사청장 공동위원장, ADD 소장·KIST(Korea Institute of Science and Technology, 한국과학기술연구원) 원장·국기연 소장·신속원장 참석(7개 핵심 기술분과 국방첨단기술협의체 가동, 12/23 개최 원기사)", "url": "https://www.investkorea.org/ik-kr/bbs/i-271/detail.do?clickArea=krmain00019&ntt_sn=494169", "host": "investkorea.org"},
     {"date": "2026-12-30", "important": true, "outlet": "법제처(국방부 공고 제2026-588호)", "title": "「국방과학연구소법 시행령」 일부개정령안 입법예고(~2027-02-10) — 국방부장관이 전력지원체계 R&D 출연금을 소관 예산에 사업별로 구분 계상·지급할 수 있는 근거 마련(안 제9조), ADD는 국방부 출연금을 다른 출연금과 별도 계정으로 구분 관리해 국방부·방사청 출연금 혼용 방지", "url": "https://moleg.go.kr/lawinfo/makingInfo.mo?cptOfiOrgCd=&currentPage=1&edYdFmt=&keyField=&keyWord=&lawCd=0&lawSeq=90198&lawType=TYPE5&lsClsCd=&mid=a10104010000", "host": "moleg.go.kr"},
     {"date": "2026-12-30", "important": true, "outlet": "뉴시스", "title": "LIG D&A, ADD와 1,163억 원 규모 장거리공대공유도탄 체계완성품 계약 — 지난해 연결 매출의 2.70% 규모, 계약기간 2026-12-30~2033-11-30(전투기 발사 원거리 적 항공기 요격용, 탐색기·유도조종장치·관성항법장치·데이터링크 등 최종 조립체)", "url": "https://www.newsis.com/view/NISX20261230_0003929489", "host": "newsis.com"},
     {"date": "2026-12-30", "important": false, "outlet": "한국제일신문(국회입법조사처)", "title": "국회입법조사처 「K-방산의 지속 가능한 발전을 위한 새로운 접근」 보고서 발간 — 무기체계 획득 평균 약 14년·신속시범사업 36건 중 7건(약 20%)만 소요 전환·국방반도체 해외 조달 98.9% 지적, 20개 개선과제 중 '소요-예산-획득 연계 거버넌스'·'신속획득 전용 예산' 미반영 점검", "url": "https://www.gpjn.kr/news_view.jsp?news_cd=2244131", "host": "gpjn.kr"},
