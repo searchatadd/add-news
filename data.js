@@ -1,8 +1,11 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-30T12:40:00+09:00",
+  "last_checked": "2026-12-30T21:40:00+09:00",
   "articles": [
+    {"date": "2026-12-30", "important": true, "outlet": "법제처(국방부 공고 제2026-588호)", "title": "「국방과학연구소법 시행령」 일부개정령안 입법예고(~2027-02-10) — 국방부장관이 전력지원체계 R&D 출연금을 소관 예산에 사업별로 구분 계상·지급할 수 있는 근거 마련(안 제9조), ADD는 국방부 출연금을 다른 출연금과 별도 계정으로 구분 관리해 국방부·방사청 출연금 혼용 방지", "url": "https://moleg.go.kr/lawinfo/makingInfo.mo?cptOfiOrgCd=&currentPage=1&edYdFmt=&keyField=&keyWord=&lawCd=0&lawSeq=90198&lawType=TYPE5&lsClsCd=&mid=a10104010000", "host": "moleg.go.kr"},
+    {"date": "2026-12-30", "important": true, "outlet": "뉴시스", "title": "LIG D&A, ADD와 1,163억 원 규모 장거리공대공유도탄 체계완성품 계약 — 지난해 연결 매출의 2.70% 규모, 계약기간 2026-12-30~2033-11-30(전투기 발사 원거리 적 항공기 요격용, 탐색기·유도조종장치·관성항법장치·데이터링크 등 최종 조립체)", "url": "https://www.newsis.com/view/NISX20261230_0003929489", "host": "newsis.com"},
+    {"date": "2026-12-30", "important": false, "outlet": "한국제일신문(국회입법조사처)", "title": "국회입법조사처 「K-방산의 지속 가능한 발전을 위한 새로운 접근」 보고서 발간 — 무기체계 획득 평균 약 14년·신속시범사업 36건 중 7건(약 20%)만 소요 전환·국방반도체 해외 조달 98.9% 지적, 20개 개선과제 중 '소요-예산-획득 연계 거버넌스'·'신속획득 전용 예산' 미반영 점검", "url": "https://www.gpjn.kr/news_view.jsp?news_cd=2244131", "host": "gpjn.kr"},
     {"date": "2026-12-30", "important": true, "outlet": "헤드노트(국방부 공고 제2026-587호)", "title": "「국방과학기술혁신 촉진법 시행령」 일부개정령안 입법예고(~2027-02-10) — 국방부장관의 AI·드론 등 전력지원체계 R&D 출연금 지급·관리 근거 신설, 미래도전국방기술 산학연 주관 과제 관리업무 ADD→국방기술품질원 이관(ADD 수행 사업은 ADD 위탁 명확화), 시행계획 점검·평가 지원 전문기관 의뢰 근거 마련", "url": "https://headnote.kr/government/legislative-announcements/90200", "host": "headnote.kr"},
     {"date": "2026-12-30", "important": true, "outlet": "한국경제TV(연합뉴스)", "title": "한화에어로, 국산 공대지 유도미사일 '천검' 출하 — 29일 충북 보은사업장 첫 출하식(ADD 주관 개발 착수 11년 만 전력화 개시, 총 3,877억 원 계약 물량 2028년까지 군 납품, 3월 안흥 품질인증사격시험 전 표적 명중, LAH(Light Armed Helicopter, 소형무장헬기)·MAH(Marine Attack Helicopter, 상륙공격헬기) 발사대 완료)", "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=AKR20261230037500003", "host": "wowtv.co.kr"},
     {"date": "2026-12-30", "important": false, "outlet": "KPI뉴스", "title": "포스텍 김경태 교수 연구팀, 방사청 주최·ADD 주관 '룬샷 경진대회' 최우수 연구과제 선정 — 군집 무인수상정 조기 대응 다중 센서 기반 군집 규모 추정·식별 연구(2025년 첫 시행, 5개 기관 12개월·4억 원 지원, 향후 '미래도전국방기술' 과제 우대)", "url": "https://www.kpinews.kr/newsView/1065574837061772", "host": "kpinews.kr"},
