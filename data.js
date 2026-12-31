@@ -1,8 +1,11 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-31T08:42:00+09:00",
+  "last_checked": "2026-12-31T12:41:00+09:00",
   "articles": [
+    {"date": "2026-12-31", "important": false, "outlet": "연합뉴스", "title": "정부, 2차 이전 공공기관 140개 고시…한은은 법 개정 후 — 174곳 중 법령 개정 불필요한 140곳(대전 16곳·세종 21곳·강원 18곳 등) 12/31 관보 고시 즉시 발효, 나머지 34곳(한은·예보·농협 등)은 법령 개정 후 순차 고시, 부처별 기조실장 단장 TF 가동 및 내년 3월까지 지원·정주여건 대책 마련", "url": "https://www.yna.co.kr/view/AKR20261231041900003", "host": "yna.co.kr", "topic": "공공기관 지방이전"},
+    {"date": "2026-12-31", "important": false, "outlet": "연합뉴스", "title": "합참 작전본부장에 첫 해군 곽광섭…최초 여성 사단장 탄생(종합) — 2026년 후반기 장성급 인사(중장 8·소장 29·준장 90 등 127명 진급), 당연직 이사 직위 변동은 없으나 해군 최초 합참 작전본부장(곽광섭)·주미 국방무관(오순근, 국방부 \"핵추진잠수함 개발사업 등 대미 국정과제 적극 추진\") 보직", "url": "https://www.yna.co.kr/view/AKR20261231049351504", "host": "yna.co.kr"},
+    {"date": "2026-12-31", "important": false, "outlet": "서울신문(네이트)", "title": "유럽산 미사일 쓰던 韓 KF-21…7535억 들여 직접 만드는 이유 — 기보고 LIG D&A 1,163억 계약 후속으로 총사업비 약 7,535억 원(제171회 방추위 의결, ~2033년)·추진기관 개발 한화에어로스페이스 분담 및 KF-21·항공엔진 국산화 맥락 추가", "url": "https://news.nate.com/view/20261230n35746", "host": "news.nate.com"},
     {"date": "2026-12-31", "important": false, "outlet": "국토교통부", "title": "제2차 공공기관 지방이전계획 관련 이전공공기관 지정 고시문 — 「지방자치분권 및 균형성장에 관한 특별법」 제25조제1항·지방시대위원회 심의·의결을 거쳐 이전공공기관 및 이전 지역 확정 고시(12/31 공표)", "url": "https://molit.go.kr/USR/I0204/m_45/dtl.jsp?gubun=4&idx=19115&lcmspage=1&old_search_dept_nm=&psize=10&search=&search_dept_id=&search_dept_nm=&search_regdate_e=&search_regdate_s=", "host": "molit.go.kr", "topic": "공공기관 지방이전"},
     {"date": "2026-12-30", "important": false, "outlet": "방위사업청(보도자료)", "title": "무인수색차량 Block-I 체계개발 완료, 미래 전장 감시·정찰의 새로운 가능성을 열다 — ADD 주관(2022.11~) 원격통제·자율주행 기술 기반 수색·정찰 차량 개발 완료 공식 보도자료(docSeq 59754, 기보고 언론 기사의 공식 원문)", "url": "https://www.dapa.go.kr/dapa/doc/selectDoc.do?bbsSeq=326&docSeq=59754&menuSeq=3069", "host": "dapa.go.kr"},
     {"date": "2026-12-30", "important": false, "outlet": "인베스트코리아(연합뉴스)", "title": "민간 첨단기술을 국방력으로…범부처 미래국방 R&D 협의회 출범 — 과기정통부 제1차관·국방부 차관·방사청장 공동위원장, ADD 소장·KIST(Korea Institute of Science and Technology, 한국과학기술연구원) 원장·국기연 소장·신속원장 참석(7개 핵심 기술분과 국방첨단기술협의체 가동, 12/23 개최 원기사)", "url": "https://www.investkorea.org/ik-kr/bbs/i-271/detail.do?clickArea=krmain00019&ntt_sn=494169", "host": "investkorea.org"},
