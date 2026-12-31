@@ -1,8 +1,11 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2026-12-31T12:41:00+09:00",
+  "last_checked": "2027-01-01T08:40:00+09:00",
   "articles": [
+    {"date": "2027-01-01", "important": false, "outlet": "뉴시스", "title": "단순 무인장비 넘어 AI가 판단·통합운용…K방산, 자율전투체계 개발 속도전 — 올해 국방 AI·유무인 복합체계 예산 7,213억 원(전년 대비 +45.2%)·해양 피지컬 AI 실증 285억 신규, 한화시스템(자율전투 AI 233억)·LIG D&A·현대로템 R&D 확대 동향", "url": "https://www.newsis.com/view/NISX20261231_0003931419", "host": "newsis.com"},
+    {"date": "2026-12-31", "important": false, "outlet": "서울신문(나우뉴스)", "title": "한국이 핵잠 연료 구할 방법도 모른다고?…우크라 매체가 ‘빼먹은 사실’ — ADD 주관 SMR(Small Modular Reactor, 소형모듈원자로)·통합전투체계 개발 계획, 농축도 20% 미만 저농축우라늄 '잉곳' 도입·국내 연료봉 제작 추진 및 별도 한미 협정(영국 MDA(Mutual Defense Agreement, 상호방위협정)·호주 AUKUS 사례) 필요성 정리", "url": "https://nownews.seoul.co.kr/news/newsView.php?id=20261231601010", "host": "nownews.seoul.co.kr", "topic": "핵추진잠수함 특별법"},
+    {"date": "2026-12-31", "important": false, "outlet": "연합뉴스(YouTube)", "title": "[영상] 사격 완전 자동화 K9A2 '전투용 적합'…2028년 양산 본격화 — 600여 발 사격·160여 시험 항목 충족, RCWS(Remote Controlled Weapon Station, 원격사격통제체계) 등 검증, 운용 인원 40% 감축·2027년 12월 최초 전력화 납품·2028년 본격 양산", "url": "https://www.youtube.com/watch?v=7HARYB5Li1o", "host": "youtube.com"},
     {"date": "2026-12-31", "important": false, "outlet": "연합뉴스", "title": "정부, 2차 이전 공공기관 140개 고시…한은은 법 개정 후 — 174곳 중 법령 개정 불필요한 140곳(대전 16곳·세종 21곳·강원 18곳 등) 12/31 관보 고시 즉시 발효, 나머지 34곳(한은·예보·농협 등)은 법령 개정 후 순차 고시, 부처별 기조실장 단장 TF 가동 및 내년 3월까지 지원·정주여건 대책 마련", "url": "https://www.yna.co.kr/view/AKR20261231041900003", "host": "yna.co.kr", "topic": "공공기관 지방이전"},
     {"date": "2026-12-31", "important": false, "outlet": "연합뉴스", "title": "합참 작전본부장에 첫 해군 곽광섭…최초 여성 사단장 탄생(종합) — 2026년 후반기 장성급 인사(중장 8·소장 29·준장 90 등 127명 진급), 당연직 이사 직위 변동은 없으나 해군 최초 합참 작전본부장(곽광섭)·주미 국방무관(오순근, 국방부 \"핵추진잠수함 개발사업 등 대미 국정과제 적극 추진\") 보직", "url": "https://www.yna.co.kr/view/AKR20261231049351504", "host": "yna.co.kr"},
     {"date": "2026-12-31", "important": false, "outlet": "서울신문(네이트)", "title": "유럽산 미사일 쓰던 韓 KF-21…7535억 들여 직접 만드는 이유 — 기보고 LIG D&A 1,163억 계약 후속으로 총사업비 약 7,535억 원(제171회 방추위 의결, ~2033년)·추진기관 개발 한화에어로스페이스 분담 및 KF-21·항공엔진 국산화 맥락 추가", "url": "https://news.nate.com/view/20261230n35746", "host": "news.nate.com"},
