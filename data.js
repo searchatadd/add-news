@@ -1,8 +1,11 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2027-01-01T08:40:00+09:00",
+  "last_checked": "2027-01-01T12:39:00+09:00",
   "articles": [
+    {"date": "2027-01-01", "important": true, "outlet": "아이뉴스24", "title": "김일동 방사청장 '안주 말고 방산 4강 준비'…국방첨단전력사업법 제정 촉구[신년사] — 취임 후 방사청·ADD·기품원·국기연·신속원 직원 대상 첫 신년사, 핵잠·KF-21 관리, AI·레이저 R&D 확대, 계류 중인 ｢국방첨단전력사업법｣(2026년 8월 발의) 조속 제정 및 하위법령 사전 준비, 100대 무기체계 공급망 조기경보체계 완비 주문", "url": "https://www.inews24.com/view/9994346", "host": "inews24.com"},
+    {"date": "2027-01-01", "important": false, "outlet": "세계일보", "title": "한국형 핵추진잠수함, 건조 전부터 핵연료 확보가 급한 이유 [박수찬의 軍] — '장보고-Ⅲ 배치Ⅲ' 2027년 예산안 966억 원·내년 3분기 입찰공고 예정, 2024년 학회지 논문 기준 8,000t·수중 24노트·KVLS(Korean Vertical Launching System, 한국형수직발사체계) 12셀 이상 추정, 관급 지급 구조에서 ADD·조선업계의 체계통합 경험 부재 및 연료 장전 시스템 리스크 지적", "url": "https://www.segye.com/newsView/20270101503672", "host": "segye.com", "topic": "핵추진잠수함 특별법"},
+    {"date": "2027-01-01", "important": false, "outlet": "동아일보(비즈N)", "title": "2차 이전 공기관 174개중 140개 고시… 법개정 필요 34곳은 미뤄 — 기보고 140곳 고시 후속으로 12/31 광화문 6개 기관 노조 공동 결의대회(경찰 추산 3~4천 명·주최 측 1만 명) 및 국민의힘 국정조사 추진 경고 추가, 이르면 2027년 하반기 이전 착수 목표", "url": "https://bizn.donga.com/List/3/all/20261231/135300942/3", "host": "bizn.donga.com", "topic": "공공기관 지방이전"},
     {"date": "2027-01-01", "important": false, "outlet": "뉴시스", "title": "단순 무인장비 넘어 AI가 판단·통합운용…K방산, 자율전투체계 개발 속도전 — 올해 국방 AI·유무인 복합체계 예산 7,213억 원(전년 대비 +45.2%)·해양 피지컬 AI 실증 285억 신규, 한화시스템(자율전투 AI 233억)·LIG D&A·현대로템 R&D 확대 동향", "url": "https://www.newsis.com/view/NISX20261231_0003931419", "host": "newsis.com"},
     {"date": "2026-12-31", "important": false, "outlet": "서울신문(나우뉴스)", "title": "한국이 핵잠 연료 구할 방법도 모른다고?…우크라 매체가 ‘빼먹은 사실’ — ADD 주관 SMR(Small Modular Reactor, 소형모듈원자로)·통합전투체계 개발 계획, 농축도 20% 미만 저농축우라늄 '잉곳' 도입·국내 연료봉 제작 추진 및 별도 한미 협정(영국 MDA(Mutual Defense Agreement, 상호방위협정)·호주 AUKUS 사례) 필요성 정리", "url": "https://nownews.seoul.co.kr/news/newsView.php?id=20261231601010", "host": "nownews.seoul.co.kr", "topic": "핵추진잠수함 특별법"},
     {"date": "2026-12-31", "important": false, "outlet": "연합뉴스(YouTube)", "title": "[영상] 사격 완전 자동화 K9A2 '전투용 적합'…2028년 양산 본격화 — 600여 발 사격·160여 시험 항목 충족, RCWS(Remote Controlled Weapon Station, 원격사격통제체계) 등 검증, 운용 인원 40% 감축·2027년 12월 최초 전력화 납품·2028년 본격 양산", "url": "https://www.youtube.com/watch?v=7HARYB5Li1o", "host": "youtube.com"},
