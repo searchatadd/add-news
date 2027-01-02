@@ -1,8 +1,11 @@
 /* ADD 기사 모니터링 데이터 — sync.py 가 notes.md 에서 생성합니다. */
 /* 손으로 고쳐도 되지만, 다음 동기화 때 덮어써집니다. */
 window.ADD_NEWS = {
-  "last_checked": "2027-01-02T08:42:00+09:00",
+  "last_checked": "2027-01-02T12:41:00+09:00",
   "articles": [
+    {"date": "2027-01-02", "important": false, "outlet": "뉴시스", "title": "韓 핵추진 잠수함 건조 본격화…두산에너빌리티, '심장' 원자로 제작 참여 기대감 — 상반기 사업별 기본계획 수립·3분기 협상·연내 계약 추진 일정 및 ADD 주관 SMR(Small Modular Reactor, 소형모듈원자로)·통합전투체계 개발에 두산에너빌리티(미국 3대 SMR 공급사) 참여 기대감 조명", "url": "https://www.newsis.com/view/NISX20261231_0003931356", "host": "newsis.com", "topic": "핵추진잠수함 특별법"},
+    {"date": "2027-01-02", "important": false, "outlet": "연합뉴스(영상)", "title": "국방장관, KF-21 타고 새해 대비태세 점검…\"도발 단호히 응징\" — 1/1 강신철 국방부 장관이 역대 장관 최초로 전투기(KF-21) 지휘비행 실시(FA-50 등 8대 호위·육해공·해병대 지휘통화), \"자주국방 오랜 염원 담아 완성한 첨단전력\" 강조", "url": "https://www.yna.co.kr/view/MYH20270102002100038", "host": "yna.co.kr"},
+    {"date": "2027-01-02", "important": false, "outlet": "딜사이트(뉴스통)", "title": "새해에도 이어지는 지방이전 반발…'공동투쟁 지속' — 기보고 140곳 고시 후속으로 한은·예보·SGI서울보증·KIC(Korea Investment Corporation, 한국투자공사)·교직원공제회·KOTRA(Korea Trade-Investment Promotion Agency, 대한무역투자진흥공사) 6개 노조 연대체 논의 및 농·수협·산림조합·새마을금고중앙회·군인/경찰공제회 가세, 정부 \"상급노조 14회·개별 80회 면담\" 해명 및 3월 지원책 계획 추가", "url": "https://www.newstong.co.kr/view3.aspx?seq=14920252", "host": "newstong.co.kr", "topic": "공공기관 지방이전"},
     {"date": "2027-01-02", "important": false, "outlet": "파이낸셜뉴스(뉴시스)", "title": "종이컵 굵기에 담은 첨단기술…美 시장 두드리는 유도로켓 '비궁' [K방산 오디세이] — ADD 주관·LIG D&A 개발 70㎜ 유도로켓 '비궁'(2016년 개발 완료), 미 국방부 FCT(Foreign Comparative Testing, 해외비교시험) 5년간 명중률 100%(2024년 7월 림팩 최종 6발 전탄 명중)·무인수상정용 확장 및 미국 현지법인 설립으로 현지 공급망 구축 추진", "url": "https://www.fnnews.com/news/202701020802314636", "host": "fnnews.com"},
     {"date": "2027-01-02", "important": false, "outlet": "서울경제(네이트)", "title": "진화된 軍 레이저 대공무기…전투차량 탑재 '기동형 레이저포' 변신[이현호의 밀리터리!톡] — ADD 개발·한화시스템 시제 '천광'(20㎾ 고정형·1,653억 추가 양산·1회 약 2,000원) 서울 인근 방공진지 배치 언급, 후속 8륜 차량 탑재 이동형 블록-Ⅱ 및 50㎾급 레이저 장갑차 '타이곤'(AESA(Active Electronically Scanned Array, 능동전자주사식위상배열) 레이더·고출력 재머 통합) 개발 동향", "url": "https://news.nate.com/view/20270102n01644", "host": "news.nate.com"},
     {"date": "2027-01-02", "important": false, "outlet": "YTN", "title": "국방예산 70조 시대...핵잠·선택적 모병제 시작 — 2027년 핵잠 상세설계·건조 착수(미국 농축 우라늄 협의가 과제), 3년 기술집약 부사관 선택적 모병제·초급간부 기본급 +5.9%·예비군 훈련비 약 +40%·민간 경비인력 시범사업 정리", "url": "https://www.ytn.co.kr/_ln/0101_202701020620262227", "host": "ytn.co.kr"},
